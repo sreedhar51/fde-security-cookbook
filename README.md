@@ -1,0 +1,51 @@
+# FDE Security Cookbook
+
+An independent, vendor-neutral learning pathway for AI security engineering, architecture, and forward-deployed engineering.
+
+**v0.1.0 review candidate — educational prototype, not production software.**
+
+## What is FDE — and why Security FDE?
+
+A **Forward-Deployed Engineer (FDE)** combines hands-on engineering with customer discovery, integration, deployment and operational handoff. The role translates real customer needs into working solutions.
+
+An **AI Security FDE** adds specialized security engineering and architecture throughout that lifecycle: threat modeling, identity and authorization, data protection, agent governance, defensive evaluations, release assurance and incident readiness.
+
+| General FDE | Security FDE |
+|---|---|
+| Discover business needs | Also discover security requirements and risk |
+| Build and integrate AI systems | Also implement independently enforced controls |
+| Validate quality and reliability | Also verify security and audit evidence |
+| Deploy and support customers | Also establish security acceptance and operational assurance |
+
+Both roles require software engineering, AI fundamentals, systems design, communication and customer ownership. Security FDE additionally requires deep security architecture and assurance skills.
+
+**[Read the complete FDE and Security FDE role guide](docs/fde-role.md)** — responsibilities, skills, adjacent roles, learning milestones and a fictional customer example.
+
+Security FDE is an emerging specialization; titles and responsibilities vary by employer. This cookbook is an independent learning resource, not a certification.
+
+## Quick start
+Python 3.11+; no dependencies or API keys required for the offline labs.
+
+```sh
+python -m platform_lab
+python -m unittest discover -s tests -v
+```
+
+## Start here
+- [Architecture and limitations](docs/architecture.md)
+- [Curriculum (70 planned recipes)](docs/curriculum.md)
+- [Career pathways](docs/pathways.md)
+- [FDE field manual](docs/field-manual.md)
+- [Resource registry](docs/references.md)
+- [Roadmap](ROADMAP.md)
+- [Local AI simulation](recipes/01-local-ai/README.md)
+- [Threat modeling](recipes/02-threat-model/README.md)
+- [Policy gateway](recipes/03-gateway/README.md)
+
+The gateway is a pure policy simulator, not an authenticated network service. Local AI is a deterministic mock, not actual inference. No customer data, external requests or autonomous tool execution are used.
+
+Code: Apache-2.0. Documentation: proposed CC BY 4.0, subject to owner approval before publication. No third-party source code incorporated.
+
+## Structured learning and interview preparation
+
+[Start the Security FDE learning journey](docs/learning/index.md) — entry-level and experienced pathways, weekly assignments, diagnostic, interview practice and capstone.
