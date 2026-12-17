@@ -1,8 +1,10 @@
 # FDE Security Cookbook
 
-An independent, vendor-neutral learning pathway for AI security engineering, architecture, and forward-deployed engineering.
+An independent, vendor-neutral learning path for **AI security engineering**, **LLM security**, **AI-native DevSecOps**, and **Security Forward-Deployed Engineering (FDE)**.
 
 **v0.1.0 review candidate — educational prototype, not production software.**
+
+Explore practical security architecture and engineering for generative AI, retrieval-augmented generation (RAG), AI agents and MCP integrations, alongside threat modeling, governance, and enterprise delivery. The roadmap contains 70 learning topics; three offline simulation labs are currently runnable.
 
 ## What is FDE — and why Security FDE?
 
@@ -33,7 +35,7 @@ python -m unittest discover -s tests -v
 
 ## Start here
 - [Architecture and limitations](docs/architecture.md)
-- [Curriculum (70 planned recipes)](docs/curriculum.md)
+- [AI security curriculum (70 roadmap topics)](docs/curriculum.md)
 - [Career pathways](docs/pathways.md)
 - [FDE field manual](docs/field-manual.md)
 - [Resource registry](docs/references.md)
@@ -41,6 +43,8 @@ python -m unittest discover -s tests -v
 - [Local AI simulation](recipes/01-local-ai/README.md)
 - [Threat modeling](recipes/02-threat-model/README.md)
 - [Policy gateway](recipes/03-gateway/README.md)
+
+Topics include AI and LLM security, RAG and agent security, MCP security, threat modeling, AI governance, model and data protection, secure AI development, DevSecOps, and customer-facing security engineering. See the [curriculum](docs/curriculum.md) for what is planned versus implemented.
 
 The gateway is a pure policy simulator, not an authenticated network service. Local AI is a deterministic mock, not actual inference. No customer data, external requests or autonomous tool execution are used.
 
