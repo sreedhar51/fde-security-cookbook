@@ -1,0 +1,2 @@
+# Policy gateway simulation
+Scenario: fictional enterprise routing policy. Objective: reject unknown metadata and non-public cloud routes. Run `python -m platform_lab`. Review the matrix test in `tests/test_labs.py`. Boundary: trusted metadata assumption at function entry. Acceptance: all 36 combinations match the declared policy; denied requests return no mock response. Limitation: no authentication, actual routing or network enforcement. Interview: how would trusted identity and classification be established? Reference: OWASP GenAI and NIST AI RMF.

@@ -1,0 +1,18 @@
+# Capstone: fictional enterprise knowledge assistant
+
+A fictional organization wants employees to query internal policy documents. Restricted documents must remain accessible only to authorized reviewers. No real customer data or services are used.
+
+## Deliverables
+
+1. Discovery brief: users, business outcome, assumptions and constraints.
+2. Data inventory and trust-boundary diagram.
+3. Threat model, risk register and two architecture decision records.
+4. Run the three existing offline labs from the repository root: `python -m platform_lab` and `python -m unittest discover -s tests -v`.
+5. Design (not implemented in this release) authenticated retrieval, agent permissions and operational monitoring.
+6. Acceptance matrix: distinguish executed tests from planned checks; include expected denial, allowed routing, data isolation and recovery cases.
+7. Go/no-go recommendation, known limitations, ownership and handoff runbook.
+8. Five-minute demonstration and ten-minute architecture discussion.
+
+## Review rubric
+
+Score discovery, architecture, control reasoning, evidence quality and communication 0–3 each. Target at least 2 in each. A reviewer should be able to reproduce the offline demo and distinguish design proposals from actual behavior. This capstone is a portfolio exercise, not a production deployment.

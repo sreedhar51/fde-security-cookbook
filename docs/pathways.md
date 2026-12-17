@@ -1,0 +1,14 @@
+# Learning pathways
+
+| Path | Sequence | Evidence |
+|---|---|---|
+| Certification | Tracks 1–3, 8–9 | Original knowledge checks and official outline mapping |
+| AI security engineer | Tracks 1, 3–6, 8, 11–12 | Tested implementation and explanation |
+| AI security architect | Tracks 2–9, 11–12 | Threat model, ADRs, risk and control evidence |
+| Security FDE | Tracks 4–12 | Fictional customer discovery, acceptance and handoff |
+
+ISC2 mapping (provisional; verify official outline before publication): fundamentals → 1; governance → 2; data/model → 3; architecture/IAM → 4–7; operations → 8–9; threats/lifecycle → 11–12. No actual exam questions included.
+
+## Structured learning and interview preparation
+
+[Start the Security FDE learning journey](learning/index.md) — entry-level and experienced pathways, weekly assignments, diagnostic, interview practice and capstone.

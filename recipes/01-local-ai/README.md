@@ -1,0 +1,2 @@
+# Offline local AI simulation
+Scenario: fictional office FAQ. Objective: distinguish approved synthetic lookup from unknown requests. Run `python -m platform_lab`. The local lookup returns a fixed answer for an approved topic and a fallback otherwise. Boundary: caller to fixture lookup. Tests: known and unknown topic. Limitation: no real inference, authorization or isolation. Interview: what changes when a real model is introduced? Reference: NIST AI RMF.

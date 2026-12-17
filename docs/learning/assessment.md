@@ -1,0 +1,20 @@
+# Diagnostic and readiness assessment
+
+Score each competency 0–3: 0 unfamiliar; 1 explain with notes; 2 independently demonstrate in a synthetic exercise; 3 explain trade-offs and reproduce evidence. Record artifact paths and review dates. Self-assessment is not accreditation.
+
+| Competency | Diagnostic task | Minimum target |
+|---|---|---|
+| Python/Git | Explain and rerun a unit test | 2 |
+| APIs/IAM | Explain identity versus authorization | 2 |
+| AI/ML | Explain leakage and inference | 2 |
+| Threat modeling | Draw trust boundaries | 2 |
+| Data policy | Explain gateway denial cases | 2 |
+| RAG | Design permission-aware retrieval | 2 |
+| Agents/MCP | Design scoped mock tool access | 2 |
+| SDLC | Map requirements to release checks | 2 |
+| Assurance | Distinguish executed and planned tests | 2 |
+| Operations | Write a recovery tabletop | 2 |
+| FDE delivery | Present discovery and acceptance artifacts | 2 |
+| Architecture | Defend two ADRs | 2 |
+
+Entry learners start at week 1. Experienced learners may skip foundations only if they score 2 or higher in Python/Git and APIs/IAM; revisit weak topics. Review every four weeks. For portfolio readiness, target at least 2 in every area, reproduce all existing lab tests, complete the capstone and mock interview. Design-only evidence does not demonstrate implementation proficiency; advanced implementation gaps must be recorded and addressed before claiming engineering readiness.

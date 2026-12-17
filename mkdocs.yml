@@ -1,0 +1,17 @@
+site_name: FDE Security Cookbook
+nav:
+  - Home: index.md
+  - FDE and Security FDE roles: fde-role.md
+  - Architecture: architecture.md
+  - Curriculum: curriculum.md
+  - Pathways: pathways.md
+  - Field manual: field-manual.md
+  - References: references.md
+  - Learning academy:
+      - Start here: learning/index.md
+      - Entry-level pathway: learning/entry-level.md
+      - Experienced pathway: learning/experienced-security.md
+      - Learning materials: learning/materials.md
+      - Readiness assessment: learning/assessment.md
+      - Interview preparation: learning/interviews.md
+      - Capstone: learning/capstone.md

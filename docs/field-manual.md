@@ -1,0 +1,15 @@
+# FDE field manual
+
+For a fictional knowledge assistant: discover business objective and data owners; assess technical readiness and risk; document trust boundaries; agree acceptance criteria; build in isolation; validate against synthetic fixtures; document residual risks; obtain authorized release approval; assign operational ownership and rollback responsibility.
+
+## Reusable engagement template
+- Business objective and non-goals:
+- Stakeholders and data owner:
+- Data classification and approved destinations:
+- Architecture and assumptions:
+- Control owner and verification method:
+- Acceptance criteria and actual evidence:
+- Residual risks and approval owner:
+- Monitoring, rollback and handoff:
+
+Commercial applications (future): secure coding-agent adoption, private AI deployment, continuous assurance. Keep commercial engagements separate from educational claims.

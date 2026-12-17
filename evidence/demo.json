@@ -1,0 +1,16 @@
+{
+  "local_lab": "The fictional office opens at 9 AM.",
+  "threat_model_complete": true,
+  "gateway_allowed": {
+    "allowed": true,
+    "route": "cloud",
+    "reason": "policy_allowed",
+    "response": "Synthetic model response"
+  },
+  "gateway_denied": {
+    "allowed": false,
+    "route": null,
+    "reason": "cloud_denied",
+    "response": null
+  }
+}

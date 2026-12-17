@@ -1,0 +1,11 @@
+test_denied_has_no_response (test_labs.Labs.test_denied_has_no_response) ... ok
+test_local_known (test_labs.Labs.test_local_known) ... ok
+test_local_unknown (test_labs.Labs.test_local_unknown) ... ok
+test_mock_response (test_labs.Labs.test_mock_response) ... ok
+test_policy_matrix (test_labs.Labs.test_policy_matrix) ... ok
+test_threat_model (test_labs.Labs.test_threat_model) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
