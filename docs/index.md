@@ -1,5 +1,8 @@
-# FDE Security Cookbook
-Independent educational project for AI security engineering and FDE. See Architecture for scope and limitations, Curriculum for planned lessons, and Pathways for career learning sequences. The initial labs are offline simulations.
+# FDE Security Cookbook: AI Security and Forward-Deployed Engineering
+
+Independent, vendor-neutral learning resource for AI security engineering, LLM and agent security, AI-native DevSecOps, and the Security Forward-Deployed Engineer (FDE) role. It includes a 70-topic learning roadmap and three runnable offline simulation labs; see the [curriculum](curriculum.md) for implementation status.
+
+Start with the [architecture and limitations](architecture.md), the [AI security curriculum](curriculum.md), or the [career learning pathways](pathways.md).
 
 ## Start with the role
 
