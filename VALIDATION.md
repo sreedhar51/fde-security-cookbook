@@ -26,3 +26,10 @@ OK
 ## Learning academy update
 
 Six existing unit tests passed; relative documentation links checked. 24-week and 12-week plans, 22 modules, 44 questions and six scenarios added. External links, rendered MkDocs and remote CI not verified. No advanced runtime labs added.
+
+## Advanced learning companions (2026-12-17)
+
+- Fetched the unchanged Python module and test files from the repository; ran `python -m unittest discover -s tests -v`: 6 passed (including the policy matrix). Ran `python -m platform_lab`: exit 0.
+- Checked 44 internal relative links in the new/updated Markdown files and all 17 MkDocs navigation targets against known repository paths: no missing paths.
+- Checked the official Claude Academy catalog, AWS AIP-C01 guide, GIAC GAIPS page and Pearson VUE Claude certification page. Other external links were not individually reverified; no third-party content or source code imported.
+- Added three documentation-only companions, plus navigation, cross-links and resource references. The number of implemented labs is unchanged; no claims of advanced runtime implementation. MkDocs rendering, remote CI and an independent content/security review remain pending.
