@@ -9,3 +9,11 @@ Choose a pathway after completing the [diagnostic](assessment.md).
 - [Portfolio capstone](capstone.md)
 
 The existing three offline labs are runnable. Other assignments are design exercises or independent learning; advanced engineering recipes remain planned. External resources may require accounts or have changed. Certification preparation is supplementary; verify the official exam outline via the [resource registry](../references.md).
+
+## Applied and advanced learning companions
+
+- [Seven secure agent engineering build modules](agent-build-track.md) — Python, LangGraph, permission-aware RAG, MCP, multi-agent coordination, evaluations and production-style simulation.
+- [Certification roadmap and exam preparation](certification-roadmap.md) — vendor-neutral and provider credentials, Claude Academy sequence, eligibility and readiness gates.
+- [Advanced interview preparation](advanced-interviews.md) — role-specific system design, coding, architecture leadership and fictional customer cases.
+
+These extend the existing pathways; the proposed build modules are learner assignments, not implemented labs. Use the same weekly study budget and reuse evidence across tracks.
