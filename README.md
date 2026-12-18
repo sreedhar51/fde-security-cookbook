@@ -53,3 +53,5 @@ Code: Apache-2.0. Documentation: proposed CC BY 4.0, subject to owner approval b
 ## Structured learning and interview preparation
 
 [Start the Security FDE learning journey](docs/learning/index.md) — entry-level and experienced pathways, weekly assignments, diagnostic, interview practice and capstone.
+
+For experienced practitioners: [seven progressive agent engineering assignments](docs/learning/agent-build-track.md), [certification planning](docs/learning/certification-roadmap.md), and [advanced engineer, architect and FDE interview practice](docs/learning/advanced-interviews.md). These are learning guides, not new runnable labs or accredited credentials.
