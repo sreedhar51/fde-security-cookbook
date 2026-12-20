@@ -26,6 +26,8 @@ HTTP separates requests and responses; authentication establishes identity, auth
 
 **Supplemental reading:** [h4cker — Infrastructure and network security](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/infrastructure-network-security).
 
+**Foundations refresher:** [Microsoft Security-101 — IAM key concepts](https://github.com/microsoft/Security-101/blob/main/2.1%20IAM%20key%20concepts.md).
+
 **Assignment:** Draw a request flow for a fictional document service; label identity and authorization checks.
 
 **Acceptance check:** Distinguish 401 from 403 and identify the trust boundary.
@@ -37,6 +39,8 @@ Least privilege limits authority; defense in depth uses independent controls; co
 **Read:** [Primary learning resource](https://www.cisa.gov/securebydesign).
 
 **Supplemental reading:** [h4cker — Cybersecurity fundamentals](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/fundamentals).
+
+**Foundations refresher:** [Microsoft Security-101 — CIA and key security concepts](https://github.com/microsoft/Security-101/blob/main/1.1%20The%20CIA%20triad%20and%20other%20key%20concepts.md).
 
 **Assignment:** Create an asset inventory and permission matrix for three fictional users.
 
@@ -50,6 +54,8 @@ Training adjusts parameters; validation guides choices; held-out testing estimat
 
 **Supplemental reading:** [h4cker — ML fundamentals](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/ML-Fundamentals).
 
+**Foundations refresher:** [Microsoft Security-101 — AI security concepts](https://github.com/microsoft/Security-101/blob/main/8.1%20AI%20security%20key%20concepts.md).
+
 **Assignment:** Split a synthetic dataset by record group; explain why duplicates across splits are misleading.
 
 **Acceptance check:** Identify leakage and distinguish precision from recall.
@@ -61,6 +67,8 @@ Tokens represent text fragments; context is input available at inference; genera
 **Read:** [Primary learning resource](https://huggingface.co/learn).
 
 **Supplemental reading:** [h4cker — LLM engineering](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering).
+
+**Foundations refresher:** [Microsoft Security-101 — Training, retrieval and inference](https://github.com/microsoft/Security-101/blob/main/8.1%20AI%20security%20key%20concepts.md).
 
 **Assignment:** Run the offline local AI exercise; label which behavior is simulated.
 
@@ -74,6 +82,8 @@ Risk combines likelihood and impact in context; control owners maintain safeguar
 
 **Supplemental reading:** [h4cker — AI risk management](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security/ai-risk-management).
 
+**Foundations refresher:** [Microsoft Security-101 — Responsible AI](https://github.com/microsoft/Security-101/blob/main/8.3%20Responsible%20AI.md).
+
 **Assignment:** Write an AI inventory and risk register with owners and review dates.
 
 **Acceptance check:** Each risk has treatment, evidence and residual risk.
@@ -86,6 +96,8 @@ A trust boundary separates different authority or trust assumptions. Threat mode
 
 **Supplemental reading:** [h4cker — AI security](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security).
 
+**Foundations refresher:** [Microsoft Security-101 — Common cybersecurity threats](https://github.com/microsoft/Security-101/blob/main/1.2%20Common%20cybersecurity%20threats.md).
+
 **Assignment:** Run the threat-model lab and draw a fictional assistant data flow.
 
 **Acceptance check:** Identify three boundaries and one verification per control.
@@ -96,6 +108,8 @@ Classification guides handling; provenance records origin; integrity checks dete
 
 **Read:** [Primary learning resource](https://doi.org/10.6028/NIST.AI.600-1).
 
+**Foundations refresher:** [Microsoft Security-101 — Data protection controls](https://github.com/microsoft/Security-101/blob/main/7.2%20Data%20security%20capabilities.md).
+
 **Assignment:** Create a synthetic data inventory with retention, routing and model provenance rules.
 
 **Acceptance check:** Restricted records have explicit handling and deletion owners.
@@ -105,6 +119,8 @@ Classification guides handling; provenance records origin; integrity checks dete
 A gateway mediates requests; policy must rely on trusted metadata rather than generated text. Unknown classifications should deny by default.
 
 **Read:** [Primary learning resource](https://www.openpolicyagent.org/).
+
+**Foundations refresher:** [Microsoft Security-101 — Identity controls](https://github.com/microsoft/Security-101/blob/main/2.3%20IAM%20capabilities.md).
 
 **Assignment:** Run the policy gateway lab; explain each denial in its test matrix.
 
@@ -118,6 +134,8 @@ Retrieval augments generation with documents. Authorization must constrain retri
 
 **Supplemental reading:** [h4cker — RAG resources](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/RAG).
 
+**Foundations refresher:** [Microsoft Security-101 — AI safeguards and access before retrieval](https://github.com/microsoft/Security-101/blob/main/8.2%20AI%20security%20capabilities.md).
+
 **Assignment:** Run the [permission-aware retrieval lab](../labs/secure-rag.md), then design the expected results for two fictional tenants.
 
 **Acceptance check:** No unauthorized document enters context; describe deletion behavior.
@@ -129,6 +147,8 @@ Agents select actions dynamically; workflows use predefined steps. Use the simpl
 **Read:** [Primary learning resource](https://www.anthropic.com/research/building-effective-agents).
 
 **Supplemental reading:** [h4cker — Agent skills](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security/agent-skills).
+
+**Foundations refresher:** [Microsoft Security-101 — Agent identity and access](https://github.com/microsoft/Security-101/blob/main/9.1%20Agent%20identity%20and%20access.md).
 
 **Assignment:** Draw a bounded workflow with a human approval step and stop condition.
 
@@ -142,6 +162,8 @@ MCP connects applications with tools and context. Tool descriptions are not auth
 
 **Supplemental reading:** [h4cker — MCP security](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security/MCP-Security).
 
+**Foundations refresher:** [Microsoft Security-101 — Securing agent tools and MCP](https://github.com/microsoft/Security-101/blob/main/9.2%20Securing%20agent%20tools%20and%20MCP.md).
+
 **Assignment:** Run the [mock tool broker lab](../labs/tool-broker.md), then extend the permission matrix for mock read and approval operations.
 
 **Acceptance check:** Every operation has a scope, owner and denial condition.
@@ -153,6 +175,8 @@ A harness manages state, tool access, budgets and termination. External controls
 **Read:** [Primary learning resource](https://www.anthropic.com/engineering).
 
 **Supplemental reading:** [h4cker — Harness engineering](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/harness-engineering).
+
+**Foundations refresher:** [Microsoft Security-101 — Runtime governance and open standards](https://github.com/microsoft/Security-101/blob/main/9.3%20Runtime%20governance%20and%20open%20standards.md).
 
 **Assignment:** Specify a bounded agent state machine with approval and cancellation states.
 
@@ -166,6 +190,8 @@ Versioned intent captures requirements; AI-generated code requires review and in
 
 **Supplemental reading:** [h4cker — DevSecOps](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/application-security/devsecops).
 
+**Foundations refresher:** [Microsoft Security-101 — Application security capabilities](https://github.com/microsoft/Security-101/blob/main/5.2%20AppSec%20key%20capabilities.md).
+
 **Assignment:** Draft security intent and a release checklist for a fictional change.
 
 **Acceptance check:** Every requirement maps to a test or explicit review.
@@ -177,6 +203,8 @@ Provenance records how artifacts were built; dependency inventories support revi
 **Read:** [Primary learning resource](https://slsa.dev/).
 
 **Supplemental reading:** [h4cker — Defensive security and SBOM](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/defensive-security).
+
+**Foundations refresher:** [Microsoft Security-101 — Infrastructure security capabilities](https://github.com/microsoft/Security-101/blob/main/6.2%20Infrastructure%20security%20capabilities.md).
 
 **Assignment:** Create a dependency inventory for the existing offline labs and propose review criteria.
 
@@ -190,6 +218,8 @@ Local inference changes data exposure and operational responsibilities; it does 
 
 **Supplemental reading:** [h4cker — Cloud and container security](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/cloud-container-security).
 
+**Foundations refresher:** [Microsoft Security-101 — Infrastructure security concepts](https://github.com/microsoft/Security-101/blob/main/6.1%20Infrastructure%20security%20key%20concepts.md).
+
 **Assignment:** Compare local and approved cloud designs using a fictional data policy.
 
 **Acceptance check:** Document cost, privacy, availability and maintenance trade-offs.
@@ -201,6 +231,8 @@ Quality and security metrics measure different outcomes. Deterministic control t
 **Read:** [Primary learning resource](https://github.com/openai/openai-cookbook).
 
 **Supplemental reading:** [h4cker — AI security and model testing references](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security).
+
+**Foundations refresher:** [Microsoft Security-101 — Responsible AI](https://github.com/microsoft/Security-101/blob/main/8.3%20Responsible%20AI.md).
 
 **Assignment:** Create ten synthetic acceptance cases with expected outcomes; run existing tests.
 
@@ -214,6 +246,8 @@ Telemetry supports diagnosis; logs should minimize sensitive data. Incident read
 
 **Supplemental reading:** [h4cker — AI incident response and automation](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/incident-response-and-automation).
 
+**Foundations refresher:** [Microsoft Security-101 — Security operations capabilities](https://github.com/microsoft/Security-101/blob/main/4.3%20SecOps%20capabilities.md).
+
 **Assignment:** Write a tabletop runbook for a fictional authorization failure.
 
 **Acceptance check:** Identify escalation owner, recovery criteria and evidence retention.
@@ -223,6 +257,8 @@ Telemetry supports diagnosis; logs should minimize sensitive data. Incident read
 Discovery clarifies users, outcomes, dependencies and constraints before implementation.
 
 **Read:** [Primary learning resource](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).
+
+**Foundations refresher:** [Microsoft Security-101 — Shared responsibility](https://github.com/microsoft/Security-101/blob/main/1.6%20Shared%20responsibility%20model.md).
 
 **Assignment:** Write a discovery brief and five stakeholder questions for a fictional customer.
 
@@ -234,6 +270,8 @@ Acceptance criteria define observable outcomes; rollout and handoff require name
 
 **Read:** [Primary learning resource](https://github.com/priyankavergadia/fde-cookbook).
 
+**Foundations refresher:** [Microsoft Security-101 — Security practices and documentation](https://github.com/microsoft/Security-101/blob/main/1.4%20Security%20practices%20and%20documentation.md).
+
 **Assignment:** Create a go/no-go checklist and operational handoff for the fictional customer.
 
 **Acceptance check:** Risk owner, release owner and support owner are explicit.
@@ -243,6 +281,8 @@ Acceptance criteria define observable outcomes; rollout and handoff require name
 ADRs record context, alternatives, decisions and consequences. Principal-level judgment includes organizational constraints and trade-offs.
 
 **Read:** [Primary learning resource](https://www.nist.gov/itl/ai-risk-management-framework).
+
+**Foundations refresher:** [Microsoft Security-101 — Zero Trust fundamentals](https://github.com/microsoft/Security-101/blob/main/1.5%20Zero%20trust.md).
 
 **Assignment:** Write two ADRs comparing alternative designs.
 
@@ -261,3 +301,5 @@ Evidence matters more than claims. Explain what you implemented, measured, simul
 Study alongside the [AI Security Fundamentals companion](ai-security-fundamentals.md) for structured review, original exercises and framework-to-evidence mapping. Reuse the existing weekly study budget.
 
 Use the [h4cker technical reference map](h4cker-resource-map.md) for selected technical readings and suggested safe exercises.
+
+For beginners, use the [Microsoft Security-101 nine-module map](microsoft-security-101-resource-map.md) and quiz readiness checks; experienced learners can focus on gaps and modules 7–9.

@@ -10,6 +10,7 @@ Links carried forward from planning; availability, versions and licenses not rev
 |---|---|---|
 | FDE Cookbook | https://github.com/priyankavergadia/fde-cookbook | FDE |
 | The Art of Hacking — h4cker (Omar Santos) | https://github.com/The-Art-of-Hacking/h4cker | Cybersecurity fundamentals, AI security, RAG, MCP, harness, DevSecOps, incident response; [curated map](learning/h4cker-resource-map.md) |
+| Microsoft Security-101 (Cybersecurity for Beginners) | https://github.com/microsoft/Security-101 | Recommended beginner foundation; [nine-module learning map](learning/microsoft-security-101-resource-map.md) |
 | Dark-Moon | https://github.com/ASCIT31/Dark-Moon | Defensive assurance concepts |
 | Unofficial ISC2 guide | https://github.com/port502/isc2-AI-Cert-Book | Curriculum comparison |
 | ISC2 | https://www.isc2.org/new-ai-certification | Certification |
@@ -50,3 +51,8 @@ The [applied agent track](learning/agent-build-track.md), [certification roadmap
 ## h4cker technical references
 
 See the [curated h4cker resource map](learning/h4cker-resource-map.md) for selected upstream directory links across ten competency areas and defensive exercises. Reviewed selected directory listings and README content December 20, 2026; external tools and linked resources were not executed or audited. No upstream content imported. Use primary standards and official certification guides for authoritative requirements.
+
+## Microsoft Security-101 and runtime governance
+
+- [Microsoft Security-101](https://github.com/microsoft/Security-101), [study guide](https://github.com/microsoft/Security-101/blob/main/study_guide.md) and [course changelog](https://github.com/microsoft/Security-101/blob/main/changelog.md): [curriculum mapping, quizzes, original FDE exercises and readiness guidance](learning/microsoft-security-101-resource-map.md). Reviewed current English course entry points on December 20, 2026.
+- [Agent Hooks](https://github.com/responsibleai/agent-hooks), [Agent Control Specification](https://github.com/responsibleai/agent-control-spec) and [Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit): optional references identified by the upstream Module 9. Landing repositories verified; implementation and conformance not tested here.

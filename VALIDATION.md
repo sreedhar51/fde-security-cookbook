@@ -47,3 +47,9 @@ Six existing unit tests passed; relative documentation links checked. 24-week an
 - Reviewed the upstream h4cker repository README, AI and cybersecurity domain indexes, certification and lab section indexes, and selected MCP, agent skills, harness, RAG, incident response, application security and cloud security README content. Verified all 31 distinct referenced upstream directory/file paths against the current upstream Git tree. No external scripts or labs executed; linked third-party resources have not been audited.
 - Re-ran 20 unittest methods, compile check and integrated demo successfully. No runtime code changed.
 - MkDocs strict build passed; site validation now covers 23 indexable HTML pages, 167 search records, generated sitemap, canonical URLs, metadata and internal links.
+
+### Microsoft Security-101 foundations reference update (same v0.2.0 pull request)
+
+- Reviewed Microsoft Security-101's current English README, study guide, changelog, selected AI/agent lessons (Modules 8–9), sample README and upstream Git tree. All 40 distinct linked Security-101 Git paths exist, including all 27 lesson pages and nine quiz pages; the Agent Hooks, Agent Control Specification and Microsoft Agent Governance Toolkit landing repositories were also located. Reading-time and question totals are author-reported. No external code, samples, quiz content or scripts imported, executed or security-audited.
+- Re-ran 20 unittest methods, compile check and integrated demo successfully. This is a documentation-only change; no runtime code changed.
+- MkDocs strict build passed. Site validation now covers 24 indexable HTML pages, 178 search records, generated sitemap, canonical URLs, metadata and internal links.

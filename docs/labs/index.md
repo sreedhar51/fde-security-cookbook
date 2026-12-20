@@ -22,3 +22,5 @@ python -m unittest discover -s tests -v
 Each lab is an educational simulation, not a production-grade control. The [curriculum](../curriculum.md) distinguishes planned lessons from tested implementations.
 
 For further reading on building isolated learning environments and defensive assurance, use the [h4cker technical reference map](../learning/h4cker-resource-map.md). External exercises are not included in the five runnable labs or their test results.
+
+For introductory IAM and agent governance context, see the [Microsoft Security-101 foundations map](../learning/microsoft-security-101-resource-map.md). The external offline sample described there is optional and is not included in our runtime lab count or test results.

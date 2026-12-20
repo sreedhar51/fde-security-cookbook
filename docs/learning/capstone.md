@@ -22,3 +22,5 @@ A fictional organization wants employees to query internal policy documents. Res
 Score discovery, architecture, control reasoning, evidence quality and communication 0–3 each. Target at least 2 in each. A reviewer should be able to reproduce the offline demo and distinguish design proposals from actual behavior. This capstone is a portfolio exercise, not a production deployment.
 
 Use the [h4cker-inspired defensive evidence exercises](h4cker-resource-map.md#original-defensive-evidence-exercises) to strengthen architecture, harness, RAG, incident tabletop and customer rollout evidence. External labs are optional reading, not completed portfolio work.
+
+Use the [Microsoft Security-101 portfolio bridge](microsoft-security-101-resource-map.md#original-hands-on-learning-and-portfolio-evidence) to translate beginner course concepts into our distinct fictional small-business policy assistant, control evidence and customer handoff.

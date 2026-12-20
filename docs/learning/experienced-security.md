@@ -28,3 +28,5 @@ Use [learning materials](materials.md), [assessment](assessment.md), [interview 
 Study alongside the [AI Security Fundamentals companion](ai-security-fundamentals.md) for structured review, original exercises and framework-to-evidence mapping. Reuse the existing weekly study budget.
 
 Use the [h4cker technical reference map](h4cker-resource-map.md) to close technical gaps in agent harness security, MCP, RAG, secure coding-agent adoption and incident response.
+
+Use the [Microsoft Security-101 experienced refresher](microsoft-security-101-resource-map.md#experienced-security-professional-focused-refresher) selectively, especially modules 7–9 (data protection, AI security, agent identity, MCP and runtime governance).

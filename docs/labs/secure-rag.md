@@ -64,3 +64,5 @@ Suggested answer: propagate a verified identity and tenant membership, filter re
 References: [OWASP GenAI Security](https://genai.owasp.org/), [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework).
 
 Supplemental reading: Omar Santos’s [h4cker RAG resources](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/RAG) and [vector database references](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/vector-databases).
+
+Introductory companion reading: [Microsoft Security-101 — AI security capabilities](https://github.com/microsoft/Security-101/blob/main/8.2%20AI%20security%20capabilities.md), especially pre-retrieval data access checks.

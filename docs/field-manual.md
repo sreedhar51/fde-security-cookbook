@@ -19,3 +19,5 @@ For a fictional knowledge assistant: discover business objective and data owners
 Commercial applications (future): secure coding-agent adoption, private AI deployment, continuous assurance. Keep commercial engagements separate from educational claims.
 
 Use the [h4cker resource map exercises](learning/h4cker-resource-map.md#original-defensive-evidence-exercises) to prepare defensive evidence for fictional customers, including a secure coding-agent pilot and incident tabletop.
+
+The [Microsoft Security-101 portfolio bridge](learning/microsoft-security-101-resource-map.md#original-hands-on-learning-and-portfolio-evidence) reinforces customer/provider responsibility, accountable identities, control evidence and acceptance for a fictional engagement.

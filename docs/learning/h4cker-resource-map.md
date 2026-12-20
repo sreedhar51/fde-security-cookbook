@@ -55,3 +55,5 @@ These are suggested exercises, not additional shipped labs. Never report an unex
 ## Attribution and limitations
 
 Omar Santos, [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker), upstream project licensed under [MIT](https://github.com/The-Art-of-Hacking/h4cker/blob/master/LICENSE); third-party resources and embedded materials may carry separate terms. Reviewed selected directory listings and README content, not every referenced file or tool. No upstream code, labs, scripts, images or source text imported or executed. This map is original commentary, with no claim of affiliation or endorsement.
+
+New learners should first use the [Microsoft Security-101 foundations map](microsoft-security-101-resource-map.md), then use h4cker selectively for deeper hands-on technical reading.

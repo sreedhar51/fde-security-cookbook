@@ -40,3 +40,5 @@ Use [learning materials](materials.md), [assessment](assessment.md), [interview 
 Study alongside the [AI Security Fundamentals companion](ai-security-fundamentals.md) for structured review, original exercises and framework-to-evidence mapping. Reuse the existing weekly study budget.
 
 Use the [h4cker technical reference map](h4cker-resource-map.md) for supplemental fundamentals, programming, LLM engineering, cloud and defensive security readings; its suggested sequence aligns with this pathway.
+
+For learners new to security, use the [Microsoft Security-101 six-week foundation companion](microsoft-security-101-resource-map.md#entry-level-engineer-six-week-foundation-companion) and upstream quizzes within the existing weekly study budget. It supports foundational understanding but does not replace Python/Git or hands-on implementation.

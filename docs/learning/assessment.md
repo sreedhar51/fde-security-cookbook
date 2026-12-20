@@ -22,3 +22,5 @@ Score each competency 0–3: 0 unfamiliar; 1 explain with notes; 2 independently
 | Architecture | Defend two ADRs | 2 |
 
 Entry learners start at week 1. Experienced learners may skip foundations only if they score 2 or higher in Python/Git and APIs/IAM; revisit weak topics. Review every four weeks. For portfolio readiness, target at least 2 in every area, reproduce all existing lab tests, complete the capstone and mock interview. Design-only evidence does not demonstrate implementation proficiency; advanced implementation gaps must be recorded and addressed before claiming engineering readiness.
+
+Recommended security-foundations diagnostic: use [Microsoft Security-101 module checkpoints and quizzes](microsoft-security-101-resource-map.md#study-pathways-and-readiness). Treat quizzes as knowledge checks only; the practical 0–3 scoring and independent evidence requirements remain unchanged.

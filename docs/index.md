@@ -13,7 +13,7 @@ Learn how to **design, secure, validate and deliver enterprise AI systems** as a
 | Preparing for an interview | [Technical and customer interview preparation](learning/interviews.md) |
 | Want working implementations | [Five hands-on offline labs](labs/index.md) |
 
-Explore the [AI Security Fundamentals companion](learning/ai-security-fundamentals.md), [h4cker technical resource map](learning/h4cker-resource-map.md), [agent build track](learning/agent-build-track.md), [certification roadmap](learning/certification-roadmap.md) and [advanced interviews](learning/advanced-interviews.md).
+Explore the [AI Security Fundamentals companion](learning/ai-security-fundamentals.md), [h4cker technical resource map](learning/h4cker-resource-map.md), [Microsoft Security-101 foundations](learning/microsoft-security-101-resource-map.md), [agent build track](learning/agent-build-track.md), [certification roadmap](learning/certification-roadmap.md) and [advanced interviews](learning/advanced-interviews.md).
 
 Start with the [FDE role and responsibilities](fde-role.md), review the [competency assessment](learning/assessment.md), and build a [fictional customer capstone](learning/capstone.md).
 

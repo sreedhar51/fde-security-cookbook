@@ -65,6 +65,8 @@ For structured fundamentals, certification practice, OWASP and MITRE ATLAS, gove
 
 Complementary technical reading: [h4cker cybersecurity and AI security reference map](docs/learning/h4cker-resource-map.md), based on Omar Santos’s resource collection, with selected AI security, RAG, MCP, harness engineering, DevSecOps and defensive operations references.
 
+New to cybersecurity? Start with the [Microsoft Security-101 foundations map](docs/learning/microsoft-security-101-resource-map.md), covering all nine upstream modules and their quizzes, with special emphasis on AI security, agent identity, MCP and runtime governance.
+
 ## Learn, contribute and follow releases
 
 Use the [role guide](docs/fde-role.md) to understand responsibilities and competencies, then choose a learning pathway. Submit original defensive recipe proposals or corrections through [issues](https://github.com/sreedhar51/fde-security-cookbook/issues); see [contribution guidelines](CONTRIBUTING.md) and [security reporting](SECURITY.md). This independent project is not an official ISC2, Anthropic, OpenAI, NIST or OWASP resource.
