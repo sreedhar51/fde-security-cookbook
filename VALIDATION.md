@@ -53,3 +53,9 @@ Six existing unit tests passed; relative documentation links checked. 24-week an
 - Reviewed Microsoft Security-101's current English README, study guide, changelog, selected AI/agent lessons (Modules 8–9), sample README and upstream Git tree. All 40 distinct linked Security-101 Git paths exist, including all 27 lesson pages and nine quiz pages; the Agent Hooks, Agent Control Specification and Microsoft Agent Governance Toolkit landing repositories were also located. Reading-time and question totals are author-reported. No external code, samples, quiz content or scripts imported, executed or security-audited.
 - Re-ran 20 unittest methods, compile check and integrated demo successfully. This is a documentation-only change; no runtime code changed.
 - MkDocs strict build passed. Site validation now covers 24 indexable HTML pages, 178 search records, generated sitemap, canonical URLs, metadata and internal links.
+
+### Post-merge development roadmap update — 2026-12-20
+
+- Confirmed PR #3 merged to main at `ac892a0980b9da367ab97ace440ae076515d059d`; main validation passed. Pages build completed successfully, but deployment failed because Pages was disabled (HTTP 404 in deploy job). Owner configuration remains pending.
+- This change is documentation-only. Re-ran 20 unittest methods, integrated demo, MkDocs strict build and site verification successfully: 24 indexable pages and 179 search records.
+- v0.3.0 trusted identity and auditable control-plane project, later MCP integration, coding-agent adoption and private AI milestones remain **planned**, not implemented or validated. The updated roadmap defines release gates for that future work.
