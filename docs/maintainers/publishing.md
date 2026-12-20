@@ -4,6 +4,12 @@ description: Maintainer checklist for GitHub topics, documentation hosting, secu
 ---
 # Repository maintenance and discoverability
 
+## Current baseline (December 20, 2026)
+
+PR #3 is merged into main, and [main validation](https://github.com/sreedhar51/fde-security-cookbook/actions/runs/50659563144) passed. The [Pages workflow](https://github.com/sreedhar51/fde-security-cookbook/actions/runs/50659563173) built the static site successfully but the deploy job returned HTTP 404 with instructions to enable GitHub Pages. Repository Pages is currently disabled, topics are empty, and a formal release has not been created. The owner-only [Issue #4](https://github.com/sreedhar51/fde-security-cookbook/issues/4) tracks the remaining tasks.
+
+Treat discoverability as a parallel workstream; it need not block development of the next identity/policy lab. Enable Pages first, rerun the existing workflow on main and verify the live URL before setting About website or submitting the sitemap.
+
 ## Repository metadata
 
 In the GitHub repository About panel, set:

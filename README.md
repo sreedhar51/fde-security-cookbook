@@ -8,7 +8,7 @@ A free, vendor-neutral learning pathway for **AI Security Engineers, AI Security
 
 **Start here:** [24-week entry-level pathway](docs/learning/entry-level.md) · [12-week experienced cybersecurity pathway](docs/learning/experienced-security.md) · [Interview preparation](docs/learning/interviews.md) · [Hands-on labs](docs/labs/index.md).
 
-**Proposed v0.2.0 learning preview — educational prototypes, not production software.** Five runnable offline exercises, 20 unit-test methods and 70 planned curriculum entries. The curriculum is progressively implemented; advanced recipes are clearly labeled planned.
+**v0.2.0 learning preview — merged; formal release pending. Educational prototypes, not production software.** Five runnable offline exercises, 20 unit-test methods and 70 planned curriculum entries. The curriculum is progressively implemented; advanced recipes are clearly labeled planned.
 
 ## What is FDE — and why Security FDE?
 
@@ -43,7 +43,7 @@ python -m unittest discover -s tests -v
 - [Career pathways](docs/pathways.md)
 - [FDE field manual](docs/field-manual.md)
 - [Resource registry](docs/references.md)
-- [Roadmap](ROADMAP.md)
+- [Roadmap and next engineering priority: trusted identity and auditable policy control plane](ROADMAP.md)
 - [Local AI simulation](recipes/01-local-ai/README.md)
 - [Threat modeling](recipes/02-threat-model/README.md)
 - [Policy gateway](recipes/03-gateway/README.md)
