@@ -1,6 +1,10 @@
+---
+title: "AI security engineering lessons and practical assignments"
+description: "Original learning modules, primary resources, assignments and measurable acceptance checks."
+---
 # Learning materials and assignments
 
-Original concise lessons. External readings supplement these notes; links have not been freshly verified. Assignments are offline defensive exercises or design tasks, not implemented advanced labs.
+Original concise lessons. External readings supplement these notes; links have not been freshly verified. Assignments are offline defensive exercises or design tasks. Five labs are implemented; production-grade advanced labs remain planned.
 
 ## M01 — Engineering foundations
 
@@ -98,7 +102,7 @@ Retrieval augments generation with documents. Authorization must constrain retri
 
 **Read:** [Primary learning resource](https://github.com/openai/openai-cookbook).
 
-**Assignment:** Design a paper-only retrieval flow and expected results for two fictional tenants.
+**Assignment:** Run the [permission-aware retrieval lab](../labs/secure-rag.md), then design the expected results for two fictional tenants.
 
 **Acceptance check:** No unauthorized document enters context; describe deletion behavior.
 
@@ -118,7 +122,7 @@ MCP connects applications with tools and context. Tool descriptions are not auth
 
 **Read:** [Primary learning resource](https://modelcontextprotocol.io/).
 
-**Assignment:** Create a paper-only tool permission matrix for mock read and approval operations.
+**Assignment:** Run the [mock tool broker lab](../labs/tool-broker.md), then extend the permission matrix for mock read and approval operations.
 
 **Acceptance check:** Every operation has a scope, owner and denial condition.
 
@@ -221,3 +225,5 @@ Evidence matters more than claims. Explain what you implemented, measured, simul
 **Assignment:** Prepare a five-minute demo and a fictional engagement case study.
 
 **Acceptance check:** Reproduce tests and answer follow-up questions without claiming production experience.
+
+Study alongside the [AI Security Fundamentals companion](ai-security-fundamentals.md) for structured review, original exercises and framework-to-evidence mapping. Reuse the existing weekly study budget.

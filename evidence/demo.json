@@ -12,5 +12,27 @@
     "route": null,
     "reason": "cloud_denied",
     "response": null
+  },
+  "retrieval_employee": {
+    "answer": "Fictional office policy: opens at nine.",
+    "citations": [
+      "blue-office"
+    ]
+  },
+  "retrieval_reviewer": {
+    "answer": "Fictional office policy: opens at nine. Fictional office review: blue marker.",
+    "citations": [
+      "blue-office",
+      "blue-review"
+    ]
+  },
+  "tool_before_approval": {
+    "allowed": false,
+    "reason": "approval_required"
+  },
+  "tool_after_approval": {
+    "allowed": true,
+    "reason": "policy_allowed",
+    "result": "Synthetic tool result"
   }
 }

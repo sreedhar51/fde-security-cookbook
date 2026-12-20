@@ -33,3 +33,11 @@ Six existing unit tests passed; relative documentation links checked. 24-week an
 - Checked 44 internal relative links in the new/updated Markdown files and all 17 MkDocs navigation targets against known repository paths: no missing paths.
 - Checked the official Claude Academy catalog, AWS AIP-C01 guide, GIAC GAIPS page and Pearson VUE Claude certification page. Other external links were not individually reverified; no third-party content or source code imported.
 - Added three documentation-only companions, plus navigation, cross-links and resource references. The number of implemented labs is unchanged; no claims of advanced runtime implementation. MkDocs rendering, remote CI and an independent content/security review remain pending.
+
+## Proposed 0.2.0 learning and discoverability update — 2026-12-20
+
+- Reconciled the pending changes against the latest main after PR #2, retaining the advanced learner companions.
+- Python 3.12.16: 20 unittest methods passed (including existing 36-combination gateway matrix and negative fixture cases for invalid identities, malformed documents/requests, tenant and resource boundaries, approval expiry and one-use, and budgets). Compile check and integrated demo succeeded. See [tests](evidence/tests.txt) and [demo](evidence/demo.json).
+- MkDocs 1.6.1 strict build passed; [site checks](evidence/site-validation.txt) verified 22 indexable pages, canonical URLs, meta descriptions, sitemap inclusion, internal generated links and 159 search records. Native syntax highlighting CDN disabled so the site does not need that external script. This is a local static build, not confirmation of live deployment or Google indexing.
+- Reviewed the AI Security Fundamentals upstream README and checked official ISC2, ISACA and IAPP certification pages and selected NIST/OWASP primary references. No third-party code or question content imported. External standalone tool not run or audited; some linked references and older curriculum resources remain unverified.
+- Remote CI, Pages deployment, metadata configuration, tagged release and independent human review are separate gates. Runtime exercises are deterministic and use synthetic records only. No live inference, real authentication, distributed enforcement, production security audit or MCP transport verification.

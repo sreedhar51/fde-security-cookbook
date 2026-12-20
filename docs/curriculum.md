@@ -1,5 +1,9 @@
+---
+title: "AI security engineering curriculum: 70 recipe roadmap"
+description: "Browse planned and runnable exercises across AI security, governance, secure RAG, agent and MCP security, private AI and AI-native SDLC."
+---
 # Curriculum
-70 roadmap entries; only three offline exercises implemented.
+70 roadmap entries; five offline exercises are available. Some exercises cover multiple topics. All items marked planned are not implemented.
 
 ## AI and ML foundations
 
@@ -28,18 +32,18 @@
 ## Secure LLM and RAG
 
 16. Policy gateway — offline exercise available
-17. Document permissions — planned
-18. Tenant isolation — planned
+17. Document permissions — [offline exercise available](labs/secure-rag.md)
+18. Tenant isolation — [offline exercise available](labs/secure-rag.md)
 19. Retrieval quality — planned
 20. Safe logging — planned
 
 ## Agent and MCP security
 
 21. Agent identity — planned
-22. Tool permissions — planned
-23. Approval design — planned
+22. Tool permissions — [offline exercise available](labs/tool-broker.md)
+23. Approval design — [offline exercise available](labs/tool-broker.md)
 24. Integration contracts — planned
-25. Execution budgets — planned
+25. Execution budgets — [offline exercise available](labs/tool-broker.md)
 
 ## Coding agents and supply chain
 
@@ -106,3 +110,6 @@
 68. Simulated shadow mode — planned
 69. Rollback readiness — planned
 70. Continuous ownership — planned
+
+
+Cross-reference the [AI Security Fundamentals companion](learning/ai-security-fundamentals.md) for risk, governance, threat modeling, certification and defensive controls; upstream modules are complementary, not additional implemented cookbook labs.

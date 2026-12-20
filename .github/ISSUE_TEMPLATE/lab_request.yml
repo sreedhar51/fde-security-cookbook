@@ -1,0 +1,19 @@
+name: Learning lab proposal
+description: Propose an original defensive AI security engineering recipe.
+title: "Lab: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Fictional customer scenario and skill
+      description: Use synthetic data only. Describe the intended learning outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Include positive and negative tests, trust boundaries and limitations.
+    validations:
+      required: true

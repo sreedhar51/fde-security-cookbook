@@ -1,3 +1,7 @@
+---
+title: "AI security learning resources and standards"
+description: "Curated primary references, frameworks, FDE learning materials, Anthropic SDLC, ISC2 and agent security resources."
+---
 # Resource registry
 
 Links carried forward from planning; availability, versions and licenses not reverified for this release. No source text or code imported.
@@ -35,3 +39,9 @@ The [applied agent track](learning/agent-build-track.md), [certification roadmap
 | Claude certification | https://www.pearsonvue.com/us/en/anthropic.html | Certification and eligibility |
 | OpenAI interview guidance | https://openai.com/interview-guide/ | Role preparation |
 | Anthropic candidate AI guidance | https://www.anthropic.com/candidate-ai-guidance | Role preparation |
+
+
+## AI Security Fundamentals companion
+
+- [Darryl MacLeod — AI Security Fundamentals](https://github.com/darrylmacleod/ai-security-fundamentals): reviewed upstream README December 20, 2026; independent study tool. See the [detailed mapping, official framework/credential sources and original exercises](learning/ai-security-fundamentals.md). The app was not executed or security-audited; no upstream content or code imported.
+- [NIST adversarial ML taxonomy](https://doi.org/10.6028/NIST.AI.100-2e2025), [MITRE ATLAS](https://atlas.mitre.org/) and [OWASP Agentic Top 10](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/): primary references for defensive threat-to-control mapping.

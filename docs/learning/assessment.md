@@ -1,3 +1,7 @@
+---
+title: "Security FDE readiness and competency assessment"
+description: "Evaluate security engineering foundations, AI architecture, governance, customer engineering and portfolio readiness."
+---
 # Diagnostic and readiness assessment
 
 Score each competency 0–3: 0 unfamiliar; 1 explain with notes; 2 independently demonstrate in a synthetic exercise; 3 explain trade-offs and reproduce evidence. Record artifact paths and review dates. Self-assessment is not accreditation.
@@ -9,8 +13,8 @@ Score each competency 0–3: 0 unfamiliar; 1 explain with notes; 2 independently
 | AI/ML | Explain leakage and inference | 2 |
 | Threat modeling | Draw trust boundaries | 2 |
 | Data policy | Explain gateway denial cases | 2 |
-| RAG | Design permission-aware retrieval | 2 |
-| Agents/MCP | Design scoped mock tool access | 2 |
+| RAG | Run and explain permission-aware retrieval | 2 |
+| Agents/MCP | Run and explain scoped mock tool access | 2 |
 | SDLC | Map requirements to release checks | 2 |
 | Assurance | Distinguish executed and planned tests | 2 |
 | Operations | Write a recovery tabletop | 2 |

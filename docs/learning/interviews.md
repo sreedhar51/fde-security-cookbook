@@ -1,3 +1,7 @@
+---
+title: "AI Security Engineer and Security FDE interview preparation"
+description: "Original technical questions and answers, system design prompts and behavioral customer-facing scenarios."
+---
 # Interview preparation
 
 Original practice questions, not actual employer or certification exam questions. Answer aloud before reading the suggested answer.
@@ -100,7 +104,7 @@ Suggested answer: Retrieval augments generation with documents. Authorization mu
 
 **Q20. How would you demonstrate this competency to a customer or interviewer?**
 
-Suggested answer: Design a paper-only retrieval flow and expected results for two fictional tenants. Evidence: No unauthorized document enters context; describe deletion behavior.
+Suggested answer: Run the permission-aware retrieval lab and explain expected results for two fictional tenants. Evidence: No unauthorized document enters context; describe deletion behavior.
 
 ## Agent engineering
 
@@ -120,7 +124,7 @@ Suggested answer: MCP connects applications with tools and context. Tool descrip
 
 **Q24. How would you demonstrate this competency to a customer or interviewer?**
 
-Suggested answer: Create a paper-only tool permission matrix for mock read and approval operations. Evidence: Every operation has a scope, owner and denial condition.
+Suggested answer: Run the mock agent broker lab and explain the permission matrix for read and approval operations. Evidence: Every operation has a scope, owner and denial condition.
 
 ## Agent harness
 

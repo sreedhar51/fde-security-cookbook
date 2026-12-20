@@ -1,3 +1,7 @@
+---
+title: Applied secure agent engineering build track
+description: Seven learning assignments for secure agent engineering, RAG, MCP, evaluations and delivery.
+---
 # Applied secure agent engineering: seven build modules
 
 This companion extends M10–M18 in the [learning materials](materials.md) and the [capstone](capstone.md). It addresses both building AI systems securely and applying AI to defensive security work. These are **proposed learner assignments**, not additional runnable labs shipped by this repository. The existing offline labs and their limitations remain unchanged.
@@ -51,3 +55,6 @@ This is a conceptual design, not the architecture of the current offline lab. Au
 - A short demo, a failure/recovery explanation, and next steps.
 
 Map A1/A3 to a defensive evidence assistant; A2/A4/A5 to a reusable agent control plane; A6 to continuous assurance; A7 to an enterprise deployment kit. Reuse the same repo and evidence rather than building seven unrelated apps. A passing synthetic test suite establishes only the tested properties in that environment; it is not a security guarantee.
+
+
+Use the [AI Security Fundamentals companion](ai-security-fundamentals.md) to trace threats to controls. The [RAG](../labs/secure-rag.md) and [mock broker](../labs/tool-broker.md) are runnable foundations; the seven advanced assignments remain learner work, not completed production systems.

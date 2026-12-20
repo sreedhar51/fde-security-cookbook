@@ -1,3 +1,7 @@
+---
+title: "Secure enterprise knowledge assistant capstone"
+description: "Build and present a fictional customer engagement with architecture, threat models, offline labs, acceptance evidence and handoff."
+---
 # Capstone: fictional enterprise knowledge assistant
 
 A fictional organization wants employees to query internal policy documents. Restricted documents must remain accessible only to authorized reviewers. No real customer data or services are used.
@@ -7,8 +11,8 @@ A fictional organization wants employees to query internal policy documents. Res
 1. Discovery brief: users, business outcome, assumptions and constraints.
 2. Data inventory and trust-boundary diagram.
 3. Threat model, risk register and two architecture decision records.
-4. Run the three existing offline labs from the repository root: `python -m platform_lab` and `python -m unittest discover -s tests -v`.
-5. Design (not implemented in this release) authenticated retrieval, agent permissions and operational monitoring.
+4. Run the five existing offline labs from the repository root: `python -m platform_lab` and `python -m unittest discover -s tests -v`.
+5. Demonstrate [permission-aware retrieval](../labs/secure-rag.md) and [mock tool permissions](../labs/tool-broker.md); design (not implemented) production authentication, real model integration and operational monitoring.
 6. Acceptance matrix: distinguish executed tests from planned checks; include expected denial, allowed routing, data isolation and recovery cases.
 7. Go/no-go recommendation, known limitations, ownership and handoff runbook.
 8. Five-minute demonstration and ten-minute architecture discussion.

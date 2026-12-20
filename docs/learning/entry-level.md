@@ -1,3 +1,7 @@
+---
+title: "24-week entry-level AI security engineer pathway"
+description: "Week-by-week engineering, security and AI foundations, labs and practice for aspiring Security FDEs."
+---
 # Entry Level Security FDE pathway
 
 No professional security experience assumed. Install Python 3.11+ and Git; use a local editor. Repeat weeks as needed; the plan is a foundation, not a guarantee of job readiness.
@@ -17,9 +21,9 @@ Estimated 8–10 hours/week. Allocate roughly 40% reading, 40% practice and 20% 
 | 9 | M07 Threat modeling: Run the threat-model lab and draw a fictional assistant data flow. | Identify three boundaries and one verification per control. |
 | 10 | M08 Data and model security: Create a synthetic data inventory with retention, routing and model provenance rules. | Restricted records have explicit handling and deletion owners. |
 | 11 | M09 AI gateway: Run the policy gateway lab; explain each denial in its test matrix. | Show denied requests produce no synthetic model response. |
-| 12 | M10 Permission-aware RAG: Design a paper-only retrieval flow and expected results for two fictional tenants. | No unauthorized document enters context; describe deletion behavior. |
+| 12 | M10 Permission-aware RAG: Run the [permission-aware RAG lab](../labs/secure-rag.md) and design expected results for two fictional tenants. | No unauthorized document enters context; describe deletion behavior. |
 | 13 | M11 Agent engineering: Draw a bounded workflow with a human approval step and stop condition. | Explain why a deterministic workflow may be preferable. |
-| 14 | M12 MCP and tool governance: Create a paper-only tool permission matrix for mock read and approval operations. | Every operation has a scope, owner and denial condition. |
+| 14 | M12 MCP and tool governance: Run the [agent broker lab](../labs/tool-broker.md) and create a tool permission matrix for mock read and approval operations. | Every operation has a scope, owner and denial condition. |
 | 15 | M13 Agent harness: Specify a bounded agent state machine with approval and cancellation states. | Explain how cancellation and duplicate requests are handled. |
 | 16 | M14 AI-native SDLC: Draft security intent and a release checklist for a fictional change. | Every requirement maps to a test or explicit review. |
 | 17 | M15 Supply chain: Create a dependency inventory for the existing offline labs and propose review criteria. | Distinguish provenance from vulnerability assessment. |
@@ -32,3 +36,5 @@ Estimated 8–10 hours/week. Allocate roughly 40% reading, 40% practice and 20% 
 | 24 | M22 Portfolio and interview: Prepare a five-minute demo and a fictional engagement case study. | Reproduce tests and answer follow-up questions without claiming production experience. |
 
 Use [learning materials](materials.md), [assessment](assessment.md), [interview preparation](interviews.md) and [capstone](capstone.md). Keep a weekly journal of evidence, gaps and next actions.
+
+Study alongside the [AI Security Fundamentals companion](ai-security-fundamentals.md) for structured review, original exercises and framework-to-evidence mapping. Reuse the existing weekly study budget.

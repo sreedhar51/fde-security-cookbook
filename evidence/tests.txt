@@ -4,8 +4,22 @@ test_local_unknown (test_labs.Labs.test_local_unknown) ... ok
 test_mock_response (test_labs.Labs.test_mock_response) ... ok
 test_policy_matrix (test_labs.Labs.test_policy_matrix) ... ok
 test_threat_model (test_labs.Labs.test_threat_model) ... ok
+test_employee_only_sees_own_internal (test_secure_retrieval.RetrievalTests.test_employee_only_sees_own_internal) ... ok
+test_high_scoring_restricted_record_never_enters_context (test_secure_retrieval.RetrievalTests.test_high_scoring_restricted_record_never_enters_context) ... ok
+test_missing_match_and_validation (test_secure_retrieval.RetrievalTests.test_missing_match_and_validation) ... ok
+test_model_context_has_no_foreign_marker_or_citation (test_secure_retrieval.RetrievalTests.test_model_context_has_no_foreign_marker_or_citation) ... ok
+test_other_tenant_separated (test_secure_retrieval.RetrievalTests.test_other_tenant_separated) ... ok
+test_reviewer_sees_own_internal_and_restricted (test_secure_retrieval.RetrievalTests.test_reviewer_sees_own_internal_and_restricted) ... ok
+test_unknown_and_forged_identity_fail_closed (test_secure_retrieval.RetrievalTests.test_unknown_and_forged_identity_fail_closed) ... ok
+test_unknown_label_denied (test_secure_retrieval.RetrievalTests.test_unknown_label_denied) ... ok
+test_approval_cannot_authorize_other_resource_or_tenant (test_tool_broker.BrokerTests.test_approval_cannot_authorize_other_resource_or_tenant) ... ok
+test_approval_is_required_and_independent (test_tool_broker.BrokerTests.test_approval_is_required_and_independent) ... ok
+test_expired_and_invalid_grants (test_tool_broker.BrokerTests.test_expired_and_invalid_grants) ... ok
+test_invalid_budgets (test_tool_broker.BrokerTests.test_invalid_budgets) ... ok
+test_read_allowed_and_budget_enforced (test_tool_broker.BrokerTests.test_read_allowed_and_budget_enforced) ... ok
+test_unknown_tool_tenant_resource_and_identity_denied (test_tool_broker.BrokerTests.test_unknown_tool_tenant_resource_and_identity_denied) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.001s
+Ran 20 tests in 0.001s
 
 OK

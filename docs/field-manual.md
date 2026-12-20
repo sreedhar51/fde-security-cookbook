@@ -1,3 +1,7 @@
+---
+title: "Security FDE field manual and customer delivery playbook"
+description: "Practice discovery, risk assessment, acceptance criteria, security evidence, deployment and operational handoff."
+---
 # FDE field manual
 
 For a fictional knowledge assistant: discover business objective and data owners; assess technical readiness and risk; document trust boundaries; agree acceptance criteria; build in isolation; validate against synthetic fixtures; document residual risks; obtain authorized release approval; assign operational ownership and rollback responsibility.

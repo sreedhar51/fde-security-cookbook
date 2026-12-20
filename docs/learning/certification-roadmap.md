@@ -1,3 +1,7 @@
+---
+title: AI security certification roadmap
+description: Credential priorities, official references and readiness gates for AI security engineers and architects.
+---
 # AI security certification roadmap
 
 Certifications are one part of the [learning journey](index.md), distinct from practical engineering and [interview readiness](advanced-interviews.md). This example sequence is for experienced security practitioners aiming at AI security engineer, architect or Security FDE roles; beginners should complete the [foundation pathway](entry-level.md) first. No credential guarantees a role, seniority or compensation. Prior experience and demonstrated impact matter.
@@ -56,3 +60,8 @@ Use the [Claude certification FAQ](https://anthropic-partners.skilljar.com/page/
 For a 48-active-week plan at 10 hours/week, allocate roughly 210 hours to exam-specific work, 72 hours to interviews, and 198 hours to AI/ML learning and portfolio work. Reallocate rather than double-counting shared exercises; retain buffer weeks. These are planning assumptions, not a promise that the listed certifications can all be earned within one year. Defer later credentials rather than compressing skill development. Use [career pathways](../pathways.md) to adjust for the intended role.
 
 Provider catalog references for AWS, GIAC and Claude were checked 2026-12-17; recheck before enrolling, and verify all other links and terms independently.
+
+
+## Independent fundamentals and governance practice
+
+The [AI Security Fundamentals companion](ai-security-fundamentals.md) covers ISC2 AI Security, ISACA AAISM/AAIR/AAIA/AAIG and IAPP AIGP, including current status/eligibility caveats, practice plans and official resources. Choose the governance, assurance or risk specialization that fits your role; do not assume third-party mocks mirror real exams.
