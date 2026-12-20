@@ -21,3 +21,5 @@ For experienced learners, run [applied agent engineering](learning/agent-build-t
 
 
 Use the [AI Security Fundamentals companion](learning/ai-security-fundamentals.md) as structured reading and practice, without replacing practical engineering assignments.
+
+Use the [h4cker technical reference map](learning/h4cker-resource-map.md) as a complementary engineering library based on skill gaps and the intended role.

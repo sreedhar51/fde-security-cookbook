@@ -18,6 +18,7 @@ The [five offline labs](../labs/index.md) are runnable and include permission-aw
 
 - [Seven secure agent engineering build modules](agent-build-track.md) — Python, LangGraph, permission-aware RAG, MCP, multi-agent coordination, evaluations and production-style simulation.
 - [AI Security Fundamentals companion](ai-security-fundamentals.md) — certification mapping, practice, governance, risk, OWASP, ATLAS and original portfolio exercises.
+- [h4cker technical resource map](h4cker-resource-map.md) — Omar Santos’s selected fundamentals, AI security, RAG, MCP, harness, DevSecOps and incident-response references.
 - [Certification roadmap and exam preparation](certification-roadmap.md) — vendor-neutral and provider credentials, Claude Academy sequence, eligibility and readiness gates.
 - [Advanced interview preparation](advanced-interviews.md) — role-specific system design, coding, architecture leadership and fictional customer cases.
 

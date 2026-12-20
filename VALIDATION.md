@@ -41,3 +41,9 @@ Six existing unit tests passed; relative documentation links checked. 24-week an
 - MkDocs 1.6.1 strict build passed; [site checks](evidence/site-validation.txt) verified 22 indexable pages, canonical URLs, meta descriptions, sitemap inclusion, internal generated links and 159 search records. Native syntax highlighting CDN disabled so the site does not need that external script. This is a local static build, not confirmation of live deployment or Google indexing.
 - Reviewed the AI Security Fundamentals upstream README and checked official ISC2, ISACA and IAPP certification pages and selected NIST/OWASP primary references. No third-party code or question content imported. External standalone tool not run or audited; some linked references and older curriculum resources remain unverified.
 - Remote CI, Pages deployment, metadata configuration, tagged release and independent human review are separate gates. Runtime exercises are deterministic and use synthetic records only. No live inference, real authentication, distributed enforcement, production security audit or MCP transport verification.
+
+### h4cker reference update (same v0.2.0 pull request)
+
+- Reviewed the upstream h4cker repository README, AI and cybersecurity domain indexes, certification and lab section indexes, and selected MCP, agent skills, harness, RAG, incident response, application security and cloud security README content. Verified all 31 distinct referenced upstream directory/file paths against the current upstream Git tree. No external scripts or labs executed; linked third-party resources have not been audited.
+- Re-ran 20 unittest methods, compile check and integrated demo successfully. No runtime code changed.
+- MkDocs strict build passed; site validation now covers 23 indexable HTML pages, 167 search records, generated sitemap, canonical URLs, metadata and internal links.

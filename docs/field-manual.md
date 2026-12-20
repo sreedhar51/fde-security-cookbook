@@ -17,3 +17,5 @@ For a fictional knowledge assistant: discover business objective and data owners
 - Monitoring, rollback and handoff:
 
 Commercial applications (future): secure coding-agent adoption, private AI deployment, continuous assurance. Keep commercial engagements separate from educational claims.
+
+Use the [h4cker resource map exercises](learning/h4cker-resource-map.md#original-defensive-evidence-exercises) to prepare defensive evidence for fictional customers, including a secure coding-agent pilot and incident tabletop.

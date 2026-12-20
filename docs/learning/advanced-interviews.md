@@ -59,3 +59,5 @@ Consult employer descriptions and hiring guidance directly: [OpenAI interview gu
 
 
 For governance, threat taxonomy and certification-related questions, work through the original [companion interview prompts](ai-security-fundamentals.md#original-interview-prompts).
+
+Practice the [h4cker-inspired defensive interview extensions](h4cker-resource-map.md#interview-prompt-extensions) for harness design, MCP controls, SOC incident response and private AI architecture.

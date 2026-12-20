@@ -63,6 +63,8 @@ For experienced practitioners: [seven progressive agent engineering assignments]
 
 For structured fundamentals, certification practice, OWASP and MITRE ATLAS, governance and risk exercises: [AI Security Fundamentals companion](docs/learning/ai-security-fundamentals.md), a curated guide to Darryl MacLeod’s independent study resource with original FDE assignments.
 
+Complementary technical reading: [h4cker cybersecurity and AI security reference map](docs/learning/h4cker-resource-map.md), based on Omar Santos’s resource collection, with selected AI security, RAG, MCP, harness engineering, DevSecOps and defensive operations references.
+
 ## Learn, contribute and follow releases
 
 Use the [role guide](docs/fde-role.md) to understand responsibilities and competencies, then choose a learning pathway. Submit original defensive recipe proposals or corrections through [issues](https://github.com/sreedhar51/fde-security-cookbook/issues); see [contribution guidelines](CONTRIBUTING.md) and [security reporting](SECURITY.md). This independent project is not an official ISC2, Anthropic, OpenAI, NIST or OWASP resource.

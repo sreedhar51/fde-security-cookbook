@@ -65,3 +65,5 @@ Provider catalog references for AWS, GIAC and Claude were checked 2026-12-17; re
 ## Independent fundamentals and governance practice
 
 The [AI Security Fundamentals companion](ai-security-fundamentals.md) covers ISC2 AI Security, ISACA AAISM/AAIR/AAIA/AAIG and IAPP AIGP, including current status/eligibility caveats, practice plans and official resources. Choose the governance, assurance or risk specialization that fits your role; do not assume third-party mocks mirror real exams.
+
+For optional general IT/security and AI practitioner preparation, review Omar Santos’s [h4cker certification directory](https://github.com/The-Art-of-Hacking/h4cker/tree/master/certifications) and [Cisco AITECH course supplements](https://github.com/The-Art-of-Hacking/h4cker/tree/master/certifications/cisco/AITECH). They are supplementary, not an independent recommendation to pursue extra certifications; verify current official exam guides and eligibility. See the [technical resource map](h4cker-resource-map.md).

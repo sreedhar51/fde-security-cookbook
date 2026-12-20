@@ -20,3 +20,5 @@ python -m unittest discover -s tests -v
 | [Agent tool broker](tool-broker.md) | Least privilege, approvals and bounded execution | Scope, approval and budget tests |
 
 Each lab is an educational simulation, not a production-grade control. The [curriculum](../curriculum.md) distinguishes planned lessons from tested implementations.
+
+For further reading on building isolated learning environments and defensive assurance, use the [h4cker technical reference map](../learning/h4cker-resource-map.md). External exercises are not included in the five runnable labs or their test results.

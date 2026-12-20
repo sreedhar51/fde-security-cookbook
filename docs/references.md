@@ -9,6 +9,7 @@ Links carried forward from planning; availability, versions and licenses not rev
 | Source | URL | Mapping |
 |---|---|---|
 | FDE Cookbook | https://github.com/priyankavergadia/fde-cookbook | FDE |
+| The Art of Hacking — h4cker (Omar Santos) | https://github.com/The-Art-of-Hacking/h4cker | Cybersecurity fundamentals, AI security, RAG, MCP, harness, DevSecOps, incident response; [curated map](learning/h4cker-resource-map.md) |
 | Dark-Moon | https://github.com/ASCIT31/Dark-Moon | Defensive assurance concepts |
 | Unofficial ISC2 guide | https://github.com/port502/isc2-AI-Cert-Book | Curriculum comparison |
 | ISC2 | https://www.isc2.org/new-ai-certification | Certification |
@@ -45,3 +46,7 @@ The [applied agent track](learning/agent-build-track.md), [certification roadmap
 
 - [Darryl MacLeod — AI Security Fundamentals](https://github.com/darrylmacleod/ai-security-fundamentals): reviewed upstream README December 20, 2026; independent study tool. See the [detailed mapping, official framework/credential sources and original exercises](learning/ai-security-fundamentals.md). The app was not executed or security-audited; no upstream content or code imported.
 - [NIST adversarial ML taxonomy](https://doi.org/10.6028/NIST.AI.100-2e2025), [MITRE ATLAS](https://atlas.mitre.org/) and [OWASP Agentic Top 10](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/): primary references for defensive threat-to-control mapping.
+
+## h4cker technical references
+
+See the [curated h4cker resource map](learning/h4cker-resource-map.md) for selected upstream directory links across ten competency areas and defensive exercises. Reviewed selected directory listings and README content December 20, 2026; external tools and linked resources were not executed or audited. No upstream content imported. Use primary standards and official certification guides for authoritative requirements.

@@ -62,3 +62,5 @@ The directory is a synthetic fixture, not an authentication system. The caller s
 Suggested answer: propagate a verified identity and tenant membership, filter results in a trusted service, fail closed on missing metadata, invalidate authorization-sensitive caches and evaluate negative and positive cases independently of the model.
 
 References: [OWASP GenAI Security](https://genai.owasp.org/), [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework).
+
+Supplemental reading: Omar Santos’s [h4cker RAG resources](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/RAG) and [vector database references](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/vector-databases).

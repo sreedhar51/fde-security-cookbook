@@ -52,3 +52,5 @@ This lab is not MCP wire-protocol implementation or real agent execution. Mock p
 - Why are timeouts and budgets not a substitute for authorization?
 
 References: [Anthropic Building Effective Agents](https://www.anthropic.com/research/building-effective-agents), [Model Context Protocol](https://modelcontextprotocol.io/), [OWASP GenAI Security](https://genai.owasp.org/).
+
+Supplemental reading: Omar Santos’s [h4cker MCP security](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security/MCP-Security) and [harness engineering](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/harness-engineering) resources.

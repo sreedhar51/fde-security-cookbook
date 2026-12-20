@@ -238,3 +238,5 @@ Suggested answer: Prepare a five-minute demo and a fictional engagement case stu
 | Explain an architecture trade-off to a nontechnical stakeholder | Business impact, alternatives, recommendation, uncertainty, decision owner |
 
 Run a 60-minute mock: 10 minutes fundamentals, 15 engineering, 20 system design, 10 customer scenario, 5 feedback. Score each section 0–3 for accuracy, reasoning and evidence; target 2 or higher in each dimension. Repeat weak areas. Do not claim simulated work was a real customer engagement.
+
+For additional technical interview exercises, see the [h4cker reference map interview extensions](h4cker-resource-map.md#interview-prompt-extensions).

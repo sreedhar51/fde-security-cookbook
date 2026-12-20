@@ -26,3 +26,5 @@ Estimated 8–12 hours/week. Allocate roughly 40% reading, 40% practice and 20% 
 Use [learning materials](materials.md), [assessment](assessment.md), [interview preparation](interviews.md) and [capstone](capstone.md). Keep a weekly journal of evidence, gaps and next actions.
 
 Study alongside the [AI Security Fundamentals companion](ai-security-fundamentals.md) for structured review, original exercises and framework-to-evidence mapping. Reuse the existing weekly study budget.
+
+Use the [h4cker technical reference map](h4cker-resource-map.md) to close technical gaps in agent harness security, MCP, RAG, secure coding-agent adoption and incident response.

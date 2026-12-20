@@ -12,6 +12,8 @@ Python functions, types and exceptions; Git records changes; tests compare actua
 
 **Read:** [Primary learning resource](https://docs.python.org/3/tutorial/).
 
+**Supplemental reading:** [h4cker — Application security and scripting](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/application-security).
+
 **Assignment:** Write a pure function classifying fictional records; test valid and invalid inputs.
 
 **Acceptance check:** Explain a failing test and show a clean rerun.
@@ -21,6 +23,8 @@ Python functions, types and exceptions; Git records changes; tests compare actua
 HTTP separates requests and responses; authentication establishes identity, authorization determines permitted actions. TLS protects transport, not application permissions.
 
 **Read:** [Primary learning resource](https://developer.mozilla.org/en-US/docs/Web/HTTP).
+
+**Supplemental reading:** [h4cker — Infrastructure and network security](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/infrastructure-network-security).
 
 **Assignment:** Draw a request flow for a fictional document service; label identity and authorization checks.
 
@@ -32,6 +36,8 @@ Least privilege limits authority; defense in depth uses independent controls; co
 
 **Read:** [Primary learning resource](https://www.cisa.gov/securebydesign).
 
+**Supplemental reading:** [h4cker — Cybersecurity fundamentals](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/fundamentals).
+
 **Assignment:** Create an asset inventory and permission matrix for three fictional users.
 
 **Acceptance check:** Every permission has a business reason and owner.
@@ -41,6 +47,8 @@ Least privilege limits authority; defense in depth uses independent controls; co
 Training adjusts parameters; validation guides choices; held-out testing estimates generalization. Leakage makes evaluation misleading.
 
 **Read:** [Primary learning resource](https://developers.google.com/machine-learning/crash-course).
+
+**Supplemental reading:** [h4cker — ML fundamentals](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/ML-Fundamentals).
 
 **Assignment:** Split a synthetic dataset by record group; explain why duplicates across splits are misleading.
 
@@ -52,6 +60,8 @@ Tokens represent text fragments; context is input available at inference; genera
 
 **Read:** [Primary learning resource](https://huggingface.co/learn).
 
+**Supplemental reading:** [h4cker — LLM engineering](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering).
+
 **Assignment:** Run the offline local AI exercise; label which behavior is simulated.
 
 **Acceptance check:** Explain why a mock cannot establish real model quality.
@@ -62,6 +72,8 @@ Risk combines likelihood and impact in context; control owners maintain safeguar
 
 **Read:** [Primary learning resource](https://www.nist.gov/itl/ai-risk-management-framework).
 
+**Supplemental reading:** [h4cker — AI risk management](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security/ai-risk-management).
+
 **Assignment:** Write an AI inventory and risk register with owners and review dates.
 
 **Acceptance check:** Each risk has treatment, evidence and residual risk.
@@ -71,6 +83,8 @@ Risk combines likelihood and impact in context; control owners maintain safeguar
 A trust boundary separates different authority or trust assumptions. Threat models connect assets, risks, controls and verification.
 
 **Read:** [Primary learning resource](https://genai.owasp.org/).
+
+**Supplemental reading:** [h4cker — AI security](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security).
 
 **Assignment:** Run the threat-model lab and draw a fictional assistant data flow.
 
@@ -102,6 +116,8 @@ Retrieval augments generation with documents. Authorization must constrain retri
 
 **Read:** [Primary learning resource](https://github.com/openai/openai-cookbook).
 
+**Supplemental reading:** [h4cker — RAG resources](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/RAG).
+
 **Assignment:** Run the [permission-aware retrieval lab](../labs/secure-rag.md), then design the expected results for two fictional tenants.
 
 **Acceptance check:** No unauthorized document enters context; describe deletion behavior.
@@ -111,6 +127,8 @@ Retrieval augments generation with documents. Authorization must constrain retri
 Agents select actions dynamically; workflows use predefined steps. Use the simplest design meeting requirements.
 
 **Read:** [Primary learning resource](https://www.anthropic.com/research/building-effective-agents).
+
+**Supplemental reading:** [h4cker — Agent skills](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security/agent-skills).
 
 **Assignment:** Draw a bounded workflow with a human approval step and stop condition.
 
@@ -122,6 +140,8 @@ MCP connects applications with tools and context. Tool descriptions are not auth
 
 **Read:** [Primary learning resource](https://modelcontextprotocol.io/).
 
+**Supplemental reading:** [h4cker — MCP security](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security/MCP-Security).
+
 **Assignment:** Run the [mock tool broker lab](../labs/tool-broker.md), then extend the permission matrix for mock read and approval operations.
 
 **Acceptance check:** Every operation has a scope, owner and denial condition.
@@ -131,6 +151,8 @@ MCP connects applications with tools and context. Tool descriptions are not auth
 A harness manages state, tool access, budgets and termination. External controls must remain authoritative.
 
 **Read:** [Primary learning resource](https://www.anthropic.com/engineering).
+
+**Supplemental reading:** [h4cker — Harness engineering](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/harness-engineering).
 
 **Assignment:** Specify a bounded agent state machine with approval and cancellation states.
 
@@ -142,6 +164,8 @@ Versioned intent captures requirements; AI-generated code requires review and in
 
 **Read:** [Primary learning resource](https://academy.claude.com/courses/ai-native-sdlc-playbook/introduction).
 
+**Supplemental reading:** [h4cker — DevSecOps](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/application-security/devsecops).
+
 **Assignment:** Draft security intent and a release checklist for a fictional change.
 
 **Acceptance check:** Every requirement maps to a test or explicit review.
@@ -151,6 +175,8 @@ Versioned intent captures requirements; AI-generated code requires review and in
 Provenance records how artifacts were built; dependency inventories support review. Neither alone guarantees safety.
 
 **Read:** [Primary learning resource](https://slsa.dev/).
+
+**Supplemental reading:** [h4cker — Defensive security and SBOM](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/defensive-security).
 
 **Assignment:** Create a dependency inventory for the existing offline labs and propose review criteria.
 
@@ -162,6 +188,8 @@ Local inference changes data exposure and operational responsibilities; it does 
 
 **Read:** [Primary learning resource](https://ollama.com/).
 
+**Supplemental reading:** [h4cker — Cloud and container security](https://github.com/The-Art-of-Hacking/h4cker/tree/master/cybersecurity-domains/cloud-container-security).
+
 **Assignment:** Compare local and approved cloud designs using a fictional data policy.
 
 **Acceptance check:** Document cost, privacy, availability and maintenance trade-offs.
@@ -172,6 +200,8 @@ Quality and security metrics measure different outcomes. Deterministic control t
 
 **Read:** [Primary learning resource](https://github.com/openai/openai-cookbook).
 
+**Supplemental reading:** [h4cker — AI security and model testing references](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security).
+
 **Assignment:** Create ten synthetic acceptance cases with expected outcomes; run existing tests.
 
 **Acceptance check:** Report actual results separately from unexecuted cases.
@@ -181,6 +211,8 @@ Quality and security metrics measure different outcomes. Deterministic control t
 Telemetry supports diagnosis; logs should minimize sensitive data. Incident readiness includes ownership, containment and recovery.
 
 **Read:** [Primary learning resource](https://opentelemetry.io/docs/).
+
+**Supplemental reading:** [h4cker — AI incident response and automation](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/incident-response-and-automation).
 
 **Assignment:** Write a tabletop runbook for a fictional authorization failure.
 
@@ -227,3 +259,5 @@ Evidence matters more than claims. Explain what you implemented, measured, simul
 **Acceptance check:** Reproduce tests and answer follow-up questions without claiming production experience.
 
 Study alongside the [AI Security Fundamentals companion](ai-security-fundamentals.md) for structured review, original exercises and framework-to-evidence mapping. Reuse the existing weekly study budget.
+
+Use the [h4cker technical reference map](h4cker-resource-map.md) for selected technical readings and suggested safe exercises.

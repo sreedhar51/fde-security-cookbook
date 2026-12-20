@@ -22,3 +22,5 @@ Filter synthetic documents using a trusted mock principal, explicit tenant and a
 
 ## ADR-004: Separate approval and execution authority
 The in-memory mock broker independently checks scope, approval binding, expiry and per-session budget. A distinct reviewer must approve the sensitive synthetic draft. Durable atomic consumption, actual identity validation, concurrency and clocks remain unimplemented. See [tool broker](labs/tool-broker.md).
+
+Supplemental architecture reading: [h4cker harness and MCP references](learning/h4cker-resource-map.md#resource-to-competency-map) for independent runtime control, architecture reviews and secure integration. These do not represent features implemented here.

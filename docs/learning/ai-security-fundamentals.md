@@ -92,3 +92,5 @@ Use 2–3 hours/week from (not in addition to) your existing [entry pathway](ent
 ## Attribution and review
 
 Upstream: Darryl MacLeod, [AI Security Fundamentals](https://github.com/darrylmacleod/ai-security-fundamentals), README reviewed December 20, 2026. Consult the upstream [LICENSE](https://github.com/darrylmacleod/ai-security-fundamentals/blob/main/LICENSE) and [NOTICE](https://github.com/darrylmacleod/ai-security-fundamentals/blob/main/NOTICE) (Apache-2.0 project with separate notices for incorporated sources). This page is original commentary and learning guidance; no upstream code, question bank, diagrams, framework text or third-party datasets are reproduced. Primary sources should be rechecked before study or professional use. No claim of affiliation or endorsement.
+
+For hands-on engineering and broader security fundamentals, pair this structured study guide with the [h4cker technical resource map](h4cker-resource-map.md).

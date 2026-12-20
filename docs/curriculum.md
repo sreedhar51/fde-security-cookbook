@@ -113,3 +113,5 @@ description: "Browse planned and runnable exercises across AI security, governan
 
 
 Cross-reference the [AI Security Fundamentals companion](learning/ai-security-fundamentals.md) for risk, governance, threat modeling, certification and defensive controls; upstream modules are complementary, not additional implemented cookbook labs.
+
+The [h4cker resource-to-competency map](learning/h4cker-resource-map.md#resource-to-competency-map) adds technical readings for the roadmap, including model testing, secure RAG, MCP, harness design, DevSecOps, cloud and defensive operations. It does not change implementation status.
