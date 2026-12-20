@@ -1,10 +1,14 @@
-# FDE Security Cookbook
+# FDE Security Cookbook — AI Security Engineering & Forward-Deployed Engineering
 
-An independent, vendor-neutral learning path for **AI security engineering**, **LLM security**, **AI-native DevSecOps**, and **Security Forward-Deployed Engineering (FDE)**.
+[![Validate offline labs](https://github.com/sreedhar51/fde-security-cookbook/actions/workflows/validate.yml/badge.svg)](https://github.com/sreedhar51/fde-security-cookbook/actions/workflows/validate.yml)
+[![Code license: Apache-2.0](https://img.shields.io/badge/Code-Apache--2.0-blue)](LICENSE)
+[![Documentation: CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-blue)](LICENSE-DOCS.md)
 
-**v0.1.0 review candidate — educational prototype, not production software.**
+A free, vendor-neutral learning pathway for **AI Security Engineers, AI Security Architects, and Security Forward-Deployed Engineers (FDEs)**. Learn secure LLM applications, retrieval-augmented generation (RAG), agent and Model Context Protocol (MCP) security, AI-native software development lifecycle (SDLC), threat modeling, governance, private AI and enterprise delivery.
 
-Explore practical security architecture and engineering for generative AI, retrieval-augmented generation (RAG), AI agents and MCP integrations, alongside threat modeling, governance, and enterprise delivery. The roadmap contains 70 learning topics; three offline simulation labs are currently runnable.
+**Start here:** [24-week entry-level pathway](docs/learning/entry-level.md) · [12-week experienced cybersecurity pathway](docs/learning/experienced-security.md) · [Interview preparation](docs/learning/interviews.md) · [Hands-on labs](docs/labs/index.md).
+
+**Proposed v0.2.0 learning preview — educational prototypes, not production software.** Five runnable offline exercises, 20 unit-test methods and 70 planned curriculum entries. The curriculum is progressively implemented; advanced recipes are clearly labeled planned.
 
 ## What is FDE — and why Security FDE?
 
@@ -43,15 +47,26 @@ python -m unittest discover -s tests -v
 - [Local AI simulation](recipes/01-local-ai/README.md)
 - [Threat modeling](recipes/02-threat-model/README.md)
 - [Policy gateway](recipes/03-gateway/README.md)
+- [Permission-aware RAG and tenant isolation](recipes/04-permission-aware-rag/README.md)
+- [Agent tool broker: scoped permissions, approvals and budgets](recipes/05-agent-tool-broker/README.md)
+- [Changelog](CHANGELOG.md) and [validation report](VALIDATION.md)
 
-Topics include AI and LLM security, RAG and agent security, MCP security, threat modeling, AI governance, model and data protection, secure AI development, DevSecOps, and customer-facing security engineering. See the [curriculum](docs/curriculum.md) for what is planned versus implemented.
+The gateway, retrieval and tool broker are offline educational simulations, not authenticated network services. Local AI is a deterministic mock, not actual inference. No customer data, external requests or autonomous tool execution are used. Read the [architecture and limitations](docs/architecture.md) before adapting any example.
 
-The gateway is a pure policy simulator, not an authenticated network service. Local AI is a deterministic mock, not actual inference. No customer data, external requests or autonomous tool execution are used.
-
-Code: Apache-2.0. Documentation: proposed CC BY 4.0, subject to owner approval before publication. No third-party source code incorporated.
+Code: [Apache-2.0](LICENSE). Original documentation: [CC BY 4.0](LICENSE-DOCS.md). Third-party resources remain subject to their own terms.
 
 ## Structured learning and interview preparation
 
 [Start the Security FDE learning journey](docs/learning/index.md) — entry-level and experienced pathways, weekly assignments, diagnostic, interview practice and capstone.
 
 For experienced practitioners: [seven progressive agent engineering assignments](docs/learning/agent-build-track.md), [certification planning](docs/learning/certification-roadmap.md), and [advanced engineer, architect and FDE interview practice](docs/learning/advanced-interviews.md). These are learning guides, not new runnable labs or accredited credentials.
+
+For structured fundamentals, certification practice, OWASP and MITRE ATLAS, governance and risk exercises: [AI Security Fundamentals companion](docs/learning/ai-security-fundamentals.md), a curated guide to Darryl MacLeod’s independent study resource with original FDE assignments.
+
+Complementary technical reading: [h4cker cybersecurity and AI security reference map](docs/learning/h4cker-resource-map.md), based on Omar Santos’s resource collection, with selected AI security, RAG, MCP, harness engineering, DevSecOps and defensive operations references.
+
+New to cybersecurity? Start with the [Microsoft Security-101 foundations map](docs/learning/microsoft-security-101-resource-map.md), covering all nine upstream modules and their quizzes, with special emphasis on AI security, agent identity, MCP and runtime governance.
+
+## Learn, contribute and follow releases
+
+Use the [role guide](docs/fde-role.md) to understand responsibilities and competencies, then choose a learning pathway. Submit original defensive recipe proposals or corrections through [issues](https://github.com/sreedhar51/fde-security-cookbook/issues); see [contribution guidelines](CONTRIBUTING.md) and [security reporting](SECURITY.md). This independent project is not an official ISC2, Anthropic, OpenAI, NIST or OWASP resource.

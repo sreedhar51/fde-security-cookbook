@@ -1,3 +1,7 @@
+---
+title: "AI security engineer and architect career pathways"
+description: "Choose a learning route from cybersecurity to AI security engineering, architecture or secure forward-deployed engineering."
+---
 # Learning pathways
 
 | Path | Sequence | Evidence |
@@ -14,3 +18,10 @@ ISC2 mapping (provisional; verify official outline before publication): fundamen
 [Start the Security FDE learning journey](learning/index.md) — entry-level and experienced pathways, weekly assignments, diagnostic, interview practice and capstone.
 
 For experienced learners, run [applied agent engineering](learning/agent-build-track.md), [certification preparation](learning/certification-roadmap.md) and [advanced interview practice](learning/advanced-interviews.md) as separate, coordinated tracks. Certification outcomes and interview readiness are independent measures.
+
+
+Use the [AI Security Fundamentals companion](learning/ai-security-fundamentals.md) as structured reading and practice, without replacing practical engineering assignments.
+
+Use the [h4cker technical reference map](learning/h4cker-resource-map.md) as a complementary engineering library based on skill gaps and the intended role.
+
+The [Microsoft Security-101 foundations map](learning/microsoft-security-101-resource-map.md) is a recommended starting point for learners without security experience and a gap-based refresher for experienced professionals.

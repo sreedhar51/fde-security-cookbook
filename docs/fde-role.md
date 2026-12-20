@@ -1,3 +1,7 @@
+---
+title: "What is a Security Forward-Deployed Engineer? Role and responsibilities"
+description: "Understand FDE roles, skills, lifecycle responsibilities and how Security FDE differs from general AI engineering."
+---
 # What is Forward-Deployed Engineering (FDE)?
 
 Forward-deployed engineering combines hands-on software engineering with customer-facing delivery. An FDE works close to users and customer engineering teams to translate ambiguous business needs into working systems, integrate them into existing environments, validate outcomes, and help establish operational ownership. Forward-deployed does not necessarily mean on-site.
@@ -66,12 +70,12 @@ Start with software and AI fundamentals, then develop secure application enginee
 |---|---|---|
 | Foundations | Explain AI data flows and trust boundaries | Local AI simulation and threat-model lab |
 | Security engineering | Demonstrate deterministic policy decisions | Policy gateway lab |
-| Applied AI security | Demonstrate authenticated, permission-aware retrieval | Planned secure RAG track |
-| Agent security | Demonstrate scoped permissions and approval controls | Planned agent/MCP track |
+| Applied AI security | Demonstrate authenticated, permission-aware retrieval | Offline [secure RAG lab](labs/secure-rag.md); real identity remains planned |
+| Agent security | Demonstrate scoped permissions and approval controls | Offline [tool broker lab](labs/tool-broker.md); real MCP remains planned |
 | Delivery | Present a fictional customer engagement with acceptance evidence | Field manual and planned capstones |
 | Architecture leadership | Defend trade-offs, limitations and operational ownership | Architecture and planned assurance track |
 
-The current release provides three offline educational simulations. Advanced capabilities are planned, not completed. Completing the cookbook is not a professional certification or proof of production experience.
+The current release provides five offline educational simulations. Advanced capabilities are planned, not completed. Completing the cookbook is not a professional certification or proof of production experience.
 
 ## Example engagement
 

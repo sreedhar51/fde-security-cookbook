@@ -1,3 +1,7 @@
+---
+title: Advanced AI security interview practice
+description: Architecture leadership, engineering system design and Security FDE interview cases.
+---
 # Interview preparation: senior, staff/principal and Security FDE
 
 Use this companion after the [foundational questions](interviews.md) and [diagnostic](assessment.md). These are original practice prompts, not actual employer interview questions. Principal designations depend on scope, technical depth, organizational influence and real experience; a simulation cannot establish seniority. An FDE must also understand customers, translate requirements, implement and hand off working solutions.
@@ -52,3 +56,10 @@ Adapt duration to the role and verify actual interview format with the recruiter
 Prepare six honest behavioral stories on ownership, trade-offs, disagreement, failure, learning and cross-team influence. Use situation, task, action, result (STAR) plus measured evidence and reflection. Never claim fictitious customers, production deployments or business outcomes. For portfolio discussion, independently reproduce the demo, identify what is simulated/design-only versus implemented, and explain risks that remain.
 
 Consult employer descriptions and hiring guidance directly: [OpenAI interview guide](https://openai.com/interview-guide/), [OpenAI careers](https://openai.com/careers/), [Anthropic candidate AI guidance](https://www.anthropic.com/candidate-ai-guidance), [Anthropic careers](https://www.anthropic.com/careers/jobs). Actual roles and policies can change; recheck current requirements.
+
+
+For governance, threat taxonomy and certification-related questions, work through the original [companion interview prompts](ai-security-fundamentals.md#original-interview-prompts).
+
+Practice the [h4cker-inspired defensive interview extensions](h4cker-resource-map.md#interview-prompt-extensions) for harness design, MCP controls, SOC incident response and private AI architecture.
+
+Use the [Microsoft Security-101-inspired interview extensions](microsoft-security-101-resource-map.md#interview-question-extensions) to practice user and agent identity, MCP trust boundaries, policy enforcement, responsible AI and shared responsibility.

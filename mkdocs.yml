@@ -1,13 +1,29 @@
-site_name: FDE Security Cookbook
-site_description: Vendor-neutral AI security engineering learning path covering LLM and agent security, AI-native DevSecOps, and Security Forward-Deployed Engineering (FDE).
+site_name: FDE Security Cookbook — AI Security Engineering
+site_description: Practical AI security engineering and Security Forward-Deployed Engineer learning pathways, tested defensive labs, secure RAG, agent security, AI-native SDLC and interview preparation.
+site_url: https://sreedhar51.github.io/fde-security-cookbook/
+repo_url: https://github.com/sreedhar51/fde-security-cookbook
+repo_name: sreedhar51/fde-security-cookbook
+edit_uri: edit/main/docs/
+theme:
+  name: mkdocs
+  custom_dir: overrides
+  highlightjs: false
+plugins:
+  - search
+validation:
+  links:
+    not_found: warn
+    anchors: warn
 nav:
   - Home: index.md
   - FDE and Security FDE roles: fde-role.md
   - Architecture: architecture.md
   - Curriculum: curriculum.md
   - Pathways: pathways.md
-  - Field manual: field-manual.md
-  - References: references.md
+  - Hands-on labs:
+      - Lab index: labs/index.md
+      - Permission-aware RAG: labs/secure-rag.md
+      - Agent tool broker: labs/tool-broker.md
   - Learning academy:
       - Start here: learning/index.md
       - Entry-level pathway: learning/entry-level.md
@@ -18,4 +34,10 @@ nav:
       - Capstone: learning/capstone.md
       - Secure agent build track: learning/agent-build-track.md
       - Certification roadmap: learning/certification-roadmap.md
+      - AI Security Fundamentals companion: learning/ai-security-fundamentals.md
+      - h4cker technical reference map: learning/h4cker-resource-map.md
+      - Microsoft Security-101 foundations: learning/microsoft-security-101-resource-map.md
       - Advanced interview practice: learning/advanced-interviews.md
+  - Field manual: field-manual.md
+  - References: references.md
+  - Maintainers: maintainers/publishing.md

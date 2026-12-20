@@ -1,13 +1,24 @@
-# FDE Security Cookbook: AI Security and Forward-Deployed Engineering
+---
+title: AI Security Engineering and Security FDE Learning Academy
+description: Free structured pathways for aspiring AI security engineers and architects, with hands-on secure RAG, agent security, AI-native SDLC and technical interview preparation.
+---
+# FDE Security Cookbook
 
-Independent, vendor-neutral learning resource for AI security engineering, LLM and agent security, AI-native DevSecOps, and the Security Forward-Deployed Engineer (FDE) role. It includes a 70-topic learning roadmap and three runnable offline simulation labs; see the [curriculum](curriculum.md) for implementation status.
+Learn how to **design, secure, validate and deliver enterprise AI systems** as a Security Forward-Deployed Engineer (FDE), AI Security Engineer or AI Security Architect.
 
-Start with the [architecture and limitations](architecture.md), the [AI security curriculum](curriculum.md), or the [career learning pathways](pathways.md).
+| Start based on your background | Recommended pathway |
+|---|---|
+| New to engineering and cybersecurity | [24-week entry-level pathway](learning/entry-level.md) |
+| Experienced IT security professional | [12-week experienced-security pathway](learning/experienced-security.md) |
+| Preparing for an interview | [Technical and customer interview preparation](learning/interviews.md) |
+| Want working implementations | [Five hands-on offline labs](labs/index.md) |
 
-## Start with the role
+Explore the [AI Security Fundamentals companion](learning/ai-security-fundamentals.md), [h4cker technical resource map](learning/h4cker-resource-map.md), [Microsoft Security-101 foundations](learning/microsoft-security-101-resource-map.md), [agent build track](learning/agent-build-track.md), [certification roadmap](learning/certification-roadmap.md) and [advanced interviews](learning/advanced-interviews.md).
 
-[What is FDE and how does Security FDE differ?](fde-role.md) Explore responsibilities, skills and portfolio milestones before choosing a learning pathway.
+Start with the [FDE role and responsibilities](fde-role.md), review the [competency assessment](learning/assessment.md), and build a [fictional customer capstone](learning/capstone.md).
 
-## Structured learning and interview preparation
+Explore secure AI architecture, LLM and RAG security, agent permissions, MCP governance, AI-native SDLC, threat modeling and continuous assurance in the [70-entry curriculum](curriculum.md). Advanced recipes are planned, not all implemented.
 
-[Start the Security FDE learning journey](learning/index.md) — entry-level and experienced pathways, weekly assignments, diagnostic, interview practice and capstone.
+This independent educational project uses synthetic data and deterministic mock models by default. Five labs are runnable; no paid API or GPU is required. Do not use the simulations as production security controls.
+
+[Source code and releases on GitHub](https://github.com/sreedhar51/fde-security-cookbook) · Code Apache-2.0; original documentation CC BY 4.0.
