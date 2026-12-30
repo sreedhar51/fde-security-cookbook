@@ -1,0 +1,159 @@
+{
+  "allowed": {
+    "stop": "completed",
+    "results": [
+      {
+        "decision": "allow",
+        "outcome": "executed",
+        "reason": "policy_allowed",
+        "correlation_id": "283fed8656064c2fbb55f274c62c36f3",
+        "result": {
+          "result": "Synthetic tool result"
+        }
+      },
+      {
+        "decision": "allow",
+        "outcome": "executed",
+        "reason": "policy_allowed",
+        "correlation_id": "200dd4c8906348c4bccfc8dbd3aa087b",
+        "result": {
+          "answer": "Fictional office policy: opens at nine.",
+          "citations": [
+            "blue-office"
+          ]
+        }
+      }
+    ],
+    "audit": [
+      {
+        "sequence": 1,
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "event": {
+          "operation": "read_ticket",
+          "status": "executed",
+          "correlation_id": "283fed8656064c2fbb55f274c62c36f3"
+        },
+        "digest": "cbf867795d3b529f48d976d482c821f3b399e424095f496df095d3db5beafdcf"
+      },
+      {
+        "sequence": 2,
+        "previous": "cbf867795d3b529f48d976d482c821f3b399e424095f496df095d3db5beafdcf",
+        "event": {
+          "operation": "retrieve_policy",
+          "status": "executed",
+          "correlation_id": "200dd4c8906348c4bccfc8dbd3aa087b"
+        },
+        "digest": "8c8b46685ecb1cd0f8b741cf9b0bd34981d64cb15273af271dffccfa85479092"
+      },
+      {
+        "sequence": 3,
+        "previous": "8c8b46685ecb1cd0f8b741cf9b0bd34981d64cb15273af271dffccfa85479092",
+        "event": {
+          "operation": "invalid",
+          "status": "completed",
+          "correlation_id": null
+        },
+        "digest": "1e7ec5bca028a6eccfab738318bfca6fd0de19045d353db8473ebd423b9918f3"
+      }
+    ],
+    "checkpoint": {
+      "count": 3,
+      "digest": "1e7ec5bca028a6eccfab738318bfca6fd0de19045d353db8473ebd423b9918f3"
+    },
+    "checkpoint_verified": true
+  },
+  "cross_tenant": {
+    "stop": "denied",
+    "results": [
+      {
+        "decision": "deny",
+        "outcome": "not_executed",
+        "reason": "scope_denied",
+        "correlation_id": "130e5c573de34bf090109a653abb2c5a",
+        "result": null
+      }
+    ],
+    "audit": [
+      {
+        "sequence": 1,
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "event": {
+          "operation": "retrieve_policy",
+          "status": "denied",
+          "correlation_id": "130e5c573de34bf090109a653abb2c5a"
+        },
+        "digest": "e05bc6350cc68b851a25d53beb154d6ecc7919a07ad97682075dc5f8bbf88759"
+      }
+    ],
+    "checkpoint": {
+      "count": 1,
+      "digest": "e05bc6350cc68b851a25d53beb154d6ecc7919a07ad97682075dc5f8bbf88759"
+    },
+    "checkpoint_verified": true
+  },
+  "unsupported": {
+    "stop": "invalid_proposal",
+    "results": [],
+    "audit": [
+      {
+        "sequence": 1,
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "event": {
+          "operation": "invalid",
+          "status": "invalid_proposal",
+          "correlation_id": null
+        },
+        "digest": "d9c40e4d091c368e0791301c855e434216c0dfa9a152f51de768f164f9d7d7f3"
+      }
+    ],
+    "checkpoint": {
+      "count": 1,
+      "digest": "d9c40e4d091c368e0791301c855e434216c0dfa9a152f51de768f164f9d7d7f3"
+    },
+    "checkpoint_verified": true
+  },
+  "repeat": {
+    "stop": "repeat",
+    "results": [
+      {
+        "decision": "allow",
+        "outcome": "executed",
+        "reason": "policy_allowed",
+        "correlation_id": "f8618ab2afe146f5a48460c50dbca20a",
+        "result": {
+          "answer": "Fictional office policy: opens at nine.",
+          "citations": [
+            "blue-office"
+          ]
+        }
+      }
+    ],
+    "audit": [
+      {
+        "sequence": 1,
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "event": {
+          "operation": "retrieve_policy",
+          "status": "executed",
+          "correlation_id": "f8618ab2afe146f5a48460c50dbca20a"
+        },
+        "digest": "e60da2f81645c3c51db43f030ae54c53345c1588d9936999376ec141052acdef"
+      },
+      {
+        "sequence": 2,
+        "previous": "e60da2f81645c3c51db43f030ae54c53345c1588d9936999376ec141052acdef",
+        "event": {
+          "operation": "retrieve_policy",
+          "status": "repeat",
+          "correlation_id": null
+        },
+        "digest": "f33012913338c2ce6812e7b104e0ae6f60e0e6e7b21889d71297dd4432002104"
+      }
+    ],
+    "checkpoint": {
+      "count": 2,
+      "digest": "f33012913338c2ce6812e7b104e0ae6f60e0e6e7b21889d71297dd4432002104"
+    },
+    "checkpoint_verified": true
+  }
+}

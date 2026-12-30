@@ -6,7 +6,7 @@ description: "Study AI security gateways, trust boundaries, independent policy d
 
 The baseline five exercises use synthetic inputs → trusted-metadata assumption → deterministic policy decision → mock response or denial. Lab 06 adds verified test-issued identity, workload/user delegation intersection and sanitized audit records before/after the existing mock boundaries. The local document lookup and threat-model completeness check are separate exercises. Two additional modules filter synthetic documents by mock principal and tenant before retrieval and govern mock tool requests with a scoped allowlist, independent reviewer approval, expiry and per-session budget.
 
-Future architecture: authenticated identity → policy gateway → authorized retrieval and model adapters → scoped tool broker → evidence and monitoring. The baseline retrieval and tool broker labs show policy logic only; Lab 06 adds local signed fixture verification. Actual identity-provider integration, model, MCP, storage, concurrency and operational integrations remain future work.
+Future architecture: authenticated identity → policy gateway → authorized retrieval and model adapters → scoped tool broker → evidence and monitoring. The baseline retrieval and tool broker labs show policy logic only; Lab 06 adds local signed fixture verification. Lab 07 adds actual local stdio MCP, fixed read-only tools, a bounded harness and checkpointed hash-chain exercise. Actual identity-provider integration, model, remote MCP, storage, concurrency and operational integrations remain future work.
 
 ## ADR-001: Offline first
 Use standard-library Python and deterministic fixtures to make tests reproducible without credentials, GPU or network. Trade-off: no real model behavior, identity verification, network isolation, or deployment security is demonstrated.
@@ -36,3 +36,12 @@ Lab 06 uses signed short-lived test tokens via the pinned PyJWT library, a trust
 Lab 06 records trusted fictional actor, delegate, tenant, review identity for successful grants and consumed drafts, grant correlation reference, fixed operation/resource, correlation identifier, categorical versioned policy decision and observed outcome. Raw queries, arguments, tokens, exception text and document content are omitted. The in-memory list is not durable, externally anchored or tamper-evident; production logging and the planned tamper-evident project need a separate isolated design and review.
 
 See the [portfolio project specs](learning/security-project-portfolio.md) for the dependency sequence and remaining gaps.
+
+
+## ADR-007: Enforce at the MCP service, not only at the caller
+
+Use the pinned official SDK with a fixed local stdio child process, explicit read-only contract, independently validated signed fixture identity, per-session service budget and bounded client dispatch. Do not trust a tool annotation, untrusted server descriptor, model response or caller-provided identity. Verify structured responses against a fixed fixture contract before consuming them. Local launcher and host are trusted; there is no network authentication or sandbox. See [Lab 07](labs/local-mcp-harness.md).
+
+## ADR-008: Checkpointed, minimized harness evidence
+
+Serialize only categorical operation/status and correlation identifiers in an ordered SHA-256 chain, then compare against a separately held count/head. The fixture demonstrates changes detectable relative to that checkpoint, not tamper-proof or durable storage. Protecting external anchors, recovery and verifying complete server history require separate design.

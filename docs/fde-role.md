@@ -75,7 +75,7 @@ Start with software and AI fundamentals, then develop secure application enginee
 | Delivery | Present a fictional customer engagement with acceptance evidence | Field manual and planned capstones |
 | Architecture leadership | Defend trade-offs, limitations and operational ownership | Architecture and planned assurance track |
 
-The v0.3.0 preview provides six offline educational simulations, including an optional verified-identity lab. Advanced capabilities are planned, not completed. Completing the cookbook is not a professional certification or proof of production experience.
+The v0.3.1 preview provides seven local educational exercises, including optional verified identity and actual local MCP stdio with synthetic tools. Advanced capabilities are planned, not completed. Completing the cookbook is not a professional certification or proof of production experience.
 
 ## Example engagement
 

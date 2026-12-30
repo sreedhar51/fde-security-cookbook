@@ -25,6 +25,7 @@ nav:
       - Permission-aware RAG: labs/secure-rag.md
       - Agent tool broker: labs/tool-broker.md
       - Verified identity control plane: labs/identity-control-plane.md
+      - Secure local MCP and bounded harness: labs/local-mcp-harness.md
   - Learning academy:
       - Start here: learning/index.md
       - Entry-level pathway: learning/entry-level.md

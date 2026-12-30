@@ -102,3 +102,12 @@ class FixtureIssuer:
         if delegated_sub is not None:
             claims["delegated_sub"] = delegated_sub
         return jwt.encode(claims, self._key, algorithm="HS256")
+
+    def stdio_fixture_environment(self, token: str) -> dict[str, str]:
+        """Trusted launcher only: pass test key and token to its own child.
+
+        Never use for real credentials or expose to a model/tool argument.
+        """
+        import base64
+        return {"FDE_FIXTURE_KEY": base64.b64encode(self._key).decode("ascii"),
+                "FDE_FIXTURE_TOKEN": token}

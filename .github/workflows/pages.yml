@@ -11,6 +11,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      pages_enabled: ${{ steps.pages.outputs.enabled }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,12 +22,34 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: python -m mkdocs build --strict
       - run: python scripts/verify_site.py
+      - name: Check repository Pages configuration
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+        shell: bash
+        run: |
+          enabled="$(gh api "repos/$GITHUB_REPOSITORY" --jq '.has_pages')"
+          case "$enabled" in
+            true) echo "enabled=true" >> "$GITHUB_OUTPUT" ;;
+            false)
+              echo "enabled=false" >> "$GITHUB_OUTPUT"
+              echo "::warning::Pages is disabled. Repository owner: Settings > Pages > Source > GitHub Actions."
+              echo "Static build validated; deployment blocked by repository configuration. See Issue #4." >> "$GITHUB_STEP_SUMMARY"
+              if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+                echo "::error::Enable Pages before manually deploying."
+                exit 1
+              fi
+              ;;
+            *) echo "::error::Could not verify Pages configuration."; exit 1 ;;
+          esac
       - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outputs.enabled == 'true'
         with:
           path: site
   deploy:
     needs: build
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && needs.build.outputs.pages_enabled == 'true'
     permissions:
       pages: write
       id-token: write

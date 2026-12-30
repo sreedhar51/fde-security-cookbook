@@ -4,7 +4,7 @@ description: "Original learning modules, primary resources, assignments and meas
 ---
 # Learning materials and assignments
 
-Original concise lessons. External readings supplement these notes; links have not been freshly verified. Assignments are offline defensive exercises or design tasks. Six labs are implemented as offline simulations; production-grade advanced labs remain planned.
+Original concise lessons. External readings supplement these notes; links have not been freshly verified. Assignments are offline defensive exercises or design tasks. Seven local labs are implemented, including a real stdio protocol exercise with synthetic data; production-grade advanced labs remain planned.
 
 ## M01 — Engineering foundations
 
