@@ -1,0 +1,8 @@
+{# Local repository link only; omit the optional remote repository-count widget. #}
+<a href="{{ config.repo_url | e }}" title="View source on GitHub" class="md-source" aria-label="View source on GitHub">
+  <div class="md-source__icon md-icon">
+    {% set icon = config.theme.icon.repo or "fontawesome/brands/github" %}
+    {% include ".icons/" ~ icon ~ ".svg" %}
+  </div>
+  <div class="md-source__repository">{{ config.repo_name | e }}</div>
+</a>

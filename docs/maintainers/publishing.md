@@ -41,3 +41,10 @@ Enable private vulnerability reporting in repository Settings → Code security 
 Weekly: choose one scoped lab or improvement from the curriculum, write acceptance checks, test locally, update documentation and open a reviewed PR. Mark planned features as planned. Monthly: re-check primary resource links, dependency advisories, contribution issues and architecture assumptions. Prefer a small verified release over unreviewed volume.
 
 Official guidance: [GitHub topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics), [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [Google sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview).
+
+
+## Academy appearance and maintenance
+
+The academy uses the pinned Material for MkDocs theme with original CSS in `docs/assets/stylesheets/academy.css`, locally hosted theme assets, no external font requests and a compact responsive navigation. The homepage links use the existing page URLs; update its test/lab/topic counts when the underlying evidence changes. Keep palette contrast, keyboard focus and touch layouts intact. Preview changes with `python -m mkdocs serve`, then run the strict build, generated-site verifier and the browser checks in CI. The browser check captures desktop/mobile/light/dark previews without contacting third-party sites.
+
+Material for MkDocs is scheduled to reach end of life on May 5, 2027; [upstream notice](https://squidfunk.github.io/mkdocs-material/). This is a time-bounded theme upgrade on the existing MkDocs build, not a long-term platform commitment. Plan a reviewed migration to [Zensical](https://zensical.org/) or another maintained theme before that date, preserving existing URLs, search, accessibility, sitemap and validation evidence. Direct theme dependencies are pinned, not a full transitive dependency lock or security audit.

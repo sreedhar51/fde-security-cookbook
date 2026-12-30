@@ -1,46 +1,88 @@
-site_name: FDE Security Cookbook — AI Security Engineering
+site_name: FDE Security Cookbook
 site_description: Practical AI security engineering and Security Forward-Deployed Engineer learning pathways, tested defensive labs, secure RAG, agent security, AI-native SDLC and interview preparation.
 site_url: https://sreedhar51.github.io/fde-security-cookbook/
 repo_url: https://github.com/sreedhar51/fde-security-cookbook
-repo_name: sreedhar51/fde-security-cookbook
+repo_name: GitHub
 edit_uri: edit/main/docs/
+copyright: "Independent educational project · Code Apache-2.0 · Original documentation CC BY 4.0"
 theme:
-  name: mkdocs
+  name: material
   custom_dir: overrides
-  highlightjs: false
+  language: en
+  font: false
+  icon:
+    logo: material/shield-key-outline
+    repo: fontawesome/brands/github
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
 plugins:
   - search
+markdown_extensions:
+  - pymdownx.highlight:
+      linenums: false
+  - pymdownx.superfences
+  - md_in_html
+  - toc:
+      permalink: true
+extra_css:
+  - assets/stylesheets/academy.css
 validation:
   links:
     not_found: warn
     anchors: warn
 nav:
   - Home: index.md
-  - FDE and Security FDE roles: fde-role.md
-  - Architecture: architecture.md
-  - Curriculum: curriculum.md
-  - Pathways: pathways.md
-  - Hands-on labs:
-      - Lab index: labs/index.md
-      - Permission-aware RAG: labs/secure-rag.md
-      - Agent tool broker: labs/tool-broker.md
-      - Verified identity control plane: labs/identity-control-plane.md
-      - Secure local MCP and bounded harness: labs/local-mcp-harness.md
+  - Start here:
+      - FDE and Security FDE roles: fde-role.md
+      - Architecture: architecture.md
+      - Curriculum: curriculum.md
+      - Pathways: pathways.md
   - Learning academy:
       - Start here: learning/index.md
       - Entry-level pathway: learning/entry-level.md
       - Experienced pathway: learning/experienced-security.md
       - Learning materials: learning/materials.md
       - Readiness assessment: learning/assessment.md
-      - Interview preparation: learning/interviews.md
-      - Capstone: learning/capstone.md
-      - Secure agent build track: learning/agent-build-track.md
-      - 15 AI security projects: learning/security-project-portfolio.md
       - Certification roadmap: learning/certification-roadmap.md
+  - Hands-on labs:
+      - Lab index: labs/index.md
+      - Permission-aware RAG: labs/secure-rag.md
+      - Agent tool broker: labs/tool-broker.md
+      - Verified identity control plane: labs/identity-control-plane.md
+      - Secure local MCP and bounded harness: labs/local-mcp-harness.md
+  - Portfolio and career:
+      - 15 AI security projects: learning/security-project-portfolio.md
+      - Secure agent build track: learning/agent-build-track.md
+      - Capstone: learning/capstone.md
+      - Interview preparation: learning/interviews.md
+      - Advanced interview practice: learning/advanced-interviews.md
+  - Resources:
       - AI Security Fundamentals companion: learning/ai-security-fundamentals.md
       - h4cker technical reference map: learning/h4cker-resource-map.md
       - Microsoft Security-101 foundations: learning/microsoft-security-101-resource-map.md
-      - Advanced interview practice: learning/advanced-interviews.md
-  - Field manual: field-manual.md
-  - References: references.md
-  - Maintainers: maintainers/publishing.md
+      - Field manual: field-manual.md
+      - References: references.md
+      - Maintainers: maintainers/publishing.md

@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Academy website design refresh
+
+- Redesign the learning homepage with original navy/teal visual system, pathways, lab and portfolio cards, and a local MCP reference diagram.
+- Introduce the pinned Material for MkDocs theme, compact grouped navigation, responsive documentation, local search, dark/light modes and code-copy controls. Preserve all 27 existing canonical page URLs.
+- Add a browser smoke test and reviewable screenshot artifacts in validation CI. The runtime security lab code and implemented control scope are unchanged.
+- Track the theme migration ahead of upstream Material for MkDocs end of life on May 5, 2027.
+
 ## 0.3.1 — proposed (unreleased)
 
 - Add Lab 07: actual MCP SDK stdio service and trusted local launcher with two synthetic read-only tools, independent verified-identity policy and server attempt budget.

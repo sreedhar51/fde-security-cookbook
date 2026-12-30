@@ -1,7 +1,16 @@
 {% extends "base.html" %}
 {% block extrahead %}
   {{ super() }}
-  {% if page and not page.is_homepage and page.meta.description %}
-    <meta name="description" content="{{ page.meta.description|e }}">
+  {% if page and page.is_homepage %}
+    <meta property="og:title" content="FDE Security Cookbook — AI Security Engineering">
+    <meta property="og:description" content="{{ page.meta.description | default(config.site_description) | e }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ page.canonical_url | e }}">
   {% endif %}
+{% endblock %}
+{% block header %}
+  {% if page and page.is_homepage %}
+    <a href="#fde-security-cookbook" class="md-skip">{{ lang.t("action.skip") }}</a>
+  {% endif %}
+  {{ super() }}
 {% endblock %}
