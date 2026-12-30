@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.1 — proposed (unreleased)
+
+- Add Lab 07: actual MCP SDK stdio service and trusted local launcher with two synthetic read-only tools, independent verified-identity policy and server attempt budget.
+- Add a finite deterministic harness, duplicate/timeout/cancellation/error stops, strict request/result contracts and checkpoint-relative sanitized hash chain.
+- Add 27 test methods, local demo evidence, FDE learning exercise, CI coverage and updated fifteen-project roadmap.
+- Add an actionable GitHub Pages configuration preflight, keep owner-only publishing settings tracked in Issue #4.
+- No remote MCP authorization, production proxy, actual model, shell/SQL execution, durable audit or formal release.
+
 ## 0.3.0 — proposed December 29, 2026 (unreleased)
 
 - Add optional verified synthetic JWT identity adapter using pinned PyJWT, explicit tenant and delegation binding, independent operation and visibility checks, verified human reviewer approval and sanitized decision/outcome correlation.

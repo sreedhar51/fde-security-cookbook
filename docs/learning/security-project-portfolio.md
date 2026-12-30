@@ -4,9 +4,9 @@ description: Practical defensive project specifications, roadmap milestones, imp
 ---
 # 15 AI security engineering portfolio projects
 
-These fifteen projects extend the [70-topic curriculum](../curriculum.md) and [seven agent build assignments](agent-build-track.md) into one progressive, enterprise-style fictional assistant. They are selected portfolio capabilities, not separate promises of production readiness or hiring outcomes. Each implementation should be local/synthetic, independently reviewed and reproducible. The state column is authoritative for this preview: an **implemented simulation** is runnable; a **foundation only** is a partial existing control; **planned** means design only.
+These fifteen projects extend the [70-topic curriculum](../curriculum.md) and [seven agent build assignments](agent-build-track.md) into one progressive, enterprise-style fictional assistant. They are selected portfolio capabilities, not separate promises of production readiness or hiring outcomes. Each implementation should be local/synthetic, independently reviewed and reproducible. The state column is authoritative for this preview: an **implemented simulation** or **implemented local protocol exercise** is runnable; a **foundation only** is a partial existing control; **planned** means design only.
 
-Use [Lab 06](../labs/identity-control-plane.md) as the common verified-identity and policy base. No real credentials, real personal data, customer network capture, unrestricted shell or autonomous side effects; evaluate only owned, isolated fixtures. Avoid expanding privileges to make a demo succeed.
+Use [Lab 06](../labs/identity-control-plane.md) as the common verified-identity and policy base and [Lab 07](../labs/local-mcp-harness.md) for actual local MCP protocol integration. No real credentials, real personal data, customer network capture, unrestricted shell or autonomous side effects; evaluate only owned, isolated fixtures. Avoid expanding privileges to make a demo succeed.
 
 ## Prioritized project catalog
 
@@ -14,17 +14,17 @@ Use [Lab 06](../labs/identity-control-plane.md) as the common verified-identity 
 |---|---|---|---|
 | P01 Prompt-injection firewall / risk filter | M07/M09/M17, A6; secure LLM | v0.5.0 | Planned; not a guarantee against all attacks |
 | P02 Automated defensive red-team harness | M17–M18, A6; continuous assurance | v0.5.0 | Planned; 500-case target, not executed |
-| P03 MCP permission proxy | M11–M13, A4; agent/MCP security | v0.3.1 | Foundation only: fixture policy/tool broker, no MCP protocol |
+| P03 MCP permission proxy | M11–M13, A4; agent/MCP security | v0.3.1 | Implemented local protocol exercise: scoped read-only MCP service; no arbitrary upstream proxy or remote authorization |
 | P04 Sandboxed code runner | M14–M16, A7; isolated development/private AI | v0.4.0 design, v0.6.0 isolated lab | Planned; no arbitrary code execution |
 | P05 PII and secret scanner | M08–M09/M14/M17; data security | v0.4.0 | Planned; current audit minimizes by omission, not scanner |
 | P06 RAG access-control layer | M08/M10, A3; RAG | v0.2.0/v0.3.0 | Implemented simulation: pre-retrieval tenant/role plus delegated visibility |
 | P07 Human-in-the-loop approval gate | M11–M13, A4/A5; agent permissions | v0.2.0/v0.3.0 | Implemented simulation: fictional draft only; independent expiring one-use grant |
 | P08 Shadow AI detector | M18/M20, A7; governance/SecOps | v0.6.0 | Planned; synthetic telemetry only |
 | P09 Indirect injection defense | M07/M10/M11/M17, A3/A6; untrusted context | v0.5.0 | Planned; current tool authority independent of text |
-| P10 Tamper-evident audit logger | M17/M18/M20, A6; assurance | v0.3.1/v0.5.0 | Foundation only: sanitized in-memory correlated events, no tamper evidence |
+| P10 Tamper-evident audit logger | M17/M18/M20, A6; assurance | v0.3.1/v0.5.0 | Foundation only: sanitized events and checkpoint-relative in-memory hash chain; no durable independent anchor |
 | P11 CI/CD security gate | M14–M15/M17; AI-native SDLC | v0.4.0 | Foundation only: test/doc CI; no schema/scope security gate |
-| P12 Output verifier | M12/M14/M17, A4/A6; tool contracts | v0.3.1/v0.4.0 | Foundation only: typed fixture tool allowlist; no SQL/shell verifier |
-| P13 Runaway-agent circuit breaker | M11–M13/M17, A2/A5/A6; harness | v0.3.1 | Foundation only: scoped per-session mock tool count; no agent loop/token/time controls |
+| P12 Output verifier | M12/M14/M17, A4/A6; tool contracts | v0.3.1/v0.4.0 | Foundation only: typed local MCP requests/results; no SQL/shell verifier |
+| P13 Runaway-agent circuit breaker | M11–M13/M17, A2/A5/A6; harness | v0.3.1 | Implemented local protocol exercise: bounded deterministic harness and server call cap; no real model/token costs |
 | P14 Supply-chain scanner | M14–M15, A7; SDLC | v0.4.0 | Planned; pinned identity dependency review is not a scanner |
 | P15 Compliance mapper | M06–M07/M17/M19–M21; governance/FDE | v0.5.0/v0.7.0 | Planned; no legal compliance determination |
 
@@ -44,9 +44,9 @@ Each section describes a candidate **implementation specification**, not executa
 
 ## P03 — MCP permission proxy
 
-**Design:** For a future local read-only MCP service, authenticate requests at the server boundary with audience-bound verified credentials, authorize action/resource/tenant independently, validate schema and arguments, enforce scoped allowlist, block unknown tools and unauthorized destinations. Use distinct service identities and never forward tokens to unrelated upstreams. Integrate approval/budget hooks with [Lab 06](../labs/identity-control-plane.md). Review the current [MCP specification](https://modelcontextprotocol.io/) before implementing transport and authorization.
+**Implemented local exercise:** [Lab 07](../labs/local-mcp-harness.md) uses the official SDK and real stdio transport. A trusted launcher binds ephemeral fixture identity to the child; only two fixed read-only tools are advertised. The server checks exact argument types/keys, verifies identity and authorizes the operation/tenant/visibility, even if the calling harness is bypassed. A separate service-side attempt budget limits calls.
 
-**Evidence:** Allowed fixture read, unknown tool, wrong resource/tenant, malformed input, wrong audience, missing evidence, policy outage and constrained workload cases. Assert forbidden calls never reach the mock service. Report explicit transport and identity limitations; do not call Lab 06 an actual MCP proxy.
+**Evidence:** Real local protocol tests for discovery, workload-scoped reads, separate tenant sessions, direct bypass, malformed/unknown actions, forged credential arguments, invalid token, policy outage and exhausted budget. No arbitrary upstream forwarding, remote OAuth or endpoint authentication; the future proxy needs reviewed service principals, explicit upstream trust, correct audience/resource binding and no token passthrough.
 
 ## P04 — Sandboxed code runner
 
@@ -90,11 +90,9 @@ Each section describes a candidate **implementation specification**, not executa
 
 ## P10 — Tamper-evident audit logger
 
-**Foundation:** [Lab 06](../labs/identity-control-plane.md) produces sanitized decision/outcome correlation, fixed actor/scope/reason and reviewer labels, avoiding raw tokens, prompt/argument text and document contents.
+**Foundation:** [Lab 06](../labs/identity-control-plane.md) produces sanitized decisions with correlation. [Lab 07](../labs/local-mcp-harness.md) adds canonical event serialization, sequence and previous-event SHA-256 digest over fixed operation/status/correlation labels. An independently held count/head detects changed, reordered, omitted, appended, truncated and rehashed chains in tests.
 
-**Next:** In a separate lab, define stable canonical event serialization, sequence numbers, previous-event digest, periodic trusted checkpoint/signature anchored outside the log writer, protected append-only storage, retention and verification. Minimize data and log only safe argument summaries or digests where appropriate. A local mutable hash chain without an external trusted anchor is not sufficient tamper evidence.
-
-**Evidence:** Detect modification, omission/reordering and truncated chain relative to trusted checkpoints; test crash/recovery and verifier failure, no synthetic secrets in events, role separation and reproducible verification report. Current in-memory log has no persistence or tamper guarantee.
+**Next:** Implement protected append-only storage, externally anchored periodic checkpoints/signatures, retention, access control and crash/recovery verification. The local mutable chain cannot establish completeness of server events, or detect an attacker rewriting both events and checkpoint. No durable external anchoring in this preview.
 
 ## P11 — CI/CD security gate
 
@@ -104,17 +102,15 @@ Each section describes a candidate **implementation specification**, not executa
 
 ## P12 — Output verifier
 
-**Design:** Separate generated suggestions from execution. Prefer typed structured operation requests, allowlisted actions/destinations and validated parameters. For future SQL, restrict a parsed query plan to a synthetic read-only dataset and parameterized query interface; for shell, prefer fixed benign command IDs and arguments rather than arbitrary generated shell text. Unknown or ambiguous output must be refused; never perform autonomous command execution.
+**Foundation:** [Lab 07](../labs/local-mcp-harness.md) validates exact input and output contracts, categorical decisions/outcomes and fixture citations; malformed or extra content stops the harness. Separate generated suggestions from execution. Prefer typed structured operation requests, allowlisted actions/destinations and validated parameters. For future SQL, restrict a parsed query plan to a synthetic read-only dataset and parameterized query interface; for shell, prefer fixed benign command IDs and arguments rather than arbitrary generated shell text. Unknown or ambiguous output must be refused; never perform autonomous command execution.
 
-**Evidence:** Typed valid and malformed data, unsupported operations, excessive scope or unsafe parameter categories, policy absence, and assertions no execution on denial. Report supported grammar/operations and residual limitations. Current mock tool validation is not an SQL/shell command verifier.
+**Evidence:** Typed valid and malformed data, unsupported operations, excessive scope or unsafe parameter categories, policy absence, and assertions no execution on denial. Report supported grammar/operations and residual limitations. The local typed fixture verifier is not an SQL/shell command verifier or general truth checker.
 
 ## P13 — Runaway-agent circuit breaker
 
-**Foundation:** Existing broker rejects scoped attempts after per-session call budget; Lab 06 shares its in-memory budget across refreshed tokens for an actor/effective-user pair.
+**Implemented local exercise:** [Lab 07](../labs/local-mcp-harness.md) uses a fixed finite sequence, monotonic dispatch deadline, step budget, duplicate detection, cancellation/timeout and stop on denied, malformed or failed result. An independent service-side cap applies per launched process. The deterministic harness does not consume model tokens.
 
-**Next:** Add bounded deterministic state machine with per-run/token/time/tool/resource budgets, retry/backoff limits, cancellation and duplicate handling, trusted monotonic time and stop-on-no-progress. Make stop/deny outside the model and keep grants from surviving a canceled run. No actual token spending in local fixture.
-
-**Evidence:** Synthetic repeated steps/transition loop, timeout, resource-limit breaches, duplicate requests, cancellation and budget reset boundaries; assert termination without tool execution after stop. Report tested bounded behavior only.
+**Evidence:** Tests assert no further dispatch after stop, direct server budget enforcement, cancellation and exception handling. Next: real model usage quotas, persistent quotas, concurrency controls, and safe recovery across process restarts; cancellation cannot undo an in-flight action.
 
 ## P14 — Supply-chain scanner
 
@@ -131,7 +127,7 @@ Each section describes a candidate **implementation specification**, not executa
 ## Build and show evidence rather than accumulate tools
 
 - **v0.3.0:** P06 and P07 verified-identity simulations; foundation for P03/P10/P12/P13.
-- **v0.3.1:** actual local read-only MCP and harness gates (P03/P12/P13); prototype audit integrity P10 only if scope and tests permit.
+- **v0.3.1:** implemented local protocol exercises P03/P13; partial typed output verification P12 and checkpoint-relative audit foundation P10. No production proxy, token-cost monitor, SQL/shell verifier or durable anchor.
 - **v0.4.0:** secure coding-agent adoption kit: P05/P11/P14 and structured output/isolation designs (P04/P12).
 - **v0.5.0:** measured assurance suite P01/P02/P09, audit verification P10 and risk evidence P15.
 - **v0.6.0:** private AI and safe, isolated deployment practice P04/P08; extend P06 with local document lifecycle controls.

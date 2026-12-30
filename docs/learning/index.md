@@ -12,7 +12,7 @@ Choose a pathway after completing the [diagnostic](assessment.md).
 - [Interview preparation: 44 questions and six scenarios](interviews.md)
 - [Portfolio capstone](capstone.md)
 
-The [six offline labs](../labs/index.md) are runnable and include permission-aware retrieval, a mock tool broker and verified synthetic identity with audit evidence. Other assignments are design exercises or independent learning; advanced engineering recipes remain planned. External resources may require accounts or have changed. Certification preparation is supplementary; verify the official exam outline via the [resource registry](../references.md).
+The [seven local labs](../labs/index.md) are runnable and include permission-aware retrieval, a mock tool broker and verified synthetic identity with audit evidence and a local read-only MCP service.  Other assignments are design exercises or independent learning; advanced engineering recipes remain planned. External resources may require accounts or have changed. Certification preparation is supplementary; verify the official exam outline via the [resource registry](../references.md).
 
 ## Applied and advanced learning companions
 

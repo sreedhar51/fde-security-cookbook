@@ -3,7 +3,7 @@ title: "AI security engineering curriculum: 70 recipe roadmap"
 description: "Browse planned and runnable exercises across AI security, governance, secure RAG, agent and MCP security, private AI and AI-native SDLC."
 ---
 # Curriculum
-70 roadmap entries; six offline exercises are available (five dependency-free and one optional identity lab). Some exercises cover multiple topics. All items marked planned are not implemented.
+70 roadmap entries; seven local exercises are available (five dependency-free and two optional labs). Some exercises cover multiple topics. All items marked planned are not implemented.
 
 ## AI and ML foundations
 
@@ -32,18 +32,18 @@ description: "Browse planned and runnable exercises across AI security, governan
 ## Secure LLM and RAG
 
 16. Policy gateway — offline exercise available
-17. Document permissions — [offline exercise available](labs/secure-rag.md), extended by [verified identity](labs/identity-control-plane.md)
+17. Document permissions — [offline exercise available](labs/secure-rag.md), extended by [verified identity](labs/identity-control-plane.md) and [local MCP](labs/local-mcp-harness.md)
 18. Tenant isolation — [offline exercise available](labs/secure-rag.md)
 19. Retrieval quality — planned
-20. Safe logging — [offline sanitized decision evidence](labs/identity-control-plane.md); durable/tamper-evident logging planned
+20. Safe logging — [offline sanitized decision evidence](labs/identity-control-plane.md); [checkpointed in-memory harness evidence](labs/local-mcp-harness.md); durable external anchoring planned
 
 ## Agent and MCP security
 
-21. Agent identity — [offline verified synthetic identity and delegation](labs/identity-control-plane.md); real IdP/transport planned
-22. Tool permissions — [offline exercise available](labs/tool-broker.md), extended by [verified identity](labs/identity-control-plane.md)
+21. Agent identity — [offline verified synthetic identity and delegation](labs/identity-control-plane.md); real IdP/remote transport planned
+22. Tool permissions — [offline exercise available](labs/tool-broker.md), extended by [verified identity](labs/identity-control-plane.md) and [local MCP](labs/local-mcp-harness.md)
 23. Approval design — [offline exercise available](labs/tool-broker.md)
-24. Integration contracts — planned
-25. Execution budgets — [offline exercise available](labs/tool-broker.md)
+24. Integration contracts — [local MCP typed input/output](labs/local-mcp-harness.md); remote integration planned
+25. Execution budgets — [offline exercise available](labs/tool-broker.md) and [bounded harness](labs/local-mcp-harness.md)
 
 ## Coding agents and supply chain
 

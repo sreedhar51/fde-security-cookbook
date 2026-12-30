@@ -4,11 +4,11 @@ description: Maintainer checklist for GitHub topics, documentation hosting, secu
 ---
 # Repository maintenance and discoverability
 
-## Current baseline (December 20, 2026)
+## Current baseline
 
-PR #3 is merged into main, and [main validation](https://github.com/sreedhar51/fde-security-cookbook/actions/runs/50659563144) passed. The [Pages workflow](https://github.com/sreedhar51/fde-security-cookbook/actions/runs/50659563173) built the static site successfully but the deploy job returned HTTP 404 with instructions to enable GitHub Pages. Repository Pages is currently disabled, topics are empty, and a formal release has not been created. The owner-only [Issue #4](https://github.com/sreedhar51/fde-security-cookbook/issues/4) tracks the remaining tasks.
+PR #6 is merged to main; [Lab 06](../labs/identity-control-plane.md) is available. The v0.3.1 preview adds [Lab 07](../labs/local-mcp-harness.md) and an actionable Pages configuration preflight. The [prior Pages workflow](https://github.com/sreedhar51/fde-security-cookbook/actions/runs/50659563173) built successfully but returned HTTP 404 on deployment. At the v0.3.1 review baseline, repository metadata showed Pages disabled, no topics and no About website. A formal release remains pending.
 
-Treat discoverability as a parallel workstream; it need not block development of the next identity/policy lab. Enable Pages first, rerun the existing workflow on main and verify the live URL before setting About website or submitting the sitemap.
+The owner-only [Issue #4](https://github.com/sreedhar51/fde-security-cookbook/issues/4) tracks discovery and publishing. Repository code cannot change owner settings. Enable Pages, verify the site, set About and topics, then release the reviewed commit. Do not mark the issue complete until actual settings and deployment are verified; indexing is optional and not guaranteed.
 
 ## Repository metadata
 
@@ -22,7 +22,7 @@ Topics classify repositories. Issue labels organize work; they do not replace re
 
 ## GitHub Pages
 
-Under Settings → Pages → Build and deployment, choose GitHub Actions. Then run the **Publish learning academy** workflow manually once from Actions on main. Subsequent pushes to main trigger builds and deployment. The workflow builds with MkDocs and publishes only its static artifact; no credentials or user data are included. Verify the live home page, search, canonical URL and sitemap before adding the website to About. If Pages is not enabled, deployment will fail; local build and test CI remain separately verifiable.
+Under Settings → Pages → Build and deployment, choose GitHub Actions. Then run the **Publish learning academy** workflow manually once from Actions on main. Subsequent pushes to main trigger builds and deployment. The workflow builds with MkDocs and publishes only its static artifact; no credentials or user data are included. Verify the live home page, search, canonical URL and sitemap before adding the website to About. The preflight queries the repository metadata (read-only) after static validation. On a push with Pages disabled, it warns and skips artifact upload/deploy; a manually requested deployment fails with an actionable message. Unknown configuration or API errors fail instead of assuming success. If Pages is enabled but the publishing source is not GitHub Actions, deployment may still fail. A green static build or skipped deploy is not a live site.
 
 ## Google discovery
 
@@ -30,7 +30,7 @@ The Pages site has a canonical base URL, descriptive page titles and meta descri
 
 ## Profile and releases
 
-Pin this repository and ThreatWeave AI using the GitHub profile's Customize pins control, without removing unrelated pins unless the owner specifically approves. Create a GitHub release for the validated commit using a semantic version tag (e.g. v0.2.0) and the changelog. Do not imply production readiness or official certification.
+Pin this repository and ThreatWeave AI using the GitHub profile's Customize pins control, without removing unrelated pins unless the owner specifically approves. Create a GitHub release for the validated commit using a semantic version tag (v0.3.1 after its PR is reviewed, merged and main CI passes) and the changelog. Do not imply production readiness or official certification.
 
 ## Security and licensing
 

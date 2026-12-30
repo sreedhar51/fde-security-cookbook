@@ -8,7 +8,7 @@ A free, vendor-neutral learning pathway for **AI Security Engineers, AI Security
 
 **Start here:** [24-week entry-level pathway](docs/learning/entry-level.md) · [12-week experienced cybersecurity pathway](docs/learning/experienced-security.md) · [Interview preparation](docs/learning/interviews.md) · [Hands-on labs](docs/labs/index.md).
 
-**v0.3.0 learning preview — proposed for review; formal release pending. Educational prototypes, not production software.** Six runnable offline exercises (five dependency-free plus optional verified-identity lab), 44 unit-test methods across two suites and 70 curriculum roadmap entries. New: [15 AI security portfolio projects](docs/learning/security-project-portfolio.md), with implemented, partial and planned states.
+**v0.3.1 learning preview — proposed for review; formal release pending. Educational prototypes, not production software.** Seven runnable local exercises (five dependency-free plus optional verified-identity and actual MCP stdio labs), 71 unit/integration-test methods across three suites and 70 curriculum roadmap entries. Explore [15 AI security portfolio projects](docs/learning/security-project-portfolio.md), with implemented, partial and planned states. New: [secure local MCP service and bounded harness](docs/labs/local-mcp-harness.md).
 
 ## What is FDE — and why Security FDE?
 
@@ -47,13 +47,23 @@ python -m platform_lab.control_plane_demo
 
 See the [verified identity lab](docs/labs/identity-control-plane.md) for isolation, installation and cleanup.
 
+For optional Lab 07 (Python 3.12, disposable virtual environment):
+
+```sh
+python -m pip install -r requirements-mcp-lab.txt
+python -m unittest discover -s tests_mcp -v
+python -m platform_lab.mcp_demo
+```
+
+See the [MCP lab](docs/labs/local-mcp-harness.md) for its trust boundaries and evidence.
+
 ## Start here
 - [Architecture and limitations](docs/architecture.md)
 - [AI security curriculum (70 roadmap topics)](docs/curriculum.md)
 - [Career pathways](docs/pathways.md)
 - [FDE field manual](docs/field-manual.md)
 - [Resource registry](docs/references.md)
-- [Roadmap and next priority: secure local MCP and agent harness](ROADMAP.md)
+- [Roadmap and next priority: secure coding-agent adoption kit](ROADMAP.md)
 - [15 AI security engineering projects](docs/learning/security-project-portfolio.md)
 - [Local AI simulation](recipes/01-local-ai/README.md)
 - [Threat modeling](recipes/02-threat-model/README.md)
@@ -61,9 +71,10 @@ See the [verified identity lab](docs/labs/identity-control-plane.md) for isolati
 - [Permission-aware RAG and tenant isolation](recipes/04-permission-aware-rag/README.md)
 - [Agent tool broker: scoped permissions, approvals and budgets](recipes/05-agent-tool-broker/README.md)
 - [Verified identity and auditable policy control plane](recipes/06-verified-identity-control-plane/README.md)
+- [Secure local MCP service and bounded harness](recipes/07-secure-local-mcp-harness/README.md)
 - [Changelog](CHANGELOG.md) and [validation report](VALIDATION.md)
 
-The gateway, retrieval, tool broker and verified-identity control plane are offline educational simulations, not authenticated network services. Lab 06 validates ephemeral fixture signatures and permissions only; it is not a real identity provider or MCP transport. Local AI is a deterministic mock, not actual inference. No customer data, external requests or autonomous tool execution are used. Read the [architecture and limitations](docs/architecture.md) before adapting any example.
+The gateway, retrieval, tool broker and verified-identity control plane are offline educational simulations, not authenticated network services. Lab 06 validates ephemeral fixture signatures and permissions only; Lab 07 uses an actual local stdio MCP transport with synthetic, read-only tools, a bounded deterministic harness and checkpointed audit exercise. Neither implements remote authorization, a production proxy or persistent audit. Local AI is a deterministic mock, not actual inference. No customer data, external requests or autonomous tool execution are used. Read the [architecture and limitations](docs/architecture.md) before adapting any example.
 
 Code: [Apache-2.0](LICENSE). Original documentation: [CC BY 4.0](LICENSE-DOCS.md). Third-party resources remain subject to their own terms.
 

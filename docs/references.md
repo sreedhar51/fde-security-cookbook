@@ -61,5 +61,5 @@ See the [curated h4cker resource map](learning/h4cker-resource-map.md) for selec
 
 - [PyJWT release notes](https://github.com/jpadilla/pyjwt/releases) and [advisories](https://github.com/jpadilla/pyjwt/security/advisories) — pinned opt-in fixture verification dependency; re-review before updates.
 - [OWASP ASI03](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/) and [ASI02](https://genai.owasp.org/agentic-applications-2026/asi02-tool-misuse-and-exploitation/) — defensive risk mapping.
-- [MCP authorization documentation](https://py.sdk.modelcontextprotocol.io/run/authorization/) — planned local service integration.
+- [MCP specification](https://modelcontextprotocol.io/) and [official Python SDK](https://github.com/modelcontextprotocol/python-sdk) — Lab 07 local stdio protocol; remote authorization remains planned. [SDK advisories](https://github.com/modelcontextprotocol/python-sdk/security/advisories) for dependency review.
 - [15 engineering project resource and implementation map](learning/security-project-portfolio.md) — user-suggested project topics, original scope and acceptance designs. No third-party question banks, tools, source code or labs copied.

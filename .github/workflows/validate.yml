@@ -15,6 +15,11 @@ jobs:
       - run: python -m pip install -r requirements-identity-lab.txt
       - run: python -m unittest discover -s tests_identity -v
       - run: python -m platform_lab.control_plane_demo
+      - run: python -m pip install -r requirements-mcp-lab.txt
+      - run: python -m pip check
+      - run: python -m unittest discover -s tests_mcp -v
+      - run: python -m platform_lab.mcp_demo
       - run: python -m pip install -r requirements-docs.txt
       - run: python -m mkdocs build --strict
       - run: python scripts/verify_site.py
+      - run: python scripts/test_pages_preflight.py

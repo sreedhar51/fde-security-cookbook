@@ -1,0 +1,32 @@
+test_modified_event_or_digest (test_mcp.AuditTests.test_modified_event_or_digest) ... ok
+test_omission_reordering_truncation_append (test_mcp.AuditTests.test_omission_reordering_truncation_append) ... ok
+test_rehashed_chain_fails_against_held_checkpoint (test_mcp.AuditTests.test_rehashed_chain_fails_against_held_checkpoint) ... ok
+test_valid_chain (test_mcp.AuditTests.test_valid_chain) ... ok
+test_validation_rejects_raw_fields (test_mcp.AuditTests.test_validation_rejects_raw_fields) ... ok
+test_output_strict_types_and_shape (test_mcp.ContractTests.test_output_strict_types_and_shape) ... ok
+test_output_tenant_citations_and_content (test_mcp.ContractTests.test_output_tenant_citations_and_content) ... ok
+test_strict_inputs (test_mcp.ContractTests.test_strict_inputs) ... ok
+test_budget_stops_before_second_dispatch (test_mcp.HarnessTests.test_budget_stops_before_second_dispatch) ... ok
+test_cancellation_before_dispatch (test_mcp.HarnessTests.test_cancellation_before_dispatch) ... ok
+test_denial_stops (test_mcp.HarnessTests.test_denial_stops) ... ok
+test_discovery_drift_fails_closed (test_mcp.HarnessTests.test_discovery_drift_fails_closed) ... ok
+test_exception_not_reflected (test_mcp.HarnessTests.test_exception_not_reflected) ... ok
+test_invalid_before_dispatch (test_mcp.HarnessTests.test_invalid_before_dispatch) ... ok
+test_invalid_budget (test_mcp.HarnessTests.test_invalid_budget) ... ok
+test_malformed_response_no_further_dispatch (test_mcp.HarnessTests.test_malformed_response_no_further_dispatch) ... ok
+test_repeat_stops_before_second_dispatch (test_mcp.HarnessTests.test_repeat_stops_before_second_dispatch) ... ok
+test_task_cancellation_propagates (test_mcp.HarnessTests.test_task_cancellation_propagates) ... ok
+test_timeout_stops (test_mcp.HarnessTests.test_timeout_stops) ... ok
+test_untrusted_extra_content_rejected (test_mcp.HarnessTests.test_untrusted_extra_content_rejected) ... ok
+test_discovery_and_scoped_read (test_mcp.RealMCPTests.test_discovery_and_scoped_read) ... ok
+test_invalid_identity (test_mcp.RealMCPTests.test_invalid_identity) ... ok
+test_separate_session_identity (test_mcp.RealMCPTests.test_separate_session_identity) ... ok
+test_server_budget_counts_denial_and_direct_calls (test_mcp.RealMCPTests.test_server_budget_counts_denial_and_direct_calls) ... ok
+test_server_independent_cross_tenant_denial (test_mcp.RealMCPTests.test_server_independent_cross_tenant_denial) ... ok
+test_server_rejects_unsupported_and_forged_arguments (test_mcp.RealMCPTests.test_server_rejects_unsupported_and_forged_arguments) ... ok
+test_unavailable_policy (test_mcp.RealMCPTests.test_unavailable_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 12.264s
+
+OK

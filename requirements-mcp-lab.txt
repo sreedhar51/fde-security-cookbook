@@ -1,0 +1,2 @@
+-r requirements-identity-lab.txt
+mcp==2.4.1
