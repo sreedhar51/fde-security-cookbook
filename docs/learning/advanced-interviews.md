@@ -63,3 +63,12 @@ For governance, threat taxonomy and certification-related questions, work throug
 Practice the [h4cker-inspired defensive interview extensions](h4cker-resource-map.md#interview-prompt-extensions) for harness design, MCP controls, SOC incident response and private AI architecture.
 
 Use the [Microsoft Security-101-inspired interview extensions](microsoft-security-101-resource-map.md#interview-question-extensions) to practice user and agent identity, MCP trust boundaries, policy enforcement, responsible AI and shared responsibility.
+
+### Verified-identity lab discussion
+- Why must user and workload permissions be intersected? Explain trusted actor/delegation mapping, not a union of role claims.
+- Why does verifying a token not authorize a resource? Distinguish issuer/audience/signature/time from service-side tenant/action policy.
+- Can a valid delegated agent approve its own draft? Explain a separate direct human reviewer, exact request/session, expiry/one use and real persistent atomic-consumption gap.
+- How do you prove what occurred without retaining secrets? Explain the correlation and outcome schema, failure behavior, minimization and missing tamper evidence.
+- What is next for real MCP? Explain verified service identity, audience, per-tool/resource authorization, transport controls and negative test outcomes.
+
+Reproduce [Lab 06](../labs/identity-control-plane.md) before answering. The [15 project specifications](security-project-portfolio.md) add role-aligned discussion and portfolio evidence; planned controls do not count as experience.

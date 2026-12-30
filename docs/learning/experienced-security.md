@@ -30,3 +30,5 @@ Study alongside the [AI Security Fundamentals companion](ai-security-fundamental
 Use the [h4cker technical reference map](h4cker-resource-map.md) to close technical gaps in agent harness security, MCP, RAG, secure coding-agent adoption and incident response.
 
 Use the [Microsoft Security-101 experienced refresher](microsoft-security-101-resource-map.md#experienced-security-professional-focused-refresher) selectively, especially modules 7–9 (data protection, AI security, agent identity, MCP and runtime governance).
+
+Prioritize [Lab 06](../labs/identity-control-plane.md) to test verified synthetic users/workloads, pre-retrieval access and separate reviewer approval. Select the next depth project from the [15-project portfolio](security-project-portfolio.md).

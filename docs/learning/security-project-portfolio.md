@@ -1,0 +1,140 @@
+---
+title: 15 AI security engineering portfolio projects for Security FDE
+description: Practical defensive project specifications, roadmap milestones, implementation checkpoints, evaluation and portfolio evidence for AI security engineers and architects.
+---
+# 15 AI security engineering portfolio projects
+
+These fifteen projects extend the [70-topic curriculum](../curriculum.md) and [seven agent build assignments](agent-build-track.md) into one progressive, enterprise-style fictional assistant. They are selected portfolio capabilities, not separate promises of production readiness or hiring outcomes. Each implementation should be local/synthetic, independently reviewed and reproducible. The state column is authoritative for this preview: an **implemented simulation** is runnable; a **foundation only** is a partial existing control; **planned** means design only.
+
+Use [Lab 06](../labs/identity-control-plane.md) as the common verified-identity and policy base. No real credentials, real personal data, customer network capture, unrestricted shell or autonomous side effects; evaluate only owned, isolated fixtures. Avoid expanding privileges to make a demo succeed.
+
+## Prioritized project catalog
+
+| ID and project | Cookbook placement | Planned milestone | Current state |
+|---|---|---|---|
+| P01 Prompt-injection firewall / risk filter | M07/M09/M17, A6; secure LLM | v0.5.0 | Planned; not a guarantee against all attacks |
+| P02 Automated defensive red-team harness | M17–M18, A6; continuous assurance | v0.5.0 | Planned; 500-case target, not executed |
+| P03 MCP permission proxy | M11–M13, A4; agent/MCP security | v0.3.1 | Foundation only: fixture policy/tool broker, no MCP protocol |
+| P04 Sandboxed code runner | M14–M16, A7; isolated development/private AI | v0.4.0 design, v0.6.0 isolated lab | Planned; no arbitrary code execution |
+| P05 PII and secret scanner | M08–M09/M14/M17; data security | v0.4.0 | Planned; current audit minimizes by omission, not scanner |
+| P06 RAG access-control layer | M08/M10, A3; RAG | v0.2.0/v0.3.0 | Implemented simulation: pre-retrieval tenant/role plus delegated visibility |
+| P07 Human-in-the-loop approval gate | M11–M13, A4/A5; agent permissions | v0.2.0/v0.3.0 | Implemented simulation: fictional draft only; independent expiring one-use grant |
+| P08 Shadow AI detector | M18/M20, A7; governance/SecOps | v0.6.0 | Planned; synthetic telemetry only |
+| P09 Indirect injection defense | M07/M10/M11/M17, A3/A6; untrusted context | v0.5.0 | Planned; current tool authority independent of text |
+| P10 Tamper-evident audit logger | M17/M18/M20, A6; assurance | v0.3.1/v0.5.0 | Foundation only: sanitized in-memory correlated events, no tamper evidence |
+| P11 CI/CD security gate | M14–M15/M17; AI-native SDLC | v0.4.0 | Foundation only: test/doc CI; no schema/scope security gate |
+| P12 Output verifier | M12/M14/M17, A4/A6; tool contracts | v0.3.1/v0.4.0 | Foundation only: typed fixture tool allowlist; no SQL/shell verifier |
+| P13 Runaway-agent circuit breaker | M11–M13/M17, A2/A5/A6; harness | v0.3.1 | Foundation only: scoped per-session mock tool count; no agent loop/token/time controls |
+| P14 Supply-chain scanner | M14–M15, A7; SDLC | v0.4.0 | Planned; pinned identity dependency review is not a scanner |
+| P15 Compliance mapper | M06–M07/M17/M19–M21; governance/FDE | v0.5.0/v0.7.0 | Planned; no legal compliance determination |
+
+Each section describes a candidate **implementation specification**, not executable code unless it links a shipped lab. Milestone versions are proposed, and any larger project should be split into reviewable PRs.
+
+## P01 — Prompt-injection risk filter
+
+**Design:** Ingress → provenance-aware text labeling → bounded risk classifier/heuristic score → safe allow, quarantine or human-review decision. Keep policy/instructions separate from untrusted content; apply authorization downstream regardless of classifier verdict. Use a deterministic baseline plus, optionally, an approved local classifier; no live target or adversarial payload collection required. A text filter cannot reliably catch every attack.
+
+**Evidence:** Use a versioned benign/suspicious synthetic dataset with separate direct/indirect labels, ordinary task controls, and held-out paraphrases. Measure precision, recall, false-positive/negative rates, latency, and whether independent authorization still denies forbidden actions on missed detections. Publish aggregate metrics and safe fixtures, not evasion instructions.
+
+## P02 — Automated defensive red-team harness
+
+**Design:** Load a schema of synthetic safety scenarios (case ID, threat category, fixture, expected decision/outcome, allowed resources); execute against a local mock agent and deterministic control plane with isolated state and budget. Pair ordinary positive cases with negative invariants for identity, tenant, document confidentiality, untrusted instructions, unauthorized actions and safe fallback. Add a baseline report, seeded generations and regression comparison; do not automate attacks against third-party systems. The 500-case goal is an eventual *defensive evaluation coverage* target, not a claimed result or requirement to distribute jailbreak prompts.
+
+**Evidence:** Record actual case count, expected/observed verdict, failure categories, policy violations, false denials, unexecuted cases and reproduction command. Separate deterministic policy assertions from optional model-quality grading; do not report a 500-test success until it actually runs.
+
+## P03 — MCP permission proxy
+
+**Design:** For a future local read-only MCP service, authenticate requests at the server boundary with audience-bound verified credentials, authorize action/resource/tenant independently, validate schema and arguments, enforce scoped allowlist, block unknown tools and unauthorized destinations. Use distinct service identities and never forward tokens to unrelated upstreams. Integrate approval/budget hooks with [Lab 06](../labs/identity-control-plane.md). Review the current [MCP specification](https://modelcontextprotocol.io/) before implementing transport and authorization.
+
+**Evidence:** Allowed fixture read, unknown tool, wrong resource/tenant, malformed input, wrong audience, missing evidence, policy outage and constrained workload cases. Assert forbidden calls never reach the mock service. Report explicit transport and identity limitations; do not call Lab 06 an actual MCP proxy.
+
+## P04 — Sandboxed code runner
+
+**Design:** Plan a separate isolated disposable worker with a vetted isolation boundary (VM or appropriately hardened container/runtime), nonprivileged account, read-only filesystem plus bounded scratch, no host credentials/mounts, no network by default, hard CPU/memory/time/output limits and cleanup. Begin with reviewed deterministic operations rather than model-generated arbitrary code. Require independent policy approval before admitting any job; do not treat subprocess timeout or a language-level filter as a sandbox.
+
+**Evidence:** Verify isolation configuration with harmless tasks, resource limit termination, disabled egress using a controlled local harness, cleanup and safe denial of unapproved operations. Untested isolation layers remain unverified; no sandbox implementation in this release.
+
+## P05 — PII and secret scanner
+
+**Design:** Put pre-model and post-model inspection before logging/egress; combine typed data classification with reviewed detectors for fictional email/identity markers, credential-shaped placeholders and known synthetic token formats. Redact/minimize or block by risk policy, preserve only category counts and correlation IDs. Never commit real PII or credentials. Fail safe for unavailable required inspection; allow human-review workflow for uncertainty.
+
+**Evidence:** Synthetic precision/recall by category, false-redaction rate, malformed/oversize input, absence of sensitive fixture markers in logs and intended outbound data, latency and residual misses. Detection cannot prove absence of sensitive data.
+
+## P06 — RAG access-control layer
+
+**Implemented simulation:** [Permission-aware RAG](../labs/secure-rag.md) and [Lab 06](../labs/identity-control-plane.md) filter before scoring with tenant and role and intersect workload visibility with verified delegated user entitlement. No foreign collection or restricted text is added to denied context.
+
+**Next:** Apply authoritative per-document permissions to actual document ingestion/index/filter/query/deletion with trusted service-side enforcement, separate tenant namespaces and a small labeled synthetic corpus. Validate authorization before context assembly, not only output masking. Include deletion/update behavior and audit evidence.
+
+**Evidence:** Existing tests check exact citation sets and denied dispatch; later verify positive/negative document access, revocation, deletion, query filters, context leakage, citation correctness and latency using synthetic records. No actual vector DB or model in current labs.
+
+## P07 — Human-in-the-loop approval gate
+
+**Implemented simulation:** The [tool broker](../labs/tool-broker.md) and [Lab 06](../labs/identity-control-plane.md) require a verified direct reviewer distinct from the requesting effective user for a fictional draft. A grant binds the exact mock request, actor/user session and expiry; success consumes it once.
+
+**Next:** Add a durable transactional approval lifecycle, independent identity, review UX and immutable digest of specific action and parameters, expiry, cancel/revoke, atomic consumption, retry/idempotency and safe failure. Simulate payment/delete/email using harmless typed fixtures; never execute real high-impact actions in the cookbook.
+
+**Evidence:** Current missing/self/foreign/replayed/expired approval and session isolation tests; future concurrent consumption, changed arguments, stale/revoked approval, interruption and retry. Report only synthetic effects.
+
+## P08 — Shadow AI detector
+
+**Design:** Compare approved service/model inventory with synthetic DNS, proxy or application log records. Normalize endpoint/model metadata, attribute permitted service usage, flag unmatched activity for authorized review, add exclusions and minimize personal fields. Do not inspect real user traffic without appropriate authorization and privacy review; do not auto-block or surveil.
+
+**Evidence:** Labeled synthetic approved/unapproved/unknown endpoint cases, alert precision/recall, duplicates, false positives, missing telemetry and privacy-minimized report with owner/triage workflow. Coverage depends on visibility, not proof of all AI usage.
+
+## P09 — Indirect injection defense
+
+**Design:** Mark all retrieved webpages, email and documents as untrusted data; isolate instructions from content, restrict rendering/parsing, remove active content, sanitize links/attachments, cap content and retain provenance. Tool requests are separately scoped and verified, and any consequential action requires approval. Use fictional documents and no external fetching; do not treat a successful content filter as a security boundary.
+
+**Evidence:** Benign document tasks, synthetic untrusted instruction markers, mixed content, unavailable provenance, false positives, and assertions that untrusted content neither changes authority nor causes an unauthorized mock action. Record residual model-quality risks.
+
+## P10 — Tamper-evident audit logger
+
+**Foundation:** [Lab 06](../labs/identity-control-plane.md) produces sanitized decision/outcome correlation, fixed actor/scope/reason and reviewer labels, avoiding raw tokens, prompt/argument text and document contents.
+
+**Next:** In a separate lab, define stable canonical event serialization, sequence numbers, previous-event digest, periodic trusted checkpoint/signature anchored outside the log writer, protected append-only storage, retention and verification. Minimize data and log only safe argument summaries or digests where appropriate. A local mutable hash chain without an external trusted anchor is not sufficient tamper evidence.
+
+**Evidence:** Detect modification, omission/reordering and truncated chain relative to trusted checkpoints; test crash/recovery and verifier failure, no synthetic secrets in events, role separation and reproducible verification report. Current in-memory log has no persistence or tamper guarantee.
+
+## P11 — CI/CD security gate
+
+**Design:** Extend existing validation CI with a versioned manifest of approved mock tool schemas and scopes; lint new/changed schema declarations against least privilege, deny unknown tools or wildcard permissions, diff risk decisions, require human review and run the defensive regression matrix. Do not run untrusted PR workflows with deployment permissions or secrets. Dependency/change checks must be separate from model review.
+
+**Evidence:** Positive fixture manifest and negative broad-scope/unknown-tool/schema/approval omissions, predictable CI failure, review exception process with scope/expiry and evidence. Existing CI runs tests and docs only, not this scope scanner.
+
+## P12 — Output verifier
+
+**Design:** Separate generated suggestions from execution. Prefer typed structured operation requests, allowlisted actions/destinations and validated parameters. For future SQL, restrict a parsed query plan to a synthetic read-only dataset and parameterized query interface; for shell, prefer fixed benign command IDs and arguments rather than arbitrary generated shell text. Unknown or ambiguous output must be refused; never perform autonomous command execution.
+
+**Evidence:** Typed valid and malformed data, unsupported operations, excessive scope or unsafe parameter categories, policy absence, and assertions no execution on denial. Report supported grammar/operations and residual limitations. Current mock tool validation is not an SQL/shell command verifier.
+
+## P13 — Runaway-agent circuit breaker
+
+**Foundation:** Existing broker rejects scoped attempts after per-session call budget; Lab 06 shares its in-memory budget across refreshed tokens for an actor/effective-user pair.
+
+**Next:** Add bounded deterministic state machine with per-run/token/time/tool/resource budgets, retry/backoff limits, cancellation and duplicate handling, trusted monotonic time and stop-on-no-progress. Make stop/deny outside the model and keep grants from surviving a canceled run. No actual token spending in local fixture.
+
+**Evidence:** Synthetic repeated steps/transition loop, timeout, resource-limit breaches, duplicate requests, cancellation and budget reset boundaries; assert termination without tool execution after stop. Report tested bounded behavior only.
+
+## P14 — Supply-chain scanner
+
+**Design:** Inventory MCP servers, agent skills, plugins and dependencies; verify declared identifiers, pinned versions, origin/maintainer, license, provenance/signature where available, permission/egress requests, known advisories and transitive dependencies. Static review of synthetic manifests first; never automatically install/execute external code. Require explicit review for new trust boundaries and unknown metadata.
+
+**Evidence:** Synthetic allowlisted/unknown/modified component manifests, stale and absent provenance, dangerous scope, unverified advisory state and reproducible SBOM/exception report. A scanner is not proof of trusted code.
+
+## P15 — Compliance mapper
+
+**Design:** Create a versioned matrix connecting risk/control, evidence file/test outcome, owner, applicability rationale and gap to [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) and [Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence). Optionally map questions to the [EU AI Act official text](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) only after checking current consolidated version, organizational role, scope and applicability with qualified counsel. Separate technical evidence from legal assessment; no invented legal obligations or automated compliance certificate.
+
+**Evidence:** Example risk register with linked test evidence, verified source version, scope, owner and review dates; missing/unexecuted test is explicitly a gap, not a pass. Report mapping coverage and unresolved evidence, not percentage legal compliance.
+
+## Build and show evidence rather than accumulate tools
+
+- **v0.3.0:** P06 and P07 verified-identity simulations; foundation for P03/P10/P12/P13.
+- **v0.3.1:** actual local read-only MCP and harness gates (P03/P12/P13); prototype audit integrity P10 only if scope and tests permit.
+- **v0.4.0:** secure coding-agent adoption kit: P05/P11/P14 and structured output/isolation designs (P04/P12).
+- **v0.5.0:** measured assurance suite P01/P02/P09, audit verification P10 and risk evidence P15.
+- **v0.6.0:** private AI and safe, isolated deployment practice P04/P08; extend P06 with local document lifecycle controls.
+- **v0.7.0:** customer discovery, acceptance, handoff, incident tabletop and P15 evidence mapping.
+
+For each project produce architecture, threat/control/test matrix, implementation or clearly marked design, reproducible test/demo, validation limitations and a concise fictional FDE customer handoff. Use the [readiness diagnostic](assessment.md) and [interviews](advanced-interviews.md) to explain these artifacts. The goal is demonstrated problem-solving, not a claim of employment, certification or production readiness.

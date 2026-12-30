@@ -1,0 +1,29 @@
+test_allowed_decision_distinct_from_failed_outcome (test_control_plane.ControlPlaneTests.test_allowed_decision_distinct_from_failed_outcome) ... ok
+test_audit_has_unique_correlation_and_never_raw_input (test_control_plane.ControlPlaneTests.test_audit_has_unique_correlation_and_never_raw_input) ... ok
+test_budget_per_actor_and_user_survives_token_refresh (test_control_plane.ControlPlaneTests.test_budget_per_actor_and_user_survives_token_refresh) ... ok
+test_direct_retrieval_and_narrower_delegated_visibility (test_control_plane.ControlPlaneTests.test_direct_retrieval_and_narrower_delegated_visibility) ... ok
+test_grant_cannot_outlive_requester_or_reviewer_token (test_control_plane.ControlPlaneTests.test_grant_cannot_outlive_requester_or_reviewer_token) ... ok
+test_grant_expiry_and_malformed_lifetime (test_control_plane.ControlPlaneTests.test_grant_expiry_and_malformed_lifetime) ... ok
+test_grant_independence_and_one_use (test_control_plane.ControlPlaneTests.test_grant_independence_and_one_use) ... ok
+test_grant_separate_direct_user_and_other_delegated_session (test_control_plane.ControlPlaneTests.test_grant_separate_direct_user_and_other_delegated_session) ... ok
+test_invalid_identity_and_cross_tenant_never_retrieve (test_control_plane.ControlPlaneTests.test_invalid_identity_and_cross_tenant_never_retrieve) ... ok
+test_malformed_query_limit_tool_and_scope (test_control_plane.ControlPlaneTests.test_malformed_query_limit_tool_and_scope) ... ok
+test_policy_exception_and_ambiguous_verdict_fail_closed (test_control_plane.ControlPlaneTests.test_policy_exception_and_ambiguous_verdict_fail_closed) ... ok
+test_policy_unavailable_never_dispatches (test_control_plane.ControlPlaneTests.test_policy_unavailable_never_dispatches) ... ok
+test_user_and_workload_permissions_intersect (test_control_plane.ControlPlaneTests.test_user_and_workload_permissions_intersect) ... ok
+test_verifier_exception_fail_closed (test_control_plane.ControlPlaneTests.test_verifier_exception_fail_closed) ... ok
+test_delegation_must_be_explicit_and_same_tenant (test_lab_identity.IdentityTests.test_delegation_must_be_explicit_and_same_tenant) ... ok
+test_fixture_keys_are_ephemeral_and_not_interchangeable (test_lab_identity.IdentityTests.test_fixture_keys_are_ephemeral_and_not_interchangeable) ... ok
+test_invalid_time_and_lifetime (test_lab_identity.IdentityTests.test_invalid_time_and_lifetime) ... ok
+test_missing_each_required_claim (test_lab_identity.IdentityTests.test_missing_each_required_claim) ... ok
+test_missing_malformed_and_unbounded_token (test_lab_identity.IdentityTests.test_missing_malformed_and_unbounded_token) ... ok
+test_no_claimed_roles_scopes_or_unsigned_delegation (test_lab_identity.IdentityTests.test_no_claimed_roles_scopes_or_unsigned_delegation) ... ok
+test_unknown_actor_wrong_tenant_or_kind (test_lab_identity.IdentityTests.test_unknown_actor_wrong_tenant_or_kind) ... ok
+test_valid_direct_and_delegated_identity (test_lab_identity.IdentityTests.test_valid_direct_and_delegated_identity) ... ok
+test_wrong_issuer_and_audience (test_lab_identity.IdentityTests.test_wrong_issuer_and_audience) ... ok
+test_wrong_signature_or_algorithm (test_lab_identity.IdentityTests.test_wrong_signature_or_algorithm) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.032s
+
+OK

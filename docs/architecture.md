@@ -4,9 +4,9 @@ description: "Study AI security gateways, trust boundaries, independent policy d
 ---
 # Reference architecture
 
-Current implementation: synthetic inputs → trusted-metadata assumption → deterministic policy decision → mock response or denial. The local document lookup and threat-model completeness check are separate exercises. Two additional modules filter synthetic documents by mock principal and tenant before retrieval and govern mock tool requests with a scoped allowlist, independent reviewer approval, expiry and per-session budget.
+The baseline five exercises use synthetic inputs → trusted-metadata assumption → deterministic policy decision → mock response or denial. Lab 06 adds verified test-issued identity, workload/user delegation intersection and sanitized audit records before/after the existing mock boundaries. The local document lookup and threat-model completeness check are separate exercises. Two additional modules filter synthetic documents by mock principal and tenant before retrieval and govern mock tool requests with a scoped allowlist, independent reviewer approval, expiry and per-session budget.
 
-Future architecture: authenticated identity → policy gateway → authorized retrieval and model adapters → scoped tool broker → evidence and monitoring. The retrieval and tool broker labs show policy logic only; identity, model, MCP, storage, concurrency and operational integrations remain future work.
+Future architecture: authenticated identity → policy gateway → authorized retrieval and model adapters → scoped tool broker → evidence and monitoring. The baseline retrieval and tool broker labs show policy logic only; Lab 06 adds local signed fixture verification. Actual identity-provider integration, model, MCP, storage, concurrency and operational integrations remain future work.
 
 ## ADR-001: Offline first
 Use standard-library Python and deterministic fixtures to make tests reproducible without credentials, GPU or network. Trade-off: no real model behavior, identity verification, network isolation, or deployment security is demonstrated.
@@ -26,3 +26,13 @@ The in-memory mock broker independently checks scope, approval binding, expiry a
 Supplemental architecture reading: [h4cker harness and MCP references](learning/h4cker-resource-map.md#resource-to-competency-map) for independent runtime control, architecture reviews and secure integration. These do not represent features implemented here.
 
 Use the [Microsoft Security-101 runtime governance deep dive](learning/microsoft-security-101-resource-map.md#agent-security-and-runtime-governance-deep-dive) to plan future user/agent identity, service-side MCP controls and hooks/policy decisions/enforcement. These references are design inputs, not implemented safeguards.
+
+## ADR-005: Verified fixture identity before application authorization
+
+Lab 06 uses signed short-lived test tokens via the pinned PyJWT library, a trusted single-process issuer and fixed verification configuration. The entity mapping provides roles, workload permissions and explicit delegates rather than trusting roles from token or request text. Verify the token on each operation; intersect user and workload authority and authorize scope before filter/dispatch. No actual IdP or token endpoint, network service or real credential lifecycle exists. An ephemeral HS256 shared key is a constrained fixture, not production key separation. See [Lab 06](labs/identity-control-plane.md).
+
+## ADR-006: Correlated evidence without collecting sensitive content
+
+Lab 06 records trusted fictional actor, delegate, tenant, review identity for successful grants and consumed drafts, grant correlation reference, fixed operation/resource, correlation identifier, categorical versioned policy decision and observed outcome. Raw queries, arguments, tokens, exception text and document content are omitted. The in-memory list is not durable, externally anchored or tamper-evident; production logging and the planned tamper-evident project need a separate isolated design and review.
+
+See the [portfolio project specs](learning/security-project-portfolio.md) for the dependency sequence and remaining gaps.

@@ -1,0 +1,2 @@
+# Optional offline identity lab. The original five labs remain dependency-free.
+PyJWT==2.15.1

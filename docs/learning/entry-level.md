@@ -42,3 +42,5 @@ Study alongside the [AI Security Fundamentals companion](ai-security-fundamental
 Use the [h4cker technical reference map](h4cker-resource-map.md) for supplemental fundamentals, programming, LLM engineering, cloud and defensive security readings; its suggested sequence aligns with this pathway.
 
 For learners new to security, use the [Microsoft Security-101 six-week foundation companion](microsoft-security-101-resource-map.md#entry-level-engineer-six-week-foundation-companion) and upstream quizzes within the existing weekly study budget. It supports foundational understanding but does not replace Python/Git or hands-on implementation.
+
+When ready after the original five exercises, follow [Lab 06](../labs/identity-control-plane.md) during identity, RAG, agent permissions and assurance weeks. The [15 project specifications](security-project-portfolio.md) are optional portfolio extensions, not required extra weekly study.
