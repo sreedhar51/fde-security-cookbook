@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Academy navigation and learning links
+
+- Link all 24 entry-level and 19 experienced weekly module selections to their exact lessons; connect the module library, interview sections, readiness diagnostic, companion references and 15 portfolio catalog entries.
+- Publish on-site walkthroughs for the existing Labs 01–03 and retain source/recipe links for all seven labs. Clarify the pathway comparison and link the curriculum's available offline exercises.
+- Extend static verification to check generated fragments, local repository file targets and expected weekly module/canonical catalog destinations; exercise deep-link navigation in desktop/mobile browser CI. Preserve existing page routes, lesson fragments and runtime scope.
+
 ## Unreleased — Academy website design refresh
 
 - Redesign the learning homepage with original navy/teal visual system, pathways, lab and portfolio cards, and a local MCP reference diagram.

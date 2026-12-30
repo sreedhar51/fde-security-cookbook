@@ -81,3 +81,8 @@ The elapsed budget covers harness dispatch, not process setup/cleanup; SDK sessi
 Hash chains are mutable in memory; a checkpoint must be preserved outside the writer's control for tamper detection. No durable store, external signature, independent service anchor, retention or recovery test. A malicious host that rewrites both log and checkpoint defeats it. For remote/production designs read the [SDK security advisories](https://github.com/modelcontextprotocol/python-sdk/security/advisories) and current protocol authorization and transport requirements; perform independent threat modeling and review.
 
 Continue with [portfolio projects P03, P10, P12 and P13](../learning/security-project-portfolio.md), then the secure coding-agent adoption kit. See the [repository validation report](https://github.com/sreedhar51/fde-security-cookbook/blob/main/VALIDATION.md) for actual test evidence.
+
+
+## Continue learning
+
+[All seven lab walkthroughs](index.md) · [M13 lesson](../learning/materials.md#m13-agent-harness) · [Related interview questions](../learning/interviews.md#agent-harness) · [Portfolio projects](../learning/security-project-portfolio.md)

@@ -69,6 +69,9 @@ nav:
       - Certification roadmap: learning/certification-roadmap.md
   - Hands-on labs:
       - Lab index: labs/index.md
+      - Lab 01 — Local AI simulation: labs/local-ai.md
+      - Lab 02 — Threat modeling: labs/threat-model.md
+      - Lab 03 — Policy gateway: labs/policy-gateway.md
       - Permission-aware RAG: labs/secure-rag.md
       - Agent tool broker: labs/tool-broker.md
       - Verified identity control plane: labs/identity-control-plane.md

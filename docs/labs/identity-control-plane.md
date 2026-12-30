@@ -104,3 +104,8 @@ This lab demonstrates selected security properties under synthetic fixtures. Do 
 - [Microsoft Security-101 agent identity and runtime governance](../learning/microsoft-security-101-resource-map.md#agent-security-and-runtime-governance-deep-dive)
 - [MCP authorization SDK guidance](https://py.sdk.modelcontextprotocol.io/run/authorization/) (for planned actual local protocol integration; not current runtime)
 - [FDE 15-project engineering portfolio](../learning/security-project-portfolio.md)
+
+
+## Continue learning
+
+[All seven lab walkthroughs](index.md) · [M12 lesson](../learning/materials.md#m12-mcp-and-tool-governance) · [Related interview questions](../learning/interviews.md#mcp-and-tool-governance) · [Portfolio projects](../learning/security-project-portfolio.md)
