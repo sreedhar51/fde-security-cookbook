@@ -24,6 +24,7 @@ nav:
       - Lab index: labs/index.md
       - Permission-aware RAG: labs/secure-rag.md
       - Agent tool broker: labs/tool-broker.md
+      - Verified identity control plane: labs/identity-control-plane.md
   - Learning academy:
       - Start here: learning/index.md
       - Entry-level pathway: learning/entry-level.md
@@ -33,6 +34,7 @@ nav:
       - Interview preparation: learning/interviews.md
       - Capstone: learning/capstone.md
       - Secure agent build track: learning/agent-build-track.md
+      - 15 AI security projects: learning/security-project-portfolio.md
       - Certification roadmap: learning/certification-roadmap.md
       - AI Security Fundamentals companion: learning/ai-security-fundamentals.md
       - h4cker technical reference map: learning/h4cker-resource-map.md

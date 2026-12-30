@@ -12,7 +12,7 @@ Choose a pathway after completing the [diagnostic](assessment.md).
 - [Interview preparation: 44 questions and six scenarios](interviews.md)
 - [Portfolio capstone](capstone.md)
 
-The [five offline labs](../labs/index.md) are runnable and include permission-aware retrieval and a mock tool broker. Other assignments are design exercises or independent learning; advanced engineering recipes remain planned. External resources may require accounts or have changed. Certification preparation is supplementary; verify the official exam outline via the [resource registry](../references.md).
+The [six offline labs](../labs/index.md) are runnable and include permission-aware retrieval, a mock tool broker and verified synthetic identity with audit evidence. Other assignments are design exercises or independent learning; advanced engineering recipes remain planned. External resources may require accounts or have changed. Certification preparation is supplementary; verify the official exam outline via the [resource registry](../references.md).
 
 ## Applied and advanced learning companions
 
@@ -24,3 +24,5 @@ The [five offline labs](../labs/index.md) are runnable and include permission-aw
 - [Advanced interview preparation](advanced-interviews.md) — role-specific system design, coding, architecture leadership and fictional customer cases.
 
 These extend the existing pathways; the proposed build modules are learner assignments, not implemented labs. Use the same weekly study budget and reuse evidence across tracks.
+
+- [15 AI security engineering projects](security-project-portfolio.md) — progressive portfolio specifications, validation targets and roadmap status. Start the implemented [identity control plane](../labs/identity-control-plane.md) after the RAG and tool exercises.

@@ -1,11 +1,13 @@
 # FDE Security Cookbook roadmap
 
-**Updated December 20, 2026.** The objective is to turn this independent learning academy into an evidence-driven portfolio of secure AI engineering, architecture and forward-deployed customer delivery. It is not a production security platform, accredited certification program, or an official vendor training product.
+**Updated December 29, 2026.** The objective is to turn this independent learning academy into an evidence-driven portfolio of secure AI engineering, architecture and forward-deployed customer delivery. It is not a production security platform, accredited certification program, or an official vendor training product.
 
 ## Where we are
 
 - **v0.1.0:** three offline exercises and initial FDE Security role and learning guides.
-- **v0.2.0 preview (merged in [PR #3](https://github.com/sreedhar51/fde-security-cookbook/pull/3); formal tag/release pending):** five runnable offline simulations, 20 unit-test methods, 70 curriculum roadmap entries, and 24 searchable documentation pages at the merged baseline. Entry and experienced pathways, interview guides, seven advanced learner assignments, and curated Microsoft Security-101, h4cker and AI Security Fundamentals companions are available. [Main validation passed](https://github.com/sreedhar51/fde-security-cookbook/actions/runs/50659563144). The current simulation assumes trusted fixture identity; it does not implement actual identity-provider integration, a running MCP service, or production enforcement.
+- **v0.2.0 preview (merged in [PR #3](https://github.com/sreedhar51/fde-security-cookbook/pull/3); formal tag/release pending):** five runnable offline simulations, 20 unit-test methods, 70 curriculum roadmap entries, and 24 searchable documentation pages at the merged baseline. Entry and experienced pathways, interview guides, seven advanced learner assignments, and curated Microsoft Security-101, h4cker and AI Security Fundamentals companions are available. [Main validation passed](https://github.com/sreedhar51/fde-security-cookbook/actions/runs/50659563144). The baseline simulation assumes trusted fixture identity; it does not implement actual identity-provider integration, a running MCP service, or production enforcement.
+
+- **v0.3.0 preview (proposed for review):** [Lab 06](docs/labs/identity-control-plane.md) adds real verification of ephemeral synthetic signed tokens using an opt-in pinned library, delegated permission intersection, pre-retrieval authorization, verified reviewer grants and sanitized correlated decision/outcome evidence. Five baseline labs stay dependency-free. Actual IdP, MCP transport, durable audit and production enforcement remain planned. The [15-project portfolio](docs/learning/security-project-portfolio.md) defines concrete next designs and test gates.
 
 **Strategic shift:** prioritize fewer, thoroughly tested, original implementations and customer-ready evidence over additional resource lists. Continue to maintain the references and beginner pathway. Never represent an external resource, proposed design, or learner assignment as an implemented control.
 
@@ -16,8 +18,8 @@ Versions describe proposed, reviewable increments rather than calendar promises.
 | Priority | Proposed version | Deliverable | Why it comes here | Estimated focused effort |
 |---|---|---|---|---:|
 | **P0 — parallel** | v0.2.0 formal release | Enable Pages, publish reviewed release, update About/topics, pin repo, enable private vulnerability reporting, verify live sitemap | The merged learning material already has valuable content; make it accessible and discoverable without blocking engineering. Owner settings are required. | 1–2 hours plus indexing/approval time |
-| **P1 — next** | **v0.3.0** | **Trusted identity and auditable policy-control-plane lab** | The current RAG and broker implementations assume a trusted fixture principal. Introduce an explicit verified local test identity boundary, independent authorization and sanitized decision evidence; foundational for later agent, MCP, coding-agent and private-AI services. | 12–20 hours |
-| P2 | v0.3.1 | Secure local MCP tool-service integration and governed harness | Apply the v0.3.0 identity/policy foundation to an actual local, read-only protocol exercise with bounded actions, interception points, validated arguments, deny-on-unavailable-policy, and audit correlation. | 16–26 hours |
+| **P1 — implemented preview** | **v0.3.0** | **Trusted identity and auditable policy-control-plane lab** | Introduces a verified local test identity boundary, independent authorization and sanitized decision evidence; foundational for later agent, MCP, coding-agent and private-AI services. | 12–20 hours |
+| **P2 — next** | v0.3.1 | Secure local MCP tool-service integration and governed harness | Apply the v0.3.0 identity/policy foundation to an actual local, read-only protocol exercise with bounded actions, interception points, validated arguments, deny-on-unavailable-policy, and audit correlation. | 16–26 hours |
 | P3 | v0.4.0 | Secure enterprise coding-agent adoption kit | Align with a practical consulting entry point: scoped access, repository/data policy, human review, dependency/supply-chain checks, change evidence, safe pilot and handoff. Begin with a fictional repository and bounded mock workflow, then a separately reviewed local integration. | 20–34 hours |
 | P4 | v0.5.0 | Continuous AI security assurance and evaluation kit | Extend the negative-test matrix into a repeatable risk-based evaluation harness covering retrieval, identity, tool decisions, unreliable outputs, regressions and incident evidence. Baseline security tests are required in every earlier iteration too. | 18–30 hours |
 | P5 | v0.6.0 | Private AI / secure enterprise RAG deployment blueprint | Apply previous identity, data, runtime policy and assurance controls to an opt-in local model or synthetic service; compare on-device and approved cloud architectures, resource/cost trade-offs, safe setup, operations and recovery. | 24–40 hours |
@@ -26,13 +28,15 @@ Versions describe proposed, reviewable increments rather than calendar promises.
 
 Dependencies: v0.3.0 → v0.3.1 → v0.4.0 → v0.5.0 → v0.6.0 → v0.7.0. The discoverability work is parallel. Do not delay existing validation for later assurance phases. Use [Issue #4](https://github.com/sreedhar51/fde-security-cookbook/issues/4) and the [publishing checklist](docs/maintainers/publishing.md) for the owner-only tasks.
 
-## Next implementation: v0.3.0 — Trusted identity and auditable policy-control plane
+## v0.3.0 — Trusted identity and auditable policy-control plane
+
+Implemented preview: use [Lab 06](docs/labs/identity-control-plane.md) and validation evidence for actual results. The work packages below remain the review/acceptance checklist.
 
 **Goal:** demonstrate that the authorization decision follows a verified identity and narrowly scoped authority, not a role or tenant asserted by a caller, model, retrieved document, or tool description.
 
 **Scope:** one new isolated educational lab, using fictional user/agent identities and ephemeral test-issued signed identity tokens (or equivalent vetted local identity-verification fixture). Reuse the current offline RAG and tool broker; preserve the dependency-free baseline exercises. Use a maintained identity/token validation library for an explicitly opt-in lab, pin and review dependencies, and avoid implementing custom token cryptography. If suitable dependencies or safe verification cannot be established, stop and document the gap; do not silently treat raw claims as authenticated. No live IdP, cloud account, real customer records, real agent tool execution, exposed service, persisted secrets, or external requests are needed. Test verification is not a production authentication or authorization server.
 
-### Proposed architecture
+### Implemented offline architecture
 
 ```text
 ephemeral test issuer / synthetic signed token
@@ -94,3 +98,7 @@ Build one progressively stronger fictional enterprise assistant across milestone
 Measure GitHub discovery separately from engineering quality: live documentation availability, sitemap submission and truthful repository metadata first; then useful contributor feedback and reproducible labs. Downloads, stars, search ranking and job outcomes are not guaranteed.
 
 For the career learning track, keep entry-level prerequisites accessible, progressively build the seven [advanced assignments](docs/learning/agent-build-track.md), and add new reference materials only when they close a specific competency gap. Maintain the independent [capstone](docs/learning/capstone.md), [interview preparation](docs/learning/advanced-interviews.md) and [certification roadmap](docs/learning/certification-roadmap.md).
+
+## 15-project engineering backlog
+
+The [project specifications](docs/learning/security-project-portfolio.md) organize all fifteen user-suggested project ideas across the ranked versions, with implementation details, evidence targets and actual status. P06/P07 are implemented as simulations; P03/P10/P11/P12/P13 have foundations only. The others are planned. v0.3.1 is the next scoped implementation; do not begin larger projects before reviewing the identity boundary.

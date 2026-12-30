@@ -242,3 +242,5 @@ Run a 60-minute mock: 10 minutes fundamentals, 15 engineering, 20 system design,
 For additional technical interview exercises, see the [h4cker reference map interview extensions](h4cker-resource-map.md#interview-prompt-extensions).
 
 For more foundation-to-agent-security questions, use the [Microsoft Security-101 interview extensions](microsoft-security-101-resource-map.md#interview-question-extensions).
+
+Practice the [verified identity lab](../labs/identity-control-plane.md) discussion and [15 project portfolio](security-project-portfolio.md) after completing the baseline questions.

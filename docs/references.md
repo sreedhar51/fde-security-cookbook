@@ -56,3 +56,10 @@ See the [curated h4cker resource map](learning/h4cker-resource-map.md) for selec
 
 - [Microsoft Security-101](https://github.com/microsoft/Security-101), [study guide](https://github.com/microsoft/Security-101/blob/main/study_guide.md) and [course changelog](https://github.com/microsoft/Security-101/blob/main/changelog.md): [curriculum mapping, quizzes, original FDE exercises and readiness guidance](learning/microsoft-security-101-resource-map.md). Reviewed current English course entry points on December 20, 2026.
 - [Agent Hooks](https://github.com/responsibleai/agent-hooks), [Agent Control Specification](https://github.com/responsibleai/agent-control-spec) and [Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit): optional references identified by the upstream Module 9. Landing repositories verified; implementation and conformance not tested here.
+
+## v0.3.0 engineering references
+
+- [PyJWT release notes](https://github.com/jpadilla/pyjwt/releases) and [advisories](https://github.com/jpadilla/pyjwt/security/advisories) — pinned opt-in fixture verification dependency; re-review before updates.
+- [OWASP ASI03](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/) and [ASI02](https://genai.owasp.org/agentic-applications-2026/asi02-tool-misuse-and-exploitation/) — defensive risk mapping.
+- [MCP authorization documentation](https://py.sdk.modelcontextprotocol.io/run/authorization/) — planned local service integration.
+- [15 engineering project resource and implementation map](learning/security-project-portfolio.md) — user-suggested project topics, original scope and acceptance designs. No third-party question banks, tools, source code or labs copied.

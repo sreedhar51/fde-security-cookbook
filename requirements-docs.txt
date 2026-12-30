@@ -1,2 +1,2 @@
-# Documentation build only; runtime labs are dependency-free.
+# Documentation build only; Lab 06 optional dependencies are separate.
 mkdocs==1.6.1

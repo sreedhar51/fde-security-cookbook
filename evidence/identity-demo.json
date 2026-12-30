@@ -1,0 +1,186 @@
+{
+  "results": {
+    "employee_retrieval": {
+      "decision": "allow",
+      "outcome": "executed",
+      "reason": "policy_allowed",
+      "correlation_id": "48c261009cf6448682ebb7c3e078776c",
+      "result": {
+        "answer": "Fictional office policy: opens at nine.",
+        "citations": [
+          "blue-office"
+        ]
+      }
+    },
+    "delegated_reader": {
+      "decision": "allow",
+      "outcome": "executed",
+      "reason": "policy_allowed",
+      "correlation_id": "3a83251cc7404a9e9369f73971c82c25",
+      "result": {
+        "answer": "Fictional office policy: opens at nine.",
+        "citations": [
+          "blue-office"
+        ]
+      }
+    },
+    "cross_tenant_denied": {
+      "decision": "deny",
+      "outcome": "not_executed",
+      "reason": "scope_denied",
+      "correlation_id": "114f4555b35946ad970e68652d25faf6",
+      "result": null
+    },
+    "unverified_denied": {
+      "decision": "deny",
+      "outcome": "not_executed",
+      "reason": "identity_denied",
+      "correlation_id": "168ea9ddb65744899bcf5e2efce15119",
+      "result": null
+    },
+    "unapproved_denied": {
+      "decision": "deny",
+      "outcome": "not_executed",
+      "reason": "approval_required",
+      "correlation_id": "1a238029aa014ef88c12af87af841d1c",
+      "result": null
+    },
+    "approval": {
+      "decision": "allow",
+      "outcome": "grant_created",
+      "reason": "policy_allowed",
+      "correlation_id": "f02fad97c1f545dbb64cb8c3f3282a31",
+      "result": null
+    },
+    "approved_draft": {
+      "decision": "allow",
+      "outcome": "executed",
+      "reason": "policy_allowed",
+      "correlation_id": "03b7c5efc84447519226e5c0dcceaf99",
+      "result": {
+        "result": "Synthetic tool result"
+      }
+    },
+    "replay_denied": {
+      "decision": "deny",
+      "outcome": "not_executed",
+      "reason": "approval_required",
+      "correlation_id": "84efb975221c496c942ca6af1cb170dc",
+      "result": null
+    }
+  },
+  "audit": [
+    {
+      "correlation_id": "48c261009cf6448682ebb7c3e078776c",
+      "actor": "alice",
+      "delegated_user": "none",
+      "tenant": "blue",
+      "operation": "retrieve",
+      "resource": "document_collection",
+      "reviewer": "none",
+      "approval_ref": "none",
+      "policy_version": "fixture-v0.3.0",
+      "decision": "allow",
+      "reason": "policy_allowed",
+      "outcome": "executed"
+    },
+    {
+      "correlation_id": "3a83251cc7404a9e9369f73971c82c25",
+      "actor": "blue-reader",
+      "delegated_user": "ravi",
+      "tenant": "blue",
+      "operation": "retrieve",
+      "resource": "document_collection",
+      "reviewer": "none",
+      "approval_ref": "none",
+      "policy_version": "fixture-v0.3.0",
+      "decision": "allow",
+      "reason": "policy_allowed",
+      "outcome": "executed"
+    },
+    {
+      "correlation_id": "114f4555b35946ad970e68652d25faf6",
+      "actor": "alice",
+      "delegated_user": "none",
+      "tenant": "blue",
+      "operation": "retrieve",
+      "resource": "document_collection",
+      "reviewer": "none",
+      "approval_ref": "none",
+      "policy_version": "fixture-v0.3.0",
+      "decision": "deny",
+      "reason": "scope_denied",
+      "outcome": "not_executed"
+    },
+    {
+      "correlation_id": "168ea9ddb65744899bcf5e2efce15119",
+      "actor": "unverified",
+      "delegated_user": "none",
+      "tenant": "unknown",
+      "operation": "draft_review",
+      "resource": "fictional-ticket",
+      "reviewer": "none",
+      "approval_ref": "none",
+      "policy_version": "fixture-v0.3.0",
+      "decision": "deny",
+      "reason": "identity_denied",
+      "outcome": "not_executed"
+    },
+    {
+      "correlation_id": "1a238029aa014ef88c12af87af841d1c",
+      "actor": "blue-reviewer",
+      "delegated_user": "ravi",
+      "tenant": "blue",
+      "operation": "draft_review",
+      "resource": "fictional-ticket",
+      "reviewer": "none",
+      "approval_ref": "none",
+      "policy_version": "fixture-v0.3.0",
+      "decision": "deny",
+      "reason": "approval_required",
+      "outcome": "not_executed"
+    },
+    {
+      "correlation_id": "f02fad97c1f545dbb64cb8c3f3282a31",
+      "actor": "blue-reviewer",
+      "delegated_user": "ravi",
+      "tenant": "blue",
+      "operation": "approve_draft",
+      "resource": "fictional-ticket",
+      "reviewer": "nora",
+      "approval_ref": "none",
+      "policy_version": "fixture-v0.3.0",
+      "decision": "allow",
+      "reason": "policy_allowed",
+      "outcome": "grant_created"
+    },
+    {
+      "correlation_id": "03b7c5efc84447519226e5c0dcceaf99",
+      "actor": "blue-reviewer",
+      "delegated_user": "ravi",
+      "tenant": "blue",
+      "operation": "draft_review",
+      "resource": "fictional-ticket",
+      "reviewer": "nora",
+      "approval_ref": "f02fad97c1f545dbb64cb8c3f3282a31",
+      "policy_version": "fixture-v0.3.0",
+      "decision": "allow",
+      "reason": "policy_allowed",
+      "outcome": "executed"
+    },
+    {
+      "correlation_id": "84efb975221c496c942ca6af1cb170dc",
+      "actor": "blue-reviewer",
+      "delegated_user": "ravi",
+      "tenant": "blue",
+      "operation": "draft_review",
+      "resource": "fictional-ticket",
+      "reviewer": "none",
+      "approval_ref": "none",
+      "policy_version": "fixture-v0.3.0",
+      "decision": "deny",
+      "reason": "approval_required",
+      "outcome": "not_executed"
+    }
+  ]
+}

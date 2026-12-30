@@ -8,7 +8,7 @@ A free, vendor-neutral learning pathway for **AI Security Engineers, AI Security
 
 **Start here:** [24-week entry-level pathway](docs/learning/entry-level.md) · [12-week experienced cybersecurity pathway](docs/learning/experienced-security.md) · [Interview preparation](docs/learning/interviews.md) · [Hands-on labs](docs/labs/index.md).
 
-**v0.2.0 learning preview — merged; formal release pending. Educational prototypes, not production software.** Five runnable offline exercises, 20 unit-test methods and 70 planned curriculum entries. The curriculum is progressively implemented; advanced recipes are clearly labeled planned.
+**v0.3.0 learning preview — proposed for review; formal release pending. Educational prototypes, not production software.** Six runnable offline exercises (five dependency-free plus optional verified-identity lab), 44 unit-test methods across two suites and 70 curriculum roadmap entries. New: [15 AI security portfolio projects](docs/learning/security-project-portfolio.md), with implemented, partial and planned states.
 
 ## What is FDE — and why Security FDE?
 
@@ -30,12 +30,22 @@ Both roles require software engineering, AI fundamentals, systems design, commun
 Security FDE is an emerging specialization; titles and responsibilities vary by employer. This cookbook is an independent learning resource, not a certification.
 
 ## Quick start
-Python 3.11+; no dependencies or API keys required for the offline labs.
+Python 3.11+; no dependencies or API keys required for the original five offline labs.
 
 ```sh
 python -m platform_lab
 python -m unittest discover -s tests -v
 ```
+
+For the optional sixth lab, use a disposable virtual environment and install its pinned dependency:
+
+```sh
+python -m pip install -r requirements-identity-lab.txt
+python -m unittest discover -s tests_identity -v
+python -m platform_lab.control_plane_demo
+```
+
+See the [verified identity lab](docs/labs/identity-control-plane.md) for isolation, installation and cleanup.
 
 ## Start here
 - [Architecture and limitations](docs/architecture.md)
@@ -43,15 +53,17 @@ python -m unittest discover -s tests -v
 - [Career pathways](docs/pathways.md)
 - [FDE field manual](docs/field-manual.md)
 - [Resource registry](docs/references.md)
-- [Roadmap and next engineering priority: trusted identity and auditable policy control plane](ROADMAP.md)
+- [Roadmap and next priority: secure local MCP and agent harness](ROADMAP.md)
+- [15 AI security engineering projects](docs/learning/security-project-portfolio.md)
 - [Local AI simulation](recipes/01-local-ai/README.md)
 - [Threat modeling](recipes/02-threat-model/README.md)
 - [Policy gateway](recipes/03-gateway/README.md)
 - [Permission-aware RAG and tenant isolation](recipes/04-permission-aware-rag/README.md)
 - [Agent tool broker: scoped permissions, approvals and budgets](recipes/05-agent-tool-broker/README.md)
+- [Verified identity and auditable policy control plane](recipes/06-verified-identity-control-plane/README.md)
 - [Changelog](CHANGELOG.md) and [validation report](VALIDATION.md)
 
-The gateway, retrieval and tool broker are offline educational simulations, not authenticated network services. Local AI is a deterministic mock, not actual inference. No customer data, external requests or autonomous tool execution are used. Read the [architecture and limitations](docs/architecture.md) before adapting any example.
+The gateway, retrieval, tool broker and verified-identity control plane are offline educational simulations, not authenticated network services. Lab 06 validates ephemeral fixture signatures and permissions only; it is not a real identity provider or MCP transport. Local AI is a deterministic mock, not actual inference. No customer data, external requests or autonomous tool execution are used. Read the [architecture and limitations](docs/architecture.md) before adapting any example.
 
 Code: [Apache-2.0](LICENSE). Original documentation: [CC BY 4.0](LICENSE-DOCS.md). Third-party resources remain subject to their own terms.
 

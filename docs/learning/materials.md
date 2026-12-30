@@ -4,7 +4,7 @@ description: "Original learning modules, primary resources, assignments and meas
 ---
 # Learning materials and assignments
 
-Original concise lessons. External readings supplement these notes; links have not been freshly verified. Assignments are offline defensive exercises or design tasks. Five labs are implemented; production-grade advanced labs remain planned.
+Original concise lessons. External readings supplement these notes; links have not been freshly verified. Assignments are offline defensive exercises or design tasks. Six labs are implemented as offline simulations; production-grade advanced labs remain planned.
 
 ## M01 — Engineering foundations
 
@@ -303,3 +303,5 @@ Study alongside the [AI Security Fundamentals companion](ai-security-fundamental
 Use the [h4cker technical reference map](h4cker-resource-map.md) for selected technical readings and suggested safe exercises.
 
 For beginners, use the [Microsoft Security-101 nine-module map](microsoft-security-101-resource-map.md) and quiz readiness checks; experienced learners can focus on gaps and modules 7–9.
+
+Implementation supplement: [Lab 06](../labs/identity-control-plane.md) for M02, M09–M13 and M17–M20; reproduce both test suites and distinguish synthetic verification from real authentication. The [15-project portfolio](security-project-portfolio.md) maps concrete follow-on designs to the modules.

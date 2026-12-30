@@ -24,3 +24,5 @@ Score discovery, architecture, control reasoning, evidence quality and communica
 Use the [h4cker-inspired defensive evidence exercises](h4cker-resource-map.md#original-defensive-evidence-exercises) to strengthen architecture, harness, RAG, incident tabletop and customer rollout evidence. External labs are optional reading, not completed portfolio work.
 
 Use the [Microsoft Security-101 portfolio bridge](microsoft-security-101-resource-map.md#original-hands-on-learning-and-portfolio-evidence) to translate beginner course concepts into our distinct fictional small-business policy assistant, control evidence and customer handoff.
+
+Use [Lab 06](../labs/identity-control-plane.md) as the implemented local identity/control plane and use the [15-project portfolio](security-project-portfolio.md) for proposed feature selection, threat mapping and future acceptance evidence. Never claim planned controls are shipped.
