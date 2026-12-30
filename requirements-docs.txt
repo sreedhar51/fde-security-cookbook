@@ -1,2 +1,3 @@
-# Documentation build only; Lab 06 optional dependencies are separate.
+# Documentation build only; runtime labs use separate dependency files.
 mkdocs==1.6.1
+mkdocs-material==9.8.3

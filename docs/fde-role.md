@@ -70,8 +70,8 @@ Start with software and AI fundamentals, then develop secure application enginee
 |---|---|---|
 | Foundations | Explain AI data flows and trust boundaries | Local AI simulation and threat-model lab |
 | Security engineering | Demonstrate deterministic policy decisions | Policy gateway lab |
-| Applied AI security | Demonstrate authenticated, permission-aware retrieval | Offline [secure RAG lab](labs/secure-rag.md); real identity remains planned |
-| Agent security | Demonstrate scoped permissions and approval controls | Offline [tool broker lab](labs/tool-broker.md); real MCP remains planned |
+| Applied AI security | Demonstrate authenticated, permission-aware retrieval | Offline [secure RAG lab](labs/secure-rag.md); verified fixture identity is available; a real IdP remains planned |
+| Agent security | Demonstrate scoped permissions and approval controls | Offline [tool broker lab](labs/tool-broker.md); local MCP is available in Lab 07; remote MCP remains planned |
 | Delivery | Present a fictional customer engagement with acceptance evidence | Field manual and planned capstones |
 | Architecture leadership | Defend trade-offs, limitations and operational ownership | Architecture and planned assurance track |
 

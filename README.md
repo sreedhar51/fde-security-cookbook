@@ -1,14 +1,33 @@
 # FDE Security Cookbook — AI Security Engineering & Forward-Deployed Engineering
 
+**[Launch the free FDE Security Cookbook Learning Academy →](https://sreedhar51.github.io/fde-security-cookbook/)**
+
+Read the learning pathways, security architecture guides, labs and interview preparation on the website. Use this GitHub repository to explore the source code, run the exercises, review validation evidence and contribute.
+
 [![Validate offline labs](https://github.com/sreedhar51/fde-security-cookbook/actions/workflows/validate.yml/badge.svg)](https://github.com/sreedhar51/fde-security-cookbook/actions/workflows/validate.yml)
 [![Code license: Apache-2.0](https://img.shields.io/badge/Code-Apache--2.0-blue)](LICENSE)
 [![Documentation: CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-blue)](LICENSE-DOCS.md)
 
 A free, vendor-neutral learning pathway for **AI Security Engineers, AI Security Architects, and Security Forward-Deployed Engineers (FDEs)**. Learn secure LLM applications, retrieval-augmented generation (RAG), agent and Model Context Protocol (MCP) security, AI-native software development lifecycle (SDLC), threat modeling, governance, private AI and enterprise delivery.
 
-**Start here:** [24-week entry-level pathway](docs/learning/entry-level.md) · [12-week experienced cybersecurity pathway](docs/learning/experienced-security.md) · [Interview preparation](docs/learning/interviews.md) · [Hands-on labs](docs/labs/index.md).
+## Choose your learning path
 
-**v0.3.1 learning preview — proposed for review; formal release pending. Educational prototypes, not production software.** Seven runnable local exercises (five dependency-free plus optional verified-identity and actual MCP stdio labs), 71 unit/integration-test methods across three suites and 70 curriculum roadmap entries. Explore [15 AI security portfolio projects](docs/learning/security-project-portfolio.md), with implemented, partial and planned states. New: [secure local MCP service and bounded harness](docs/labs/local-mcp-harness.md).
+| Explore | Learning academy (website) | GitHub source |
+|---|---|---|
+| Understand the FDE and Security FDE roles | [Role guide](https://sreedhar51.github.io/fde-security-cookbook/fde-role/) | [Role guide](docs/fde-role.md) |
+| New to security engineering | [24-week entry-level pathway](https://sreedhar51.github.io/fde-security-cookbook/learning/entry-level/) | [Pathway](docs/learning/entry-level.md) |
+| Experienced cybersecurity professional | [12-week experienced security pathway](https://sreedhar51.github.io/fde-security-cookbook/learning/experienced-security/) | [Pathway](docs/learning/experienced-security.md) |
+| Build practical engineering skills | [Hands-on labs](https://sreedhar51.github.io/fde-security-cookbook/labs/) | [Lab index](docs/labs/index.md) |
+| Prepare for AI security roles | [Interview preparation](https://sreedhar51.github.io/fde-security-cookbook/learning/interviews/) | [Interview guide](docs/learning/interviews.md) |
+| Build portfolio evidence | [15 AI security project specifications](https://sreedhar51.github.io/fde-security-cookbook/learning/security-project-portfolio/) | [Project guide](docs/learning/security-project-portfolio.md) |
+
+## Learning preview at a glance
+
+| 7 runnable local labs | 71 runtime test methods | 70 curriculum topics | 15 portfolio project specifications |
+|---|---|---|---|
+| Five dependency-free exercises and two optional dependency-backed labs | Unit and integration methods across three suites | [Curriculum roadmap](https://sreedhar51.github.io/fde-security-cookbook/curriculum/) | Implemented, partial and planned projects |
+
+**v0.3.1 learning preview — formal release pending. Educational prototypes, not production software.** Learn with synthetic fixtures, no paid AI API required. Explore the [latest lab: secure local MCP service and bounded harness](https://sreedhar51.github.io/fde-security-cookbook/labs/local-mcp-harness/) ([implementation and instructions](docs/labs/local-mcp-harness.md)). Review the [validation report](VALIDATION.md) and [architecture and limitations](docs/architecture.md) to understand what the controls and tests actually prove.
 
 ## What is FDE — and why Security FDE?
 
@@ -91,5 +110,7 @@ Complementary technical reading: [h4cker cybersecurity and AI security reference
 New to cybersecurity? Start with the [Microsoft Security-101 foundations map](docs/learning/microsoft-security-101-resource-map.md), covering all nine upstream modules and their quizzes, with special emphasis on AI security, agent identity, MCP and runtime governance.
 
 ## Learn, contribute and follow releases
+
+If you find the [learning academy](https://sreedhar51.github.io/fde-security-cookbook/) useful, consider starring this repository, sharing the website with other learners, or contributing a defensive security exercise. Use the [project roadmap](ROADMAP.md) and [release history](CHANGELOG.md) to follow progress.
 
 Use the [role guide](docs/fde-role.md) to understand responsibilities and competencies, then choose a learning pathway. Submit original defensive recipe proposals or corrections through [issues](https://github.com/sreedhar51/fde-security-cookbook/issues); see [contribution guidelines](CONTRIBUTING.md) and [security reporting](SECURITY.md). This independent project is not an official ISC2, Anthropic, OpenAI, NIST or OWASP resource.
