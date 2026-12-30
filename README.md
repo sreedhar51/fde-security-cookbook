@@ -17,6 +17,7 @@ A free, vendor-neutral learning pathway for **AI Security Engineers, AI Security
 | Understand the FDE and Security FDE roles | [Role guide](https://sreedhar51.github.io/fde-security-cookbook/fde-role/) | [Role guide](docs/fde-role.md) |
 | New to security engineering | [24-week entry-level pathway](https://sreedhar51.github.io/fde-security-cookbook/learning/entry-level/) | [Pathway](docs/learning/entry-level.md) |
 | Experienced cybersecurity professional | [12-week experienced security pathway](https://sreedhar51.github.io/fde-security-cookbook/learning/experienced-security/) | [Pathway](docs/learning/experienced-security.md) |
+| Browse all 22 lessons | [Module library](https://sreedhar51.github.io/fde-security-cookbook/learning/materials/) | [Learning materials](docs/learning/materials.md) |
 | Build practical engineering skills | [Hands-on labs](https://sreedhar51.github.io/fde-security-cookbook/labs/) | [Lab index](docs/labs/index.md) |
 | Prepare for AI security roles | [Interview preparation](https://sreedhar51.github.io/fde-security-cookbook/learning/interviews/) | [Interview guide](docs/learning/interviews.md) |
 | Build portfolio evidence | [15 AI security project specifications](https://sreedhar51.github.io/fde-security-cookbook/learning/security-project-portfolio/) | [Project guide](docs/learning/security-project-portfolio.md) |

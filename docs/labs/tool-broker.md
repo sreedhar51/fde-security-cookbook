@@ -56,3 +56,8 @@ References: [Anthropic Building Effective Agents](https://www.anthropic.com/rese
 Supplemental reading: Omar Santos’s [h4cker MCP security](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security/MCP-Security) and [harness engineering](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/harness-engineering) resources.
 
 Introductory companion: [Microsoft Security-101 — agent identity](https://github.com/microsoft/Security-101/blob/main/9.1%20Agent%20identity%20and%20access.md), [MCP tools](https://github.com/microsoft/Security-101/blob/main/9.2%20Securing%20agent%20tools%20and%20MCP.md), and [runtime governance](https://github.com/microsoft/Security-101/blob/main/9.3%20Runtime%20governance%20and%20open%20standards.md).
+
+
+## Continue learning
+
+[All seven lab walkthroughs](index.md) · [M12 lesson](../learning/materials.md#m12-mcp-and-tool-governance) · [Related interview questions](../learning/interviews.md#mcp-and-tool-governance) · [Portfolio projects](../learning/security-project-portfolio.md)

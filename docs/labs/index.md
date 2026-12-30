@@ -11,15 +11,17 @@ python -m platform_lab
 python -m unittest discover -s tests -v
 ```
 
-| Lab | Security skill | Evidence |
-|---|---|---|
-| [Local AI simulation](https://github.com/sreedhar51/fde-security-cookbook/blob/main/recipes/01-local-ai/README.md) | Offline mock response | Known/unknown lookup tests |
-| [Threat modeling](https://github.com/sreedhar51/fde-security-cookbook/blob/main/recipes/02-threat-model/README.md) | Risk and control documentation | Completeness tests |
-| [AI security gateway](https://github.com/sreedhar51/fde-security-cookbook/blob/main/recipes/03-gateway/README.md) | Fail-closed data routing | 36 policy combinations |
-| [Permission-aware RAG](secure-rag.md) | Pre-retrieval authorization and tenant isolation | Positive and negative retrieval tests |
-| [Agent tool broker](tool-broker.md) | Least privilege, approvals and bounded execution | Scope, approval and budget tests |
-| [Verified identity and auditable policy control plane](identity-control-plane.md) | Signed fixture identity, delegated least privilege, authorization and sanitized audit | 24 dedicated unit/integration test methods; optional dependency |
-| [Secure local MCP and bounded harness](local-mcp-harness.md) | Real local stdio with synthetic tool service, typed gates and checkpointed audit | 27 tests; optional SDK |
+| Lab walkthrough | Security skill | Evidence | Repository recipe |
+|---|---|---|---|
+| [Lab 01 — Local AI simulation](local-ai.md) | Offline mock response | Known/unknown lookup tests | [Recipe source](https://github.com/sreedhar51/fde-security-cookbook/blob/main/recipes/01-local-ai/README.md) |
+| [Lab 02 — Threat modeling](threat-model.md) | Risk and control documentation | Completeness tests | [Recipe source](https://github.com/sreedhar51/fde-security-cookbook/blob/main/recipes/02-threat-model/README.md) |
+| [Lab 03 — AI security gateway](policy-gateway.md) | Fail-closed data routing | 36 policy combinations | [Recipe source](https://github.com/sreedhar51/fde-security-cookbook/blob/main/recipes/03-gateway/README.md) |
+| [Lab 04 — Permission-aware RAG](secure-rag.md) | Pre-retrieval authorization and tenant isolation | Positive and negative retrieval tests | [Recipe source](https://github.com/sreedhar51/fde-security-cookbook/blob/main/recipes/04-permission-aware-rag/README.md) |
+| [Lab 05 — Agent tool broker](tool-broker.md) | Least privilege, approvals and bounded execution | Scope, approval and budget tests | [Recipe source](https://github.com/sreedhar51/fde-security-cookbook/blob/main/recipes/05-agent-tool-broker/README.md) |
+| [Lab 06 — Verified identity and auditable policy control plane](identity-control-plane.md) | Signed fixture identity, delegated least privilege, authorization and sanitized audit | 24 dedicated unit/integration test methods; optional dependency | [Recipe source](https://github.com/sreedhar51/fde-security-cookbook/blob/main/recipes/06-verified-identity-control-plane/README.md) |
+| [Lab 07 — Secure local MCP and bounded harness](local-mcp-harness.md) | Real local stdio with synthetic tool service, typed gates and checkpointed audit | 27 tests; optional SDK | [Recipe source](https://github.com/sreedhar51/fde-security-cookbook/blob/main/recipes/07-secure-local-mcp-harness/README.md) |
+
+Choose any lab walkthrough above to stay in the academy; use its Recipe source link to inspect the GitHub implementation instructions.
 
 Each lab is an educational exercise, not a production-grade control. The [curriculum](../curriculum.md) distinguishes planned lessons from tested implementations.
 

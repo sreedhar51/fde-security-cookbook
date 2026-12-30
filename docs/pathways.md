@@ -4,14 +4,25 @@ description: "Choose a learning route from cybersecurity to AI security engineer
 ---
 # Learning pathways
 
-| Path | Sequence | Evidence |
-|---|---|---|
-| Certification | Tracks 1–3, 8–9 | Original knowledge checks and official outline mapping |
-| AI security engineer | Tracks 1, 3–6, 8, 11–12 | Tested implementation and explanation |
-| AI security architect | Tracks 2–9, 11–12 | Threat model, ADRs, risk and control evidence |
-| Security FDE | Tracks 4–12 | Fictional customer discovery, acceptance and handoff |
+## Choose your starting point
 
-ISC2 mapping (provisional; verify official outline before publication): fundamentals → 1; governance → 2; data/model → 3; architecture/IAM → 4–7; operations → 8–9; threats/lifecycle → 11–12. No actual exam questions included.
+| Pathway | Best for | Study plan |
+|---|---|---|
+| [Entry-level engineer](learning/entry-level.md) | Building software, cybersecurity and AI foundations | 24 weeks; approximately 8–10 hours/week |
+| [Experienced security professional](learning/experienced-security.md) | Bridging existing cybersecurity skills into AI engineering and delivery | 12 weeks; approximately 8–12 hours/week |
+
+Start with the [readiness diagnostic](learning/assessment.md), then select a module in your weekly schedule.
+
+## Role-specific emphasis
+
+| Path | Linked learning areas | Evidence |
+|---|---|---|
+| Certification | [Certification roadmap](learning/certification-roadmap.md), [fundamentals companion](learning/ai-security-fundamentals.md) | Original knowledge checks and official outline mapping |
+| AI security engineer | [Engineering foundations](learning/materials.md#m01-engineering-foundations), [AI gateway](learning/materials.md#m09-ai-gateway), [RAG](learning/materials.md#m10-permission-aware-rag), [agent engineering](learning/agent-build-track.md), [labs](labs/index.md) | Tested implementation and explanation |
+| AI security architect | [Governance](learning/materials.md#m06-ai-governance), [threat modeling](learning/materials.md#m07-threat-modeling), [architecture](architecture.md), [architecture leadership](learning/materials.md#m21-architecture-leadership) | Threat model, ADRs, risk and control evidence |
+| Security FDE | [FDE role guide](fde-role.md), [discovery](learning/materials.md#m19-customer-discovery), [delivery](learning/materials.md#m20-delivery-and-acceptance), [field manual](field-manual.md), [capstone](learning/capstone.md) | Fictional customer discovery, acceptance and handoff |
+
+The [certification roadmap](learning/certification-roadmap.md) uses provisional domain mapping; verify the official exam outline before using it. No actual exam questions included.
 
 ## Structured learning and interview preparation
 

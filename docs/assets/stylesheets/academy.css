@@ -333,3 +333,6 @@
 @media (prefers-reduced-motion: reduce) {
   .academy-home * { transition: none !important; }
 }
+
+/* Deep links to the seven applied build-table rows. */
+.md-typeset td > a[id][name] { scroll-margin-top: 6rem; }

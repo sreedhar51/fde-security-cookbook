@@ -66,3 +66,8 @@ References: [OWASP GenAI Security](https://genai.owasp.org/), [NIST AI RMF](http
 Supplemental reading: Omar Santos’s [h4cker RAG resources](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/RAG) and [vector database references](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/llm-engineering/vector-databases).
 
 Introductory companion reading: [Microsoft Security-101 — AI security capabilities](https://github.com/microsoft/Security-101/blob/main/8.2%20AI%20security%20capabilities.md), especially pre-retrieval data access checks.
+
+
+## Continue learning
+
+[All seven lab walkthroughs](index.md) · [M10 lesson](../learning/materials.md#m10-permission-aware-rag) · [Related interview questions](../learning/interviews.md#permission-aware-rag) · [Portfolio projects](../learning/security-project-portfolio.md)

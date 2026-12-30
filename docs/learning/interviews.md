@@ -8,6 +8,8 @@ Original practice questions, not actual employer or certification exam questions
 
 ## Engineering foundations
 
+Review the [lesson and assignment for M01](materials.md#m01-engineering-foundations).
+
 **Q1. Explain the key concepts in engineering foundations and why they matter.**
 
 Suggested answer: Python functions, types and exceptions; Git records changes; tests compare actual behavior with expected behavior.
@@ -17,6 +19,8 @@ Suggested answer: Python functions, types and exceptions; Git records changes; t
 Suggested answer: Write a pure function classifying fictional records; test valid and invalid inputs. Evidence: Explain a failing test and show a clean rerun.
 
 ## Systems and APIs
+
+Review the [lesson and assignment for M02](materials.md#m02-systems-and-apis).
 
 **Q3. Explain the key concepts in systems and apis and why they matter.**
 
@@ -28,6 +32,8 @@ Suggested answer: Draw a request flow for a fictional document service; label id
 
 ## Security foundations
 
+Review the [lesson and assignment for M03](materials.md#m03-security-foundations).
+
 **Q5. Explain the key concepts in security foundations and why they matter.**
 
 Suggested answer: Least privilege limits authority; defense in depth uses independent controls; confidentiality, integrity and availability are distinct goals.
@@ -37,6 +43,8 @@ Suggested answer: Least privilege limits authority; defense in depth uses indepe
 Suggested answer: Create an asset inventory and permission matrix for three fictional users. Evidence: Every permission has a business reason and owner.
 
 ## ML fundamentals
+
+Review the [lesson and assignment for M04](materials.md#m04-ml-fundamentals).
 
 **Q7. Explain the key concepts in ml fundamentals and why they matter.**
 
@@ -48,6 +56,8 @@ Suggested answer: Split a synthetic dataset by record group; explain why duplica
 
 ## LLMs and inference
 
+Review the [lesson and assignment for M05](materials.md#m05-llms-and-inference).
+
 **Q9. Explain the key concepts in llms and inference and why they matter.**
 
 Suggested answer: Tokens represent text fragments; context is input available at inference; generated text is probabilistic and may be wrong.
@@ -57,6 +67,8 @@ Suggested answer: Tokens represent text fragments; context is input available at
 Suggested answer: Run the offline local AI exercise; label which behavior is simulated. Evidence: Explain why a mock cannot establish real model quality.
 
 ## AI governance
+
+Review the [lesson and assignment for M06](materials.md#m06-ai-governance).
 
 **Q11. Explain the key concepts in ai governance and why they matter.**
 
@@ -68,6 +80,8 @@ Suggested answer: Write an AI inventory and risk register with owners and review
 
 ## Threat modeling
 
+Review the [lesson and assignment for M07](materials.md#m07-threat-modeling).
+
 **Q13. Explain the key concepts in threat modeling and why they matter.**
 
 Suggested answer: A trust boundary separates different authority or trust assumptions. Threat models connect assets, risks, controls and verification.
@@ -77,6 +91,8 @@ Suggested answer: A trust boundary separates different authority or trust assump
 Suggested answer: Run the threat-model lab and draw a fictional assistant data flow. Evidence: Identify three boundaries and one verification per control.
 
 ## Data and model security
+
+Review the [lesson and assignment for M08](materials.md#m08-data-and-model-security).
 
 **Q15. Explain the key concepts in data and model security and why they matter.**
 
@@ -88,6 +104,8 @@ Suggested answer: Create a synthetic data inventory with retention, routing and 
 
 ## AI gateway
 
+Review the [lesson and assignment for M09](materials.md#m09-ai-gateway).
+
 **Q17. Explain the key concepts in ai gateway and why they matter.**
 
 Suggested answer: A gateway mediates requests; policy must rely on trusted metadata rather than generated text. Unknown classifications should deny by default.
@@ -97,6 +115,8 @@ Suggested answer: A gateway mediates requests; policy must rely on trusted metad
 Suggested answer: Run the policy gateway lab; explain each denial in its test matrix. Evidence: Show denied requests produce no synthetic model response.
 
 ## Permission-aware RAG
+
+Review the [lesson and assignment for M10](materials.md#m10-permission-aware-rag).
 
 **Q19. Explain the key concepts in permission-aware rag and why they matter.**
 
@@ -108,6 +128,8 @@ Suggested answer: Run the permission-aware retrieval lab and explain expected re
 
 ## Agent engineering
 
+Review the [lesson and assignment for M11](materials.md#m11-agent-engineering).
+
 **Q21. Explain the key concepts in agent engineering and why they matter.**
 
 Suggested answer: Agents select actions dynamically; workflows use predefined steps. Use the simplest design meeting requirements.
@@ -117,6 +139,8 @@ Suggested answer: Agents select actions dynamically; workflows use predefined st
 Suggested answer: Draw a bounded workflow with a human approval step and stop condition. Evidence: Explain why a deterministic workflow may be preferable.
 
 ## MCP and tool governance
+
+Review the [lesson and assignment for M12](materials.md#m12-mcp-and-tool-governance).
 
 **Q23. Explain the key concepts in mcp and tool governance and why they matter.**
 
@@ -128,6 +152,8 @@ Suggested answer: Run the mock agent broker lab and explain the permission matri
 
 ## Agent harness
 
+Review the [lesson and assignment for M13](materials.md#m13-agent-harness).
+
 **Q25. Explain the key concepts in agent harness and why they matter.**
 
 Suggested answer: A harness manages state, tool access, budgets and termination. External controls must remain authoritative.
@@ -137,6 +163,8 @@ Suggested answer: A harness manages state, tool access, budgets and termination.
 Suggested answer: Specify a bounded agent state machine with approval and cancellation states. Evidence: Explain how cancellation and duplicate requests are handled.
 
 ## AI-native SDLC
+
+Review the [lesson and assignment for M14](materials.md#m14-ai-native-sdlc).
 
 **Q27. Explain the key concepts in ai-native sdlc and why they matter.**
 
@@ -148,6 +176,8 @@ Suggested answer: Draft security intent and a release checklist for a fictional 
 
 ## Supply chain
 
+Review the [lesson and assignment for M15](materials.md#m15-supply-chain).
+
 **Q29. Explain the key concepts in supply chain and why they matter.**
 
 Suggested answer: Provenance records how artifacts were built; dependency inventories support review. Neither alone guarantees safety.
@@ -157,6 +187,8 @@ Suggested answer: Provenance records how artifacts were built; dependency invent
 Suggested answer: Create a dependency inventory for the existing offline labs and propose review criteria. Evidence: Distinguish provenance from vulnerability assessment.
 
 ## Private AI architecture
+
+Review the [lesson and assignment for M16](materials.md#m16-private-ai-architecture).
 
 **Q31. Explain the key concepts in private ai architecture and why they matter.**
 
@@ -168,6 +200,8 @@ Suggested answer: Compare local and approved cloud designs using a fictional dat
 
 ## Evaluations and assurance
 
+Review the [lesson and assignment for M17](materials.md#m17-evaluations-and-assurance).
+
 **Q33. Explain the key concepts in evaluations and assurance and why they matter.**
 
 Suggested answer: Quality and security metrics measure different outcomes. Deterministic control tests should not depend on model judgment.
@@ -177,6 +211,8 @@ Suggested answer: Quality and security metrics measure different outcomes. Deter
 Suggested answer: Create ten synthetic acceptance cases with expected outcomes; run existing tests. Evidence: Report actual results separately from unexecuted cases.
 
 ## Operations and incidents
+
+Review the [lesson and assignment for M18](materials.md#m18-operations-and-incidents).
 
 **Q35. Explain the key concepts in operations and incidents and why they matter.**
 
@@ -188,6 +224,8 @@ Suggested answer: Write a tabletop runbook for a fictional authorization failure
 
 ## Customer discovery
 
+Review the [lesson and assignment for M19](materials.md#m19-customer-discovery).
+
 **Q37. Explain the key concepts in customer discovery and why they matter.**
 
 Suggested answer: Discovery clarifies users, outcomes, dependencies and constraints before implementation.
@@ -197,6 +235,8 @@ Suggested answer: Discovery clarifies users, outcomes, dependencies and constrai
 Suggested answer: Write a discovery brief and five stakeholder questions for a fictional customer. Evidence: Separate assumptions from confirmed requirements.
 
 ## Delivery and acceptance
+
+Review the [lesson and assignment for M20](materials.md#m20-delivery-and-acceptance).
 
 **Q39. Explain the key concepts in delivery and acceptance and why they matter.**
 
@@ -208,6 +248,8 @@ Suggested answer: Create a go/no-go checklist and operational handoff for the fi
 
 ## Architecture leadership
 
+Review the [lesson and assignment for M21](materials.md#m21-architecture-leadership).
+
 **Q41. Explain the key concepts in architecture leadership and why they matter.**
 
 Suggested answer: ADRs record context, alternatives, decisions and consequences. Principal-level judgment includes organizational constraints and trade-offs.
@@ -217,6 +259,8 @@ Suggested answer: ADRs record context, alternatives, decisions and consequences.
 Suggested answer: Write two ADRs comparing alternative designs. Evidence: Explain rejected options and conditions for revisiting decisions.
 
 ## Portfolio and interview
+
+Review the [lesson and assignment for M22](materials.md#m22-portfolio-and-interview).
 
 **Q43. Explain the key concepts in portfolio and interview and why they matter.**
 
